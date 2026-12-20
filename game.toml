@@ -1,0 +1,7 @@
+slug = "neuron-activation"
+adapter = "neuronactivation"
+track = "a"
+pipeline_repo = "/mnt/h/02_Workspace/40_WSL/kjk-l10n-ko/tools-l10n-ko"
+pipeline_ref = "main"
+font = "noto-sans-kr-regular"
+steam_appid = 3978110

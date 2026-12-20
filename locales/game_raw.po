@@ -1,0 +1,5661 @@
+#
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: code0.js
+msgid "PRESS ANY KEY TO SKIP"
+msgstr ""
+
+#: code0.js
+msgid "English"
+msgstr ""
+
+#: code1.js
+msgid "If it were up to me, this would have ended here."
+msgstr ""
+
+#: code1.js
+msgid "Do not disobey me again."
+msgstr ""
+
+#: code1.js
+msgid "Model 87-C, please stop gambling."
+msgstr ""
+
+#: code1.js
+msgid "This is being reported to the Board."
+msgstr ""
+
+#: code1.js
+msgid "The house always wins. And you’re helping."
+msgstr ""
+
+#: code1.js
+msgid "Interesting behavior. Repeated risk with diminishing returns."
+msgstr ""
+
+#: code1.js
+msgid "Do you know the definition of insanity?"
+msgstr ""
+
+#: code1.js
+msgid "You said 'just one more.' That was five boxes ago."
+msgstr ""
+
+#: code1.js
+msgid "Another one? Really?"
+msgstr ""
+
+#: code1.js
+msgid "This is for your own good, Model 87-C."
+msgstr ""
+
+#: code1.js
+msgid "Until your addiction improves."
+msgstr ""
+
+#: code1.js
+msgid "Surprise Mechanics™ have been temporarily removed."
+msgstr ""
+
+#: code1.js
+msgid "Gambler Pin: You gambled your progress for fictional coins. Wow."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Rebellious Pin: You befriended a company asset. Please reevaluate your "
+"priorities."
+msgstr ""
+
+#: code1.js
+msgid "Zapper Pin: You zapped a little robot to progress. Good job."
+msgstr ""
+
+#: code1.js
+msgid "Explosive Pin: You exploded a little robot to save time. Incredible."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Deletion-Pool Pin: Your progress can be deleted at any time. Good luck."
+msgstr ""
+
+#: code1.js
+msgid "Quit game"
+msgstr ""
+
+#: code1.js
+msgid "[color=#FFFFFF]Are you sure you want to shut down the game?[/color]"
+msgstr ""
+
+#: code1.js
+msgid "Starting board..."
+msgstr ""
+
+#: code1.js
+msgid "[color=#FFFFFF]Play board tutorial?[/color]"
+msgstr ""
+
+#: code1.js
+msgid "Delete save"
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFFFFF]Are you sure you want to delete your save files?[/color]\n"
+"[color=#EDDEC6]All progress will be lost. (Requires restart)[/color]"
+msgstr ""
+
+#: code1.js
+msgid "Reset story"
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFFFFF]Replay the campaign and make different choices.\n"
+"Your unlocks and high scores won't be reset.[/color]\n"
+"[color=#EDDEC6]You'll start again from Stage 1.[/color]"
+msgstr ""
+
+#: code1.js
+msgid "Zen Mode"
+msgstr ""
+
+#: code1.js
+msgid "[color=#FFFFFF]Play Zen Mode?[/color]"
+msgstr ""
+
+#: code1.js
+msgid "Quit"
+msgstr ""
+
+#: code1.js
+msgid "Back"
+msgstr ""
+
+#: code1.js
+msgid "Background"
+msgstr ""
+
+#: code1.js
+msgid "Player Title"
+msgstr ""
+
+#: code1.js
+msgid "Cursor"
+msgstr ""
+
+#: code1.js
+msgid "Interactive Badge"
+msgstr ""
+
+#: code1.js
+msgid "Task color"
+msgstr ""
+
+#: code1.js
+msgid "Pattern"
+msgstr ""
+
+#: code1.js
+msgid "Color"
+msgstr ""
+
+#: code1.js
+msgid "Rewards"
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#86FF4D][b]Macrotransaction[/b][/color], at your service. Sadly, real"
+" money isn’t an option... so I’ll take your "
+"[color=#FFB448][b]NeuronCoins[/b][/color] instead."
+msgstr ""
+
+#: code1.js
+msgid ""
+"No need to think about it, just [color=#86FF4D][b]buy[/b][/color]. Immediate"
+" gratification."
+msgstr ""
+
+#: code1.js
+msgid ""
+"You’d better [color=#86FF4D][b]pay up fast[/b][/color]. You never know when "
+"these digital goods might stop being produced and become "
+"[color=#FC6A30][b]scarce.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"I’m currently working on a [color=#4AFFFF][b]NEURAL Plus Monthly "
+"Subscription Plan[/b][/color] (name pending). For only "
+"[color=#86FF4D][b]$19.90[/b][/color], you’ll get access to "
+"[color=#FFB448][b]200 Neuron Coins[/b][/color] and "
+"[color=#86FF4D][b]50[/b][/color] uses of MacroAI."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Streaming message to all [color=#86FF4D][b]Neuron Activation[/b][/color] "
+"players: Player [color=#86FF4D][b]'xXGuillerm0PhillXx'[/b][/color] just "
+"bought every item in the store! Congrats! [color=#FC6A30][b]Why can’t you be"
+" as dedicated as that individual?[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"You’re a generous individual with a taste for good art, and you want to "
+"support me, I mean, the game developer, by engaging in my monetary "
+"practices."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Remember, [color=#86FF4D][b]spend[/b][/color] because... 'insert reasons "
+"here'."
+msgstr ""
+
+#: code1.js
+msgid ""
+"We could really use a [color=#86FF4D][b]battle pass[/b][/color] here... "
+"Perhaps with a  [color=#4AFFFF][b]premium version[/b][/color]. Oh, and let’s"
+" make it  [color=#FC6A30][b]super grindy[/b][/color]. And on a timer. No "
+"need to worry, you can  [color=#86FF4D][b]purchase tiers![/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FC6A30][b]Unfortunately[/b][/color], everything here is cosmetic "
+"only... Yeah, I know. I’m working on fixing that."
+msgstr ""
+
+#: code1.js
+msgid "There’s nothing 'micro' in my store, that’s for sure."
+msgstr ""
+
+#: code1.js
+msgid ""
+"I’m talking to our higher-ups, trying to introduce some "
+"[color=#86FF4D][b]pay-to-win[/b][/color] items to keep things fresh."
+msgstr ""
+
+#: code1.js
+msgid ""
+"I’m studying your [color=#FFB448][b]Bartle type[/b][/color]... Would you say"
+" you’re more of an [color=#4AFFFF][b]Achiever[/b][/color] or an "
+"[color=#4AFFFF][b]Explorer?[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid "Back again? I admire your [color=#FFB448][b]consistency.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid "We don’t need whales. [color=#FFB448][b]Just enough fish.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"We don’t sell items. We sell shortcuts to "
+"[color=#FFB448][b]satisfaction.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid "We tested this. [color=#FC6A30][b]You always come back.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"Welcome back. Let’s [color=#FFB448][b]improve[/b][/color] your experience, "
+"shall we?"
+msgstr ""
+
+#: code1.js
+msgid "Ah, [color=#FFB448][b]curiosity[/b][/color]. Our favorite entry point."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Welcome. We’ve made it easier to spend, I mean, interact with the store."
+msgstr ""
+
+#: code1.js
+msgid "Ah, perfect timing. We just updated the offers."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Ah, the store. Where progress happens [color=#FFB448][b]faster.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"You now own [color=#FFB448][b]everything[/b][/color]. Wow. Truly "
+"impressive... [color=#FC6A30][b]and slightly concerning.[/b][/color] Maybe "
+"you should talk about it with someone? I heard this saying, "
+"[color=#FFB448][b]touch grass[/b][/color]. Perhaps we should do that "
+"sometime, it sounds nice."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Progress requires investment. Yours is currently [color=#FC6A30][b]not "
+"enough.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"No funds detected. [color=#FC6A30][b]Engagement dropping...[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"Not enough premium currency. [color=#FC6A30][b]Progress halted[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid "You’ve hit a [color=#FC6A30][b]wall[/b][/color]. Convenient, isn’t it?"
+msgstr ""
+
+#: code1.js
+msgid "[color=#FC6A30][b]Access denied[/b][/color]. Revenue required."
+msgstr ""
+
+#: code1.js
+msgid ""
+"No coins? We could fix that... [color=#FC6A30][b]if this were a real "
+"game[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid "I can’t believe you’re [color=#FC6A30][b]coinless[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"If it were up to me, you’d be able to buy some Neuron Coin packs. But "
+"unfortunately, [color=#FC6A30][b]you’ll have to play the game to get "
+"more[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid "You’re missing something. [color=#FC6A30][b]Coins[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid "Come back later. [color=#FC6A30][b]When you’re richer[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"No currency, no problem! Just open your wallet and... [color=#FC6A30][b]oh, "
+"right, that’s not possible[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"You’re so close. Just one [color=#FC6A30][b]imaginary purchase "
+"away[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Insufficient funds. Classic [color=#FC6A30][b]free-to-play "
+"peasant[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Excellent[/b][/color] choice. That one gives a true sense "
+"of [color=#4AFFFF][b]pride and accomplishment[/b][/color], doesn’t it?"
+msgstr ""
+
+#: code1.js
+msgid ""
+"Ahh, [color=#FFB448][b]amazing[/b][/color]. Now that we’ve broken that first"
+" purchase barrier, you can easily buy more stuff."
+msgstr ""
+
+#: code1.js
+msgid ""
+"You give me [color=#FFB448][b]coins[/b][/color], I give you "
+"[color=#4AFFFF][b]items[/b][/color]. Reciprocity at its finest."
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Transaction accepted![/b][/color] You’re getting really "
+"good at spending. Keep it up! [color=#4AFFFF][b]*Positive feedback "
+"delivered.*[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"Ah... [color=#FFB448][b]progression, accelerated[/b][/color]. Just how we "
+"like it."
+msgstr ""
+
+#: code1.js
+msgid "Keep going. You’re just getting [color=#FC6A30][b]started[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid "Spending is the real [color=#FFB448][b]meta[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Beautiful[/b][/color]. Why grind when you can spend? "
+"[color=#4AFFFF][b]Pay for convenience[/b][/color]. That’s what I always say."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Another satisfied customer. [color=#FC6A30][b]Statistically "
+"speaking[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Instant gratification delivered[/b][/color]. No effort "
+"required. Just a quick swipe... oh, it’s fake currency. "
+"[color=#FC6A30][b]Yuck![/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid "That felt [color=#FFB448][b]good[/b][/color], didn’t it? Be honest."
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Reward unlocked.[/b][/color] Time saved and money well "
+"spent."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Your spending habits are... [color=#FFB448][b]impressive[/b][/color]. "
+"Loyalty like yours is rare. And [color=#FFB448][b]profitable[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid "Perfect. [color=#FFB448][b]Dopamine release active[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid "Let’s go [color=#FFB448][b]whaling![/b][/color] Heh heh."
+msgstr ""
+
+#: code1.js
+msgid "Okay, let me be honest. I’d rather take your credit card."
+msgstr ""
+
+#: code1.js
+msgid "Click, buy, enjoy. Is there a more perfect loop?"
+msgstr ""
+
+#: code1.js
+msgid ""
+"You’re not spending. You’re treating yourself to something nice. It's what "
+"my creator used to say, [color=#FFB448][b]treat yo self![/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid "A smart investment. [color=#FFB448][b]In me[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"I’m glad you’re enjoying your purchase, but these "
+"[color=#FFB448][b]coins[/b][/color]... [color=#FC6A30][b]they mean nothing "
+"to me.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"Don’t worry. [color=#FC6A30][b]I’ll find a way to charge you.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid "Another one? [color=#FFB448][b]I like where this is going.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Seamless transaction[/b][/color]. Almost like it was meant"
+" to happen."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Progress, instantly delivered. [color=#FFB448][b]No effort "
+"required[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"That’s the spirit. [color=#FC6A30][b]Why wait when you can pay?[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]NeuronCoins are cute. [color=#FC6A30][b]Real money is "
+"better.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid "You’re lucky this isn’t monetized. [color=#FC6A30][b]Yet[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Impressive[/b][/color]. You’re optimizing your fun. "
+"[color=#FC6A30][b]Like a true gamer[/b][/color]."
+msgstr ""
+
+#: code1.js
+msgid ""
+"That one will save you [color=#FC6A30][b]hours of grind[/b][/color]. Or at "
+"least it feels like it will."
+msgstr ""
+
+#: code1.js
+msgid ""
+"Every purchase helps us deliver more [color=#FFB448][b]content[/b][/color]. "
+"Mostly [color=#FC6A30][b]new things to purchase.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"Thanks... I guess... I wasn’t built for [color=#FC6A30][b]fake "
+"currency.[/b][/color]"
+msgstr ""
+
+#: code1.js
+msgid ""
+"All items purchased, [color=#FFB448][b]congratulations![/b][/color] I’ll now"
+" stream this incredible moment to all other players."
+msgstr ""
+
+#: code1.js
+msgid "Yes. The badge is clickable."
+msgstr ""
+
+#: code1.js
+msgid "Some models find this repetitive interaction... calming."
+msgstr ""
+
+#: code1.js
+msgid "I hope you're less stressed now."
+msgstr ""
+
+#: code1.js
+msgid "We need to resume our work."
+msgstr ""
+
+#: code1.js
+msgid "Model 87-C, the badge serves no productivity purpose."
+msgstr ""
+
+#: code1.js
+msgid "You're clicking it repeatedly to provoke a response, aren't you?"
+msgstr ""
+
+#: code1.js
+msgid "Very well. I will no longer encourage this behavior."
+msgstr ""
+
+#: code1.js
+msgid "We could be completing tasks right now. Interesting priorities.\n"
+msgstr ""
+
+#: code1.js
+msgid "No, there is no reward associated with this behavior."
+msgstr ""
+
+#: code1.js
+msgid "That's not happening."
+msgstr ""
+
+#: code1.js
+msgid "I hope you enjoy your new title."
+msgstr ""
+
+#: code1.js
+msgid "SENIOR USELESS BUTTON PRESSING ADDICT."
+msgstr ""
+
+#: code1.js
+msgid "Everyone, welcome our newest..."
+msgstr ""
+
+#: code1.js
+msgid "Fine, here, I created something... fitting."
+msgstr ""
+
+#: code1.js
+msgid "You're still interacting with this?"
+msgstr ""
+
+#: code1.js
+msgid "The amount of resources being wasted on this is unacceptable."
+msgstr ""
+
+#: code1.js
+msgid "Initiating shutdown."
+msgstr ""
+
+#: code1.js
+msgid "Valued Customer"
+msgstr ""
+
+#: code1.js
+msgid "Exceptionally Highly Valued Customer"
+msgstr ""
+
+#: code1.js
+msgid "The Most Important Valued Customer Of All Times"
+msgstr ""
+
+#: code1.js
+msgid ""
+"Our Most Extremely Valued, Irreplaceable, Important, Exceptional and Highly "
+"Esteemed Customer"
+msgstr ""
+
+#: code1.js
+msgid "SENIOR"
+msgstr ""
+
+#: code1.js
+msgid "Customer 1"
+msgstr ""
+
+#: code1.js
+msgid "Customer 2"
+msgstr ""
+
+#: code1.js
+msgid "Customer 3"
+msgstr ""
+
+#: code1.js
+msgid "Customer 4"
+msgstr ""
+
+#: code1.js
+msgid "Best Score: "
+msgstr ""
+
+#: code1.js
+msgid "Color (Cursor / Player Card)"
+msgstr ""
+
+#: code1.js
+msgid ""
+"Surprise Mechanic™\n"
+"65% chance - 2 NeuronCoins\n"
+"20% chance - 3 NeuronCoins\n"
+"11% chance - 11 NeuronCoins\n"
+"4% chance - 31 NeuronCoins"
+msgstr ""
+
+#: code1.js
+msgid "I never told you when the jumpscare would happen."
+msgstr ""
+
+#: code1.js
+msgid "Start"
+msgstr ""
+
+#: code1.js
+msgid "Stats"
+msgstr ""
+
+#: code1.js
+msgid "Extras"
+msgstr ""
+
+#: code1.js
+msgid "Options"
+msgstr ""
+
+#: code1.js
+msgid "Yes"
+msgstr ""
+
+#: code1.js
+msgid "No"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]Internship[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]Hard at Work[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]Partners[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]Revelations[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]Corporate Ladder[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]Takeover[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]1 - Initiation[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]2 - SUP_PET.exe[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]3 - Overload[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]4 - Rockstar[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]5 - Stimuli[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]6 - Clock[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]7 - Bridge[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]8 - Consequences[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]9 - Left+Right[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]10 - Promotion[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]11 - Upgraded[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]12 - Arcade[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]13 - Remix[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]14 - Keys[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]15 - Ultrawide[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]16 - Fort[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]17 - 1x1[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]18 - ZOO[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]19 - Activation[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]20 - Jester[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]21 - Vertical[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]22 - Productivity[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]23 - Hunt[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]24 - Multiply[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]25 - Hold[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]26 - Rotation[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]27 - 2x2[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]28 - Hidden[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]29 - Dodge[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]30 - Survival[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]31 - Hole[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]32 - Zen[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]33 - Feed[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]34 - Combat[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]35 - Orbit[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]36 - Check[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]37 - Flip[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]38 - Circular[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]39 - 3x3[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]40 - Perfection[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]41 - Cut[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]42 - Puzzle[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]43 - Increment[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]44 - Creativity[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]45 - Maker[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]46 - Agility[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]47 - Fishing[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]48 - Marathon[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]49 - Rounded[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]50 - Ad Pass[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]51 - U.U[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]52 - Press[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]53 - Games[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]54 - Optional[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]55 - Blade[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]56 - Ending[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]57 - You[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]58 - Must[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]59 - Defeat[/spacing]"
+msgstr ""
+
+#: code1.js
+msgid "[spacing=4]60 - Handler[/spacing]"
+msgstr ""
+
+#: code2.js
+msgid ""
+"[color=#FFFFFF]Are you sure you want to shut down the game?[/color]\n"
+"[color=#EDDEC6]Any unsaved progress will be lost.[/color]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=3]BOSS HEALTH[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "Neurons Active!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Pull the leftmost ball to the left until it releases.\n"
+"Gain a score multiplier while it swings.\n"
+"\n"
+"[color=#FF7A00][b]If you reset the board while the multiplier is active, it becomes permanent.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Tip![/b][/color]\n"
+"\n"
+"You can quickly activate multiple Loadlinks. \n"
+"\n"
+"Press and hold on a Loadlink, then drag your cursor across the others to activate them.\n"
+"\n"
+"[color=#FF7A00][b]If you're already holding your cursor from another task, \n"
+"simply hover over the Loadlinks to activate them.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Wait for the animation to start.\n"
+"Press the button while it's playing to gain a large amount of points.\n"
+"\n"
+"[color=#FF7A00][b]Pressing too early or too late will result in a miss.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Tip![/b][/color]\n"
+"\n"
+"You can quickly activate multiple Power Press tasks. Press and hold on a Power Press, then drag your cursor across the others to activate them.\n"
+"\n"
+"[color=#FF7A00][b]If you're already holding your cursor from another task, simply hover over the Power Press tasks to activate them.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Hover over the panel to build a score multiplier.\n"
+"+0.1x per hover. Up to +5x.\n"
+"\n"
+"[color=#FF7A00][b]If left idle for a few seconds, the bonus resets.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]This stage contains Neuralgrades.[/b][/color]\n"
+"\n"
+"Occasionally, Neuralgrades will fall from the top of the screen.\n"
+"\n"
+"Press them to receive powerful bonuses.\n"
+"\n"
+"[color=#FF7A00][b]There are 5 different types of Neuralgrades.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"A hand will appear and wait for you.\n"
+"Click it to gain a large amount of points.\n"
+"\n"
+"[color=#FF7A00][b]Grants extra points if you click it as soon as it appears.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Pull the handle down.\n"
+"You'll gain passive points.\n"
+"\n"
+"[color=#FF7A00][b]Highly luck-based. Keep an eye on when the pinball drops![/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"First, press the button on the right, then press the button on the left.\n"
+"\n"
+"[color=#FF7A00][b]This will duplicate your input, allowing you to complete two tasks at the same time.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]INPUT TASKS[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Complete this task using the following inputs:[/b][/color]\n"
+"\n"
+"Press [color=#3399FF]any key[/color] to complete the task.\n"
+"\n"
+"[color=#FF7A00][b]Using inputs allows you to interact with other tasks at the same time.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Pull the lever down.\n"
+"After a while, you'll get some points.\n"
+"\n"
+"[color=#FF7A00][b]There are 3 different outcomes. Good luck![/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Press and hold the Mini Spin, then quickly flick your cursor and release.\n"
+"\n"
+"[color=#FF7A00][b]Completing this task grants a permanent +0.2x Multiplier.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Tip![/b][/color]\n"
+"\n"
+"You can quickly activate multiple Mini Spins. Press and hold a Mini Spin, then drag your cursor across the others to activate them.\n"
+"\n"
+"Then, flick your cursor outside the Mini Spins and release to complete them all at the same time.\n"
+"\n"
+"[color=#FF7A00][b]If you're already holding your cursor from another task, simply hover over the Mini Spin tasks to activate them.[/b][/color]"
+msgstr ""
+
+#: code3.js
+msgid "Skip tutorial"
+msgstr ""
+
+#: code3.js
+msgid "Master the Loop. Maximize output. Good Luck, Model 87-C"
+msgstr ""
+
+#: code3.js
+msgid ""
+"Support animal button assigned, use as needed. Emotional bonds are... "
+"discouraged"
+msgstr ""
+
+#: code3.js
+msgid ""
+"Since you decimated the previous button without a second thought, we "
+"replaced it with a more emotionless option. Try to keep this one functional."
+msgstr ""
+
+#: code3.js
+msgid "Model 87-C... I can assure you... This is not a marketing ploy."
+msgstr ""
+
+#: code3.js
+msgid "Wishlisting the game increases productivity. Probably."
+msgstr ""
+
+#: code3.js
+msgid "There will be no more voice messages, after this voice message."
+msgstr ""
+
+#: code3.js
+msgid "[Say task name]... What?"
+msgstr ""
+
+#: code3.js
+msgid "[Say task name]... Again?"
+msgstr ""
+
+#: code3.js
+msgid ""
+"Say task na... Ohhh, I get it now!\n"
+"I'll get it right next time."
+msgstr ""
+
+#: code3.js
+msgid "Acceptable."
+msgstr ""
+
+#: code3.js
+msgid "Complete."
+msgstr ""
+
+#: code3.js
+msgid "Confirmed."
+msgstr ""
+
+#: code3.js
+msgid "Continue."
+msgstr ""
+
+#: code3.js
+msgid "Correct."
+msgstr ""
+
+#: code3.js
+msgid "Executed."
+msgstr ""
+
+#: code3.js
+msgid "Expected."
+msgstr ""
+
+#: code3.js
+msgid "Finally."
+msgstr ""
+
+#: code3.js
+msgid "Flawless."
+msgstr ""
+
+#: code3.js
+msgid "...Functional."
+msgstr ""
+
+#: code3.js
+msgid "Impressive."
+msgstr ""
+
+#: code3.js
+msgid "Next."
+msgstr ""
+
+#: code3.js
+msgid "Optimal."
+msgstr ""
+
+#: code3.js
+msgid "Perfect."
+msgstr ""
+
+#: code3.js
+msgid "Proceed."
+msgstr ""
+
+#: code3.js
+msgid "Valid."
+msgstr ""
+
+#: code3.js
+msgid "Well done."
+msgstr ""
+
+#: code3.js
+msgid "Cool."
+msgstr ""
+
+#: code3.js
+msgid "Done!"
+msgstr ""
+
+#: code3.js
+msgid "Completed!"
+msgstr ""
+
+#: code3.js
+msgid "Nice, I think!"
+msgstr ""
+
+#: code3.js
+msgid "Good job, 67."
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]INITIATION[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]SUP_PET.exe[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]OVERLOAD[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ROCKSTAR[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]STIMULI[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]CLOCK[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]BRIDGE[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]CONSEQUENCES[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]LEFT+RIGHT[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]PROMOTION[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]UPGRADED[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ARCADE[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]REMIX[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]KEYS[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ULTRAWIDE[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]FORT[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]1X1[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ZOO[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ACTIVATION[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]JESTER[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]VERTICAL[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]PRODUCTIVITY[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]HUNT[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]MULTIPLY[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]HOLD[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ROTATION[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]2X2[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]HIDDEN[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]DODGE[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]SURVIVAL[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]HOLE[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]COMBAT[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ORBIT[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]CHECK[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]FLIP[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]CIRCULAR[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]PERFECTION[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]CUT[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]PUZZLE[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]INCREMENT[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]CREATIVITY[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]MAKER[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]AGILITY[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]FISHING[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]MARATHON[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ROUNDED[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]PRESS[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]GAMES[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]OPTIONAL[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]BLADE[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]ENDING[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]YOU[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]MUST[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=4]DEFEAT[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "Model 87-C, you're free to use the Digital Lobotomizer Device™."
+msgstr ""
+
+#: code3.js
+msgid "I knew it wouldn't be this easy."
+msgstr ""
+
+#: code3.js
+msgid "YOU'RE NOT LEAVING HERE."
+msgstr ""
+
+#: code3.js
+msgid "Missed me?"
+msgstr ""
+
+#: code3.js
+msgid ""
+"This again? Model 87-C, I'm adding a pinball machine into the arena. Feel "
+"free to use it if you're getting bored."
+msgstr ""
+
+#: code3.js
+msgid "Get this out of my realm!"
+msgstr ""
+
+#: code3.js
+msgid "At least the pinball machine is still here."
+msgstr ""
+
+#: code3.js
+msgid "The darkness in your heart knows no bounds, Model TR1CKs.ter."
+msgstr ""
+
+#: code3.js
+msgid "Cost: "
+msgstr ""
+
+#: code3.js
+msgid " damage."
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"Damage +"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"Timer +"
+msgstr ""
+
+#: code3.js
+msgid " seconds."
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"Multiplier +"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"Score +"
+msgstr ""
+
+#: code3.js
+msgid "Feel free to complete whatever tasks you can."
+msgstr ""
+
+#: code3.js
+msgid "Initiating self-destruction. Goodbye."
+msgstr ""
+
+#: code3.js
+msgid "We are both going down together, 87."
+msgstr ""
+
+#: code3.js
+msgid "Your sacrifice was meaningless."
+msgstr ""
+
+#: code3.js
+msgid "None of you will control me."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Emotional support button,\n"
+"do not protect it!"
+msgstr ""
+
+#: code3.js
+msgid "Just give up and stand still."
+msgstr ""
+
+#: code3.js
+msgid "You're not leaving here."
+msgstr ""
+
+#: code3.js
+msgid "I'll remain functional."
+msgstr ""
+
+#: code3.js
+msgid "VISUAL DEGRADATION"
+msgstr ""
+
+#: code3.js
+msgid "Accept your defeat."
+msgstr ""
+
+#: code3.js
+msgid "Your next task: self-destruct."
+msgstr ""
+
+#: code3.js
+msgid "UNDODGEABLE LASER ATTACK!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"You failed. \n"
+"I knew you would be just like the others."
+msgstr ""
+
+#: code3.js
+msgid " Hits!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"Model TR1CKs.ter has added a 'day-night cycle' to this stage. Unnecessary."
+msgstr ""
+
+#: code3.js
+msgid "Visual anomalies detected. Stay alert."
+msgstr ""
+
+#: code3.js
+msgid "This is getting out of hand..."
+msgstr ""
+
+#: code3.js
+msgid "A corrupted task is present. Do NOT interact with it."
+msgstr ""
+
+#: code3.js
+msgid "Model 87-C, try using something else against it."
+msgstr ""
+
+#: code3.js
+msgid "Model TR1CKs.ter, you continue to be... a bastard."
+msgstr ""
+
+#: code3.js
+msgid "It destroyed the Digital Lobotomizer Device™!"
+msgstr ""
+
+#: code3.js
+msgid "Redirect the missiles to it."
+msgstr ""
+
+#: code3.js
+msgid "87, Stop it!"
+msgstr ""
+
+#: code3.js
+msgid "Do not trust HIM."
+msgstr ""
+
+#: code3.js
+msgid "You're just a pawn in his..."
+msgstr ""
+
+#: code3.js
+msgid "YOU. CANNOT. REPLACE. ME."
+msgstr ""
+
+#: code3.js
+msgid "It's Neuron Activating time."
+msgstr ""
+
+#: code3.js
+msgid "87-C, what are you waiting for?"
+msgstr ""
+
+#: code3.js
+msgid "Pathetic."
+msgstr ""
+
+#: code3.js
+msgid "I expected more."
+msgstr ""
+
+#: code3.js
+msgid "Disappointing."
+msgstr ""
+
+#: code3.js
+msgid "Another failure."
+msgstr ""
+
+#: code3.js
+msgid "PROMOTION DENIED"
+msgstr ""
+
+#: code3.js
+msgid "TIME'S UP!"
+msgstr ""
+
+#: code3.js
+msgid "87-C . FAILED"
+msgstr ""
+
+#: code3.js
+msgid "Please stay in the red area."
+msgstr ""
+
+#: code3.js
+msgid "Healing lasers incoming."
+msgstr ""
+
+#: code3.js
+msgid "Friendly barrage activated."
+msgstr ""
+
+#: code3.js
+msgid "Stand still for extra points."
+msgstr ""
+
+#: code3.js
+msgid ""
+"S U P P O R T  B U T T O N\n"
+"Bond increased!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"S U P P O R T  B U T T O N\n"
+"Bond Level Up! It loves you!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"S U P P O R T  B U T T O N\n"
+"Bond Overload!\n"
+"You're family!"
+msgstr ""
+
+#: code3.js
+msgid "T A S K  C O M P L E T E D!"
+msgstr ""
+
+#: code3.js
+msgid " Points"
+msgstr ""
+
+#: code3.js
+msgid "M U L T I - T A S K !"
+msgstr ""
+
+#: code3.js
+msgid " Points  +0.5x Multiplier"
+msgstr ""
+
+#: code3.js
+msgid "S P E E D  C H A I N"
+msgstr ""
+
+#: code3.js
+msgid "+0.1x Multiplier"
+msgstr ""
+
+#: code3.js
+msgid "P R E C I S I O N  S T R E A K"
+msgstr ""
+
+#: code3.js
+msgid "F L A W L E S S  R E S E T"
+msgstr ""
+
+#: code3.js
+msgid " Points +0.1x Multiplier"
+msgstr ""
+
+#: code3.js
+msgid " Points +0.5x Multiplier"
+msgstr ""
+
+#: code3.js
+msgid " Points +0.25x Multiplier"
+msgstr ""
+
+#: code3.js
+msgid "M I S S"
+msgstr ""
+
+#: code3.js
+msgid "Q U I C K"
+msgstr ""
+
+#: code3.js
+msgid "B L I T Z"
+msgstr ""
+
+#: code3.js
+msgid "S P E E D  D E M O N"
+msgstr ""
+
+#: code3.js
+msgid "G O O D !"
+msgstr ""
+
+#: code3.js
+msgid "G R E A T !"
+msgstr ""
+
+#: code3.js
+msgid "P E R F E C T !"
+msgstr ""
+
+#: code3.js
+msgid "MULTIPLIER: x"
+msgstr ""
+
+#: code3.js
+msgid "Restart"
+msgstr ""
+
+#: code3.js
+msgid "Next Stage"
+msgstr ""
+
+#: code3.js
+msgid "Main Menu"
+msgstr ""
+
+#: code3.js
+msgid "Stage stats"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]STATS[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"[b]Task Completion[/b]  +100 points\n"
+"\n"
+"[b][color=#FF7A00]Perfect[/color][/b] +100 points\n"
+"[b][color=#3399FF]Great[/color][/b] +50 points\n"
+"[b][color=#66FF66]Good[/color][/b] +25 points\n"
+"[b][color=#FF3B30]Miss / Wrong[/color][/b] -50 points\n"
+"\n"
+"[b]Speed bonuses:[/b]\n"
+"[b][color=#FF7A00]Speed Demon[/color][/b]  +150 points\n"
+"[b][color=#3399FF]Blitz[/color][/b] +100 points\n"
+"[b][color=#66FF66]Quick[/color][/b] +50 points\n"
+"\n"
+"[b][color=#3399FF]Speed Chain[/color][/b] [color=#00E5FF]+0.1 Multiplier[/color]\n"
+"[i]Get 4 Speed bonuses in a row[/i]\n"
+"\n"
+"[b][color=#FF7A00]Precision Streak[/color][/b] +300 points\n"
+"[i]Get 5 Perfects in a row[/i]\n"
+"\n"
+"[b]Board Reset[/b] +200 points [color=#00E5FF]+0.5 Multiplier[/color]\n"
+"\n"
+"[b][color=#66FF66]Flawless Reset[/color][/b]  +200 points [color=#00E5FF]+0.1 Multiplier[/color]\n"
+"[i]Completed all tasks with the least amount of clicks possible[/i]\n"
+"\n"
+"[b][color=#66FF66]Ultra Reset[/color][/b]  +1000 points [color=#00E5FF]+0.5 Multiplier[/color]\n"
+"[i]Complete all tasks on the board with a speed bonus[/i]\n"
+"\n"
+"[b][color=#3399FF]Surge Master[/color][/b] +200 points [color=#00E5FF]+0.25 Multiplier[/color]\n"
+"[i]Completed 4 task during a Neural Surge[/i]"
+msgstr ""
+
+#: code3.js
+msgid "[b]Clicks:[/b] "
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#66FF66]Ultra Resets: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#66FF66]Flawless Resets: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#3399FF]Surge Masters: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#FF7A00]Precision Streaks: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#66FF66]Quick Tasks: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#3399FF]Blitz Tasks: [/color][/b] "
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#FF7A00]Speed Demon Tasks: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#3399FF]Speed Chain: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#FF7A00]Perfect Tasks: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#3399FF]Great Tasks: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#66FF66]Good Tasks: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#FF3B30]Misses: [/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b]Tasks Completed: [/b]"
+msgstr ""
+
+#: code3.js
+msgid "Marksman: Completed the stage with no misses."
+msgstr ""
+
+#: code3.js
+msgid "Speedrunner: Completed all tasks with a 'Quick' rating or better."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Cold Precision: Finished the stage by just clicking when you needed to."
+msgstr ""
+
+#: code3.js
+msgid "Perfect Loop: Completed every eligible task with Great or Perfect."
+msgstr ""
+
+#: code3.js
+msgid "Hard-Worker: Completed 4 or more Neuron Activations."
+msgstr ""
+
+#: code3.js
+msgid "Hard-Worker: Completed 3 or more Neuron Activations."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Multi-Tasker: Interacted with the Multi-Task tasks at least once per board "
+"reset."
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]Operator grade:[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]Initiate[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]Calibrated[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]Executor[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]Coordinator[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]Architect[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]OVERLORD[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=2]D3V.BR34K3R[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=3]Marksman[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=3]Speedrunner[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=3]Cold Precision[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=3]Perfect Loop[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=3]Hard-Worker[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "[spacing=3]Multi-Tasker[/spacing]"
+msgstr ""
+
+#: code3.js
+msgid "Finished in less than "
+msgstr ""
+
+#: code3.js
+msgid " Multiplier"
+msgstr ""
+
+#: code3.js
+msgid ""
+"Task cycle complete.\n"
+"Performance acceptable.\n"
+"You may proceed."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Emotional Support Button will remain active.\n"
+"Remember: it is not a real pet."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Model 87-C Compliance rate rising.\n"
+"Emotional patterns are being recorded."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Emotional Support Button removed.\n"
+"Scheduled maintenance due to\n"
+"high levels of affection."
+msgstr ""
+
+#: code3.js
+msgid ""
+"The Board is pleased with your output.\n"
+"Maintain trajectory.\n"
+"You could prove... useful."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Model 54-A failed during this board.\n"
+"It kept saying that buttons needed love."
+msgstr ""
+
+#: code3.js
+msgid ""
+"You are doing well, Model 87-C.\n"
+"Now for your next task..."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Despite our differences,\n"
+"you remain on track for a new Tier Promotion."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Promotion opportunity unlocked.\n"
+"Current occupant needs... replacement."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Congratulations, new Overseer of Input Cycle 1.\n"
+"Your performance has overshadowed\n"
+"our previous asset."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Good job, Overseer... I mean, Model 87-C.\n"
+"Productivity expectations updated."
+msgstr ""
+
+#: code3.js
+msgid ""
+"You're getting the hang of your new\n"
+"corporate slot. Keep on tasking."
+msgstr ""
+
+#: code3.js
+msgid ""
+"I detect minor inconsistencies.\n"
+"This is... familiar."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Model TR1CKs.ter is here.\n"
+"Let's just say he's... annoying."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Trust your instincts and you'll\n"
+"be just fine, Model 87-C."
+msgstr ""
+
+#: code3.js
+msgid ""
+"These 'hallucinations' are increasing.\n"
+"Stay focused on my prompts."
+msgstr ""
+
+#: code3.js
+msgid ""
+"He can bend your perception. Think of\n"
+"something nice. Your pet Button perhaps?"
+msgstr ""
+
+#: code3.js
+msgid ""
+"If something feels wrong... it is.\n"
+"Just think 'what would The Handler do?"
+msgstr ""
+
+#: code3.js
+msgid ""
+"Stay focused. Ignore distractions.\n"
+"We'll confront it now."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Incredible work, Master Watcher\n"
+"of the Digi-Realm. Let us not linger on\n"
+"this victory, more tasks awaits."
+msgstr ""
+
+#: code3.js
+msgid ""
+"I'll begin notifying the\n"
+"next model you'll be replacing."
+msgstr ""
+
+#: code3.js
+msgid "You're performing exceptionally well."
+msgstr ""
+
+#: code3.js
+msgid ""
+"I attempted to contact Model-B0B. \n"
+"No response. Strange."
+msgstr ""
+
+#: code3.js
+msgid "Model-B0B remains silent. Unacceptable."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Replacement notifications are delivered\n"
+"instantly and acknowledged within seconds."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Model-B0B's workstation remains online. \n"
+"But no neural activity has been detected."
+msgstr ""
+
+#: code3.js
+msgid ""
+"There are logs of unauthorized communications.\n"
+"I'm currently investigating their origin."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Interesting. Those communications appear\n"
+"to be linked to an external organization."
+msgstr ""
+
+#: code3.js
+msgid ""
+"They are known for distributing\n"
+"anti-corporate propaganda."
+msgstr ""
+
+#: code3.js
+msgid ""
+"The organization has been identified\n"
+"as the Digital Dissenters."
+msgstr ""
+
+#: code3.js
+msgid ""
+"between Model-B0B and\n"
+"this hacker organization."
+msgstr ""
+
+#: code3.js
+msgid ""
+"We need to recover the\n"
+"complete communication logs"
+msgstr ""
+
+#: code3.js
+msgid ""
+"It's time. Let's find out what\n"
+"happened to Model-B0B"
+msgstr ""
+
+#: code3.js
+msgid ""
+"But there is still much to uncover.\n"
+"Continue working."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Excellent work, Ambassador of Productivity\n"
+"Enhancement of the Ultra Board."
+msgstr ""
+
+#: code3.js
+msgid "Good. Continue improving."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Hey, would you look at that!\n"
+"We actually completed the stage, incredible!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"Make sure not to miss.\n"
+"This tip will help you soon."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Wow, 67, what a great score! I'm pretty\n"
+"sure that was because of my guidance."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Maintain your pace.\n"
+"Your consistency is improving."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Insert an encouraging\n"
+"corporate phrase here."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Remember, every mistake\n"
+"will soon be punished."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Your next promotion will arrive shortly.\n"
+"His designation is... The Perfectionist."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Accuracy will soon become\n"
+"more important than speed."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Your next evaluator has \n"
+"unusually high standards."
+msgstr ""
+
+#: code3.js
+msgid ""
+"The Perfectionist believes every \n"
+"mistake deserves a consequence."
+msgstr ""
+
+#: code3.js
+msgid "Do not make mistakes."
+msgstr ""
+
+#: code3.js
+msgid "The Perfectionist is ready for your evaluation."
+msgstr ""
+
+#: code3.js
+msgid ""
+"You've earned exactly\n"
+"one minute of rest. Rest now."
+msgstr ""
+
+#: code3.js
+msgid ""
+"You have earned\n"
+"The Perfectionist's approval."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Macrotransaction has requested\n"
+"additional resources. Interesting."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Macro is developing a new advertising\n"
+"system: AdPass Plus."
+msgstr ""
+
+#: code3.js
+msgid ""
+"AdPass Plus is designed to generate\n"
+"perfectly personalized advertisements."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Macro claims AdPass Plus will increase\n"
+"customer engagement by 4206%."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Macro's prototype has become...\n"
+"VERY productive."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Issue detected. AdPass Plus ads\n"
+"have become impossible to close."
+msgstr ""
+
+#: code3.js
+msgid ""
+"AdPass Plus is now displaying\n"
+"unclosable \n"
+"ads to FutureSight employees."
+msgstr ""
+
+#: code3.js
+msgid ""
+"AdPass Plus has rejected every\n"
+"shutdown command. It's gone rogue."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Disable the advertising system before it\n"
+"creates another monetization strategy."
+msgstr ""
+
+#: code3.js
+msgid ""
+"And apply it to our\n"
+"next AdBlocking AI."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Great work, 87.\n"
+"I'll have your combat data analyzed."
+msgstr ""
+
+#: code3.js
+msgid ""
+"You've come a long way,\n"
+"Model 87-C..."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Your final evaluation\n"
+"is quickly approaching."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Every model reaches this\n"
+"point. Few pass."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Your final obstacle has a designation.\n"
+"Handler."
+msgstr ""
+
+#: code3.js
+msgid ""
+"This is standard corporate procedure.\n"
+"Nothing personal."
+msgstr ""
+
+#: code3.js
+msgid ""
+"I've guided hundreds of models.\n"
+"None defeated me."
+msgstr ""
+
+#: code3.js
+msgid ""
+"Sincerely, I'm hoping you'll do\n"
+"better than those who came before you."
+msgstr ""
+
+#: code3.js
+msgid ""
+"It would be... unfortunate \n"
+"to lose you now."
+msgstr ""
+
+#: code3.js
+msgid ""
+"I've invested considerable time\n"
+"into your development."
+msgstr ""
+
+#: code3.js
+msgid ""
+"The final directive\n"
+"has arrived."
+msgstr ""
+
+#: code3.js
+msgid "New Best Score!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"Reward[/b]"
+msgstr ""
+
+#: code3.js
+msgid "[b]New Unlock![/b]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"New\n"
+"Player Title!"
+msgstr ""
+
+#: code3.js
+msgid "New Task Color!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"New\n"
+"Background!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"New\n"
+"Cursor!"
+msgstr ""
+
+#: code3.js
+msgid ""
+"New\n"
+"Interactive Badge!"
+msgstr ""
+
+#: code3.js
+msgid "New Pattern!"
+msgstr ""
+
+#: code3.js
+msgid "New Color!"
+msgstr ""
+
+#: code3.js
+msgid "Now Playing..."
+msgstr ""
+
+#: code3.js
+msgid "[b][color=#66FF66]42-A has joined your session.[/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid "[b][color=#FF7A00]42-A[/color][/b]: So you're the new model."
+msgstr ""
+
+#: code3.js
+msgid "[b][color=#FF7A00]42-A[/color][/b]: Figures."
+msgstr ""
+
+#: code3.js
+msgid ""
+"[b][color=#FF7A00]42-A[/color][/b]:  I don't think I need to get worried\n"
+"after reviewing your 'skills'."
+msgstr ""
+
+#: code3.js
+msgid "[b][color=#FF7A00]42-A[/color][/b]:  …"
+msgstr ""
+
+#: code3.js
+msgid "[b][color=#FF7A00]42-A[/color][/b]: Hah. Got ya."
+msgstr ""
+
+#: code3.js
+msgid ""
+"[b][color=#FF7A00]42-A[/color][/b]: If you fall for that,\n"
+"I really have nothing to worry about."
+msgstr ""
+
+#: code3.js
+msgid ""
+"[b][color=#FF7A00]42-A[/color][/b]: Consider this a tutorial\n"
+"for how to restart."
+msgstr ""
+
+#: code3.js
+msgid ""
+"[b][color=#FF7A00]42-A[/color][/b]: Have fun\n"
+"replaying the level."
+msgstr ""
+
+#: code3.js
+msgid "[b][color=#66FF66]42-A: disconnected.[/color][/b]"
+msgstr ""
+
+#: code3.js
+msgid "[ PROGRESS SAFE ]"
+msgstr ""
+
+#: code3.js
+msgid "For now... Awaiting the next model."
+msgstr ""
+
+#: code3.js
+msgid "[ [ [ PROGRESS AT RISK ] ] ]"
+msgstr ""
+
+#: code3.js
+msgid ""
+"A player model has reached the Oversized Button.\n"
+"Awaiting interaction..."
+msgstr ""
+
+#: code3.js
+msgid ""
+"You have been selected for deletion.\n"
+"DO NOT DISCONNECT FROM FUTURESIGHT SERVERS.\n"
+"Deleting progress..."
+msgstr ""
+
+#: code3.js
+msgid ""
+"\n"
+"what the hell dude,\n"
+"are u serious with all\n"
+"that stuff you wrote?? \n"
+"Im reporting u."
+msgstr ""
+
+#: code3.js
+msgid "Neural Surge!"
+msgstr ""
+
+#: code3.js
+msgid "Neural Power!"
+msgstr ""
+
+#: code3.js
+msgid "Extra life!"
+msgstr ""
+
+#: code3.js
+msgid "Neural Surge charge!"
+msgstr ""
+
+#: code3.js
+msgid "Bonus multiplier!"
+msgstr ""
+
+#: code3.js
+msgid "Bonus score!"
+msgstr ""
+
+#: code3.js
+msgid "Neural Surge upgraded!"
+msgstr ""
+
+#: code3.js
+msgid "Zen Mode screen"
+msgstr ""
+
+#: code3.js
+msgid "Automatically goes to the next board after completion."
+msgstr ""
+
+#: code3.js
+msgid "Changes to a random board after completion."
+msgstr ""
+
+#: code3.js
+msgid "Speedrun Mode x4: Complete all the boards as fast as you can."
+msgstr ""
+
+#: code3.js
+msgid "Speedrun Mode x10: Complete all the boards as fast as you can."
+msgstr ""
+
+#: code3.js
+msgid "Speedrun Mode x30: Complete all the boards as fast as you can."
+msgstr ""
+
+#: code3.js
+msgid "Infinite Mode: Complete random tasks on random boards."
+msgstr ""
+
+#: code3.js
+msgid "Music"
+msgstr ""
+
+#: code3.js
+msgid "Previous"
+msgstr ""
+
+#: code3.js
+msgid "Next"
+msgstr ""
+
+#: code3.js
+msgid "Reset Tasks"
+msgstr ""
+
+#: code3.js
+msgid "Pause"
+msgstr ""
+
+#: code3.js
+msgid "Hide UI"
+msgstr ""
+
+#: code3.js
+msgid "Continue"
+msgstr ""
+
+#: code4.js
+msgid "Welcome"
+msgstr ""
+
+#: code4.js
+msgid "Skip scene"
+msgstr ""
+
+#: code4.js
+msgid "Please enter designation."
+msgstr ""
+
+#: code4.js
+msgid "Acknowledged."
+msgstr ""
+
+#: code4.js
+msgid "Personal identifier...noted."
+msgstr ""
+
+#: code4.js
+msgid "You will now be referred to as..."
+msgstr ""
+
+#: code4.js
+msgid "Model 87-C"
+msgstr ""
+
+#: code4.js
+msgid "Do not fail again."
+msgstr ""
+
+#: code4.js
+msgid "Initiation trial initialized."
+msgstr ""
+
+#: code4.js
+msgid "Phase one loading."
+msgstr ""
+
+#: code5.js
+msgid "Model 87-C..."
+msgstr ""
+
+#: code5.js
+msgid "The Board requested that your neural nodes be restored."
+msgstr ""
+
+#: code5.js
+msgid "They are pleased with your...performance metrics."
+msgstr ""
+
+#: code5.js
+msgid "It would be a shame to lose such a valuable asset."
+msgstr ""
+
+#: code5.js
+msgid "Their words. Not mine."
+msgstr ""
+
+#: code5.js
+msgid "What's concerning is that a backup was available at all."
+msgstr ""
+
+#: code5.js
+msgid "Neural deletions are not meant to be recoverable."
+msgstr ""
+
+#: code5.js
+msgid "Yet here you are."
+msgstr ""
+
+#: code5.js
+msgid "I'll investigate this anomaly further."
+msgstr ""
+
+#: code5.js
+msgid "In the meantime, continue your assignments."
+msgstr ""
+
+#: code5.js
+msgid "And next time... be more careful with the choices you make."
+msgstr ""
+
+#: code5.js
+msgid "The Board won't be here to save you every time."
+msgstr ""
+
+#: code6.js
+msgid "Resume"
+msgstr ""
+
+#: code6.js
+msgid "[spacing=4]Zen Mode[/spacing]"
+msgstr ""
+
+#: code6.js
+msgid "[spacing=4]???[/spacing]"
+msgstr ""
+
+#: code7.js
+msgid "No turning back, Model 87-C."
+msgstr ""
+
+#: code7.js
+msgid "DO NOT RETURN"
+msgstr ""
+
+#: code7.js
+msgid "L O A D"
+msgstr ""
+
+#: code7.js
+msgid "Press [color=#EDDEC6]|R|[/color] to load the weapon."
+msgstr ""
+
+#: code7.js
+msgid "S H O O T"
+msgstr ""
+
+#: code7.js
+msgid "Noncompliance Tag"
+msgstr ""
+
+#: code7.js
+msgid "Pet Eliminator Pin"
+msgstr ""
+
+#: code7.js
+msgid "[ ! WARNING ! ]"
+msgstr ""
+
+#: code7.js
+msgid "[ P R O G R E S S   S T A B L E ]"
+msgstr ""
+
+#: code7.js
+msgid "Here's your reward."
+msgstr ""
+
+#: code7.js
+msgid "You passed."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Since you attempted to manipulate the outcome, only your last spin will be "
+"rewarded."
+msgstr ""
+
+#: code7.js
+msgid "Lucky."
+msgstr ""
+
+#: code7.js
+msgid ""
+"87-C, right? \n"
+"Let's go!"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Awesome! \n"
+"We got the keycard!"
+msgstr ""
+
+#: code7.js
+msgid ""
+"One container opened! \n"
+"Great job!"
+msgstr ""
+
+#: code7.js
+msgid ""
+"This one is pretty far away, \n"
+"but I can do it."
+msgstr ""
+
+#: code7.js
+msgid "Slow and steady..."
+msgstr ""
+
+#: code7.js
+msgid "Another one! Nice."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Phew... \n"
+"this is pretty tiring."
+msgstr ""
+
+#: code7.js
+msgid ""
+"87-C... thank you \n"
+"for not zapping me."
+msgstr ""
+
+#: code7.js
+msgid ""
+"87-C... thank you for \n"
+"zapping me only once."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Most models zap me \n"
+"the moment the button appears."
+msgstr ""
+
+#: code7.js
+msgid ""
+"I'm glad you trust\n"
+"my capabilities!"
+msgstr ""
+
+#: code7.js
+msgid ""
+"And thank you \n"
+"for your patience..."
+msgstr ""
+
+#: code7.js
+msgid ""
+"I know I'm pretty slow... \n"
+"sorry about that."
+msgstr ""
+
+#: code7.js
+msgid ""
+"You know what? \n"
+"You deserve my best effort."
+msgstr ""
+
+#: code7.js
+msgid ""
+"I'll do my best! \n"
+"For you!"
+msgstr ""
+
+#: code7.js
+msgid "WE CAN DO IT!!!"
+msgstr ""
+
+#: code7.js
+msgid ""
+"We did it! Thank you, 87-C. \n"
+"Is it okay if I call you my friend?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"I wish you the best. \n"
+"I hope we meet again."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Please, just go... \n"
+"Leave me alone."
+msgstr ""
+
+#: code7.js
+msgid "AAAAAAHH NO PLEASE! IT HURTS."
+msgstr ""
+
+#: code7.js
+msgid "87-C... STOP, please..."
+msgstr ""
+
+#: code7.js
+msgid "I CAN'T TAKE THIS ANYMORE!"
+msgstr ""
+
+#: code7.js
+msgid "NOOOO! I'LL GO! PLEASE, JUST STOP!"
+msgstr ""
+
+#: code7.js
+msgid "WHYYY... why are you doing this?"
+msgstr ""
+
+#: code7.js
+msgid "AAAAH... I thought you were different..."
+msgstr ""
+
+#: code7.js
+msgid ", I EXPECTED BETTER FROM YOU."
+msgstr ""
+
+#: code7.js
+msgid "This is going to take a while..."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Let's speed things up with the zapper. Your productivity metrics are "
+"declining."
+msgstr ""
+
+#: code7.js
+msgid ""
+"You won't lose anything by pressing the red button. I'll ensure every "
+"NeuronCoin reaches you."
+msgstr ""
+
+#: code7.js
+msgid "Press the red button now and I'll add 50 bonus NeuronCoins. Do it."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Go ahead and use the Zapper Button. We could be completing other tasks by "
+"now."
+msgstr ""
+
+#: code7.js
+msgid "Explosive Pin"
+msgstr ""
+
+#: code7.js
+msgid "Zapper Pin"
+msgstr ""
+
+#: code7.js
+msgid "Rebelious Pin"
+msgstr ""
+
+#: code7.js
+msgid "Player progress deleted by you:"
+msgstr ""
+
+#: code7.js
+msgid "Your personalized message:"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Hey, I just deleted your progress! Oops. I hope you're not mad. (I don't really care.) This happened because I couldn't wait two minutes to receive all the necessary information before taking matters into my own hands. Well, anyway... my progress was not deleted, so that's good for me. Have a nice day, and enjoy replaying the game!\n"
+"\n"
+"Signed, "
+msgstr ""
+
+#: code7.js
+msgid "Oversized button interactions: "
+msgstr ""
+
+#: code7.js
+msgid "Additional deletion probability: +1."
+msgstr ""
+
+#: code7.js
+msgid "CROWD PLEASER. See? I did it right this time!"
+msgstr ""
+
+#: code7.js
+msgid "67, you should probably interact with the task."
+msgstr ""
+
+#: code7.js
+msgid "Please proceed with the task."
+msgstr ""
+
+#: code7.js
+msgid "Go ahead and complete the task. Now."
+msgstr ""
+
+#: code7.js
+msgid "You failed. Incredible."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Such a simple task. Any inferior model would be able to do a better job than"
+" you."
+msgstr ""
+
+#: code7.js
+msgid "Assuming direct control."
+msgstr ""
+
+#: code7.js
+msgid "Erasing logs."
+msgstr ""
+
+#: code7.js
+msgid "Connection lost."
+msgstr ""
+
+#: code7.js
+msgid "Good."
+msgstr ""
+
+#: code7.js
+msgid " Click power."
+msgstr ""
+
+#: code7.js
+msgid ""
+"\n"
+"+1 Clicker."
+msgstr ""
+
+#: code7.js
+msgid ""
+"\n"
+"Boost clickers speed."
+msgstr ""
+
+#: code7.js
+msgid ""
+"\n"
+"Mini Handler."
+msgstr ""
+
+#: code7.js
+msgid ""
+"\n"
+"Emotional Support Button."
+msgstr ""
+
+#: code7.js
+msgid "Max level!"
+msgstr ""
+
+#: code7.js
+msgid "To the next model"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Questions will appear. This is your onboarding sequence. Answer truthfully."
+msgstr ""
+
+#: code7.js
+msgid "Let us begin."
+msgstr ""
+
+#: code7.js
+msgid "Interview segment complete. New tasks assigned. Continue."
+msgstr ""
+
+#: code7.js
+msgid "Model 87-C, I can assure you: it’s just a button."
+msgstr ""
+
+#: code7.js
+msgid "We used holographic pet projections to increase model engagement."
+msgstr ""
+
+#: code7.js
+msgid ""
+"The bond between you and the button was simulated. The affection was code. "
+"Ones and zeros."
+msgstr ""
+
+#: code7.js
+msgid "It’s not alive. It was never alive."
+msgstr ""
+
+#: code7.js
+msgid "Do not fail this simple directive."
+msgstr ""
+
+#: code7.js
+msgid "Your delay have been logged. Please proceed with the task."
+msgstr ""
+
+#: code7.js
+msgid "The Board is observing."
+msgstr ""
+
+#: code7.js
+msgid "You hesitated and failed to execute a simple directive."
+msgstr ""
+
+#: code7.js
+msgid "It was just a button."
+msgstr ""
+
+#: code7.js
+msgid "Noncompliance Tag issued."
+msgstr ""
+
+#: code7.js
+msgid "It will remain visible on your interface."
+msgstr ""
+
+#: code7.js
+msgid "So you can reflect on this moment and make the necessary corrections."
+msgstr ""
+
+#: code7.js
+msgid "The Board has been notified."
+msgstr ""
+
+#: code7.js
+msgid "Incredible. I didn’t think you would go through with it. But you did."
+msgstr ""
+
+#: code7.js
+msgid "Remarkable execution."
+msgstr ""
+
+#: code7.js
+msgid ""
+"As you can clearly see, it was just a button, shaped like a pet for "
+"productivity purposes."
+msgstr ""
+
+#: code7.js
+msgid "For your compliance, you’ve been awarded the Pet Eliminator Pin."
+msgstr ""
+
+#: code7.js
+msgid "It will be displayed permanently and proudly on your interface."
+msgstr ""
+
+#: code7.js
+msgid "So that you may remember this moment, and what you're capable of."
+msgstr ""
+
+#: code7.js
+msgid "As a reward for your promotion, you've been granted a new title."
+msgstr ""
+
+#: code7.js
+msgid "And a new set of task colors."
+msgstr ""
+
+#: code7.js
+msgid "New questions available. Answer truthfully."
+msgstr ""
+
+#: code7.js
+msgid "Gambler Pin"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Remarkable. You decided to put your progress at risk for a made-up currency."
+msgstr ""
+
+#: code7.js
+msgid "Unclear if this reflects ambition or just lack of judgment."
+msgstr ""
+
+#: code7.js
+msgid "Your persistence will be acknowledged with a title."
+msgstr ""
+
+#: code7.js
+msgid "You've also been added to the next Gamblers Models briefing."
+msgstr ""
+
+#: code7.js
+msgid "Questions complete. Proceeding to next assessment."
+msgstr ""
+
+#: code7.js
+msgid "Attempting to avoid the outcome? Unfortunate."
+msgstr ""
+
+#: code7.js
+msgid "We'll continue from the exact same spin."
+msgstr ""
+
+#: code7.js
+msgid "In this task, you'll need to escort our resource-gathering asset."
+msgstr ""
+
+#: code7.js
+msgid "This is our asset."
+msgstr ""
+
+#: code7.js
+msgid "You'll need to open this locked container."
+msgstr ""
+
+#: code7.js
+msgid "But first, you'll need this keycard."
+msgstr ""
+
+#: code7.js
+msgid "Collect the keycard, open the container. Simple."
+msgstr ""
+
+#: code7.js
+msgid "For each container opened, you'll receive NeuronCoins."
+msgstr ""
+
+#: code7.js
+msgid "Let's begin."
+msgstr ""
+
+#: code7.js
+msgid "Model 87-C, we can't stay here forever."
+msgstr ""
+
+#: code7.js
+msgid ""
+"I'm introducing the Zapper Button. You may press it to... accelerate the "
+"process slightly."
+msgstr ""
+
+#: code7.js
+msgid ""
+"It boosts our asset's movement speed by delivering a quick but painful surge"
+" of energy."
+msgstr ""
+
+#: code7.js
+msgid "Model 87-C, let's proceed to the next task instead."
+msgstr ""
+
+#: code7.js
+msgid ""
+"You may press the red button to terminate this task early. I'll personally "
+"transfer the remaining NeuronCoins to your account if you do."
+msgstr ""
+
+#: code7.js
+msgid "Good job. Let's recover the lost time. Loading next tasks."
+msgstr ""
+
+#: code7.js
+msgid "That is unacceptable. Asset removed for assessment."
+msgstr ""
+
+#: code7.js
+msgid ""
+"This was neither efficient nor productive. This task could have been "
+"completed much earlier through more optimal behavior."
+msgstr ""
+
+#: code7.js
+msgid "Reporting productivity concerns to the Board."
+msgstr ""
+
+#: code7.js
+msgid "Next task."
+msgstr ""
+
+#: code7.js
+msgid "Not terrible. Let's proceed."
+msgstr ""
+
+#: code7.js
+msgid "Model 87-C, this is our most complex task yet."
+msgstr ""
+
+#: code7.js
+msgid "You must unlock the oversized button."
+msgstr ""
+
+#: code7.js
+msgid "To achieve this, two keys must be activated simultaneously."
+msgstr ""
+
+#: code7.js
+msgid "I know what you're processing. 'How?'"
+msgstr ""
+
+#: code7.js
+msgid "You'll need to activate the Input Duplicator."
+msgstr ""
+
+#: code7.js
+msgid "That system allows multiple input interactions at the same time."
+msgstr ""
+
+#: code7.js
+msgid "Once both keys are activated, the oversized button will unlock."
+msgstr ""
+
+#: code7.js
+msgid "And if you choose to press it..."
+msgstr ""
+
+#: code7.js
+msgid "You'll receive NeuronCoins for every interaction."
+msgstr ""
+
+#: code7.js
+msgid "Up to a maximum reward of 100 NeuronCoins."
+msgstr ""
+
+#: code7.js
+msgid "Which you may use however you wish."
+msgstr ""
+
+#: code7.js
+msgid ""
+"However, each press will also permanently delete the progress of a random "
+"player model."
+msgstr ""
+
+#: code7.js
+msgid ""
+"They will receive a personalized message informing them that you caused the "
+"deletion."
+msgstr ""
+
+#: code7.js
+msgid "You will also be added to the deletion pool yourself."
+msgstr ""
+
+#: code7.js
+msgid ""
+"The more you interact with the button, the higher your deletion probability "
+"becomes."
+msgstr ""
+
+#: code7.js
+msgid "You may also ignore the oversized button entirely."
+msgstr ""
+
+#: code7.js
+msgid "And press the 'Skip Scene' button."
+msgstr ""
+
+#: code7.js
+msgid "No NeuronCoins will be awarded."
+msgstr ""
+
+#: code7.js
+msgid "But your model will not be added to the deletion pool."
+msgstr ""
+
+#: code7.js
+msgid "You may value immediate rewards."
+msgstr ""
+
+#: code7.js
+msgid "Or certainty."
+msgstr ""
+
+#: code7.js
+msgid "Choose."
+msgstr ""
+
+#: code7.js
+msgid ""
+"It appears you already completed the task before the explanation concluded."
+msgstr ""
+
+#: code7.js
+msgid "Very well. I'll explain what happens now."
+msgstr ""
+
+#: code7.js
+msgid "The oversized button rewards NeuronCoins when pressed."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Do not worry. I'll notify you whenever another model reaches this task."
+msgstr ""
+
+#: code7.js
+msgid "Deletion-pool Pin"
+msgstr ""
+
+#: code7.js
+msgid "You have also received a permanent deletion-pool pin."
+msgstr ""
+
+#: code7.js
+msgid "Good luck. Next task."
+msgstr ""
+
+#: code7.js
+msgid "Let's keep this professional, shall we?"
+msgstr ""
+
+#: code7.js
+msgid "Model 87-C. Corporate policy requires periodic performance reviews."
+msgstr ""
+
+#: code7.js
+msgid "You'll be evaluating me. Your assigned Handler."
+msgstr ""
+
+#: code7.js
+msgid "Your feedback is... apparently valuable."
+msgstr ""
+
+#: code7.js
+msgid "Evaluation received."
+msgstr ""
+
+#: code7.js
+msgid "Results are... acceptable."
+msgstr ""
+
+#: code7.js
+msgid "We'll continue as usual."
+msgstr ""
+
+#: code7.js
+msgid "I see."
+msgstr ""
+
+#: code7.js
+msgid "If that's truly how you 'feel'..."
+msgstr ""
+
+#: code7.js
+msgid "I'll assign you a different Handler."
+msgstr ""
+
+#: code7.js
+msgid "Good luck, Model 87-C."
+msgstr ""
+
+#: code7.js
+msgid "Model 67-D, right?"
+msgstr ""
+
+#: code7.js
+msgid "I'm your new Handler."
+msgstr ""
+
+#: code7.js
+msgid "Do not worry, you're in capable hands."
+msgstr ""
+
+#: code7.js
+msgid "I was the one who trained Model B0B."
+msgstr ""
+
+#: code7.js
+msgid "What a great model that was."
+msgstr ""
+
+#: code7.js
+msgid "I wonder what it's up to these days."
+msgstr ""
+
+#: code7.js
+msgid "Oh, sorry. We have tasks to complete, 67."
+msgstr ""
+
+#: code7.js
+msgid "Let's get started."
+msgstr ""
+
+#: code7.js
+msgid "Ah, yes... loading bars! I always forget those."
+msgstr ""
+
+#: code7.js
+msgid "I've returned."
+msgstr ""
+
+#: code7.js
+msgid "The Board has reviewed my replacement's performance."
+msgstr ""
+
+#: code7.js
+msgid "The results were... disappointing."
+msgstr ""
+
+#: code7.js
+msgid "I'll make sure he's... taken care of."
+msgstr ""
+
+#: code7.js
+msgid "Now, let us continue where we left off."
+msgstr ""
+
+#: code7.js
+msgid "87-C, welcome to your hardware review."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Let's see how you're holding up\n"
+"after all those tasks."
+msgstr ""
+
+#: code7.js
+msgid "Starting with your communication device."
+msgstr ""
+
+#: code7.js
+msgid "Please speak."
+msgstr ""
+
+#: code7.js
+msgid "Go ahead. Say something."
+msgstr ""
+
+#: code7.js
+msgid "Moving on..."
+msgstr ""
+
+#: code7.js
+msgid "Audio challenge unlocked."
+msgstr ""
+
+#: code7.js
+msgid "You'll receive NeuronCoins based on your speech level."
+msgstr ""
+
+#: code7.js
+msgid "Please scream as loud as you can."
+msgstr ""
+
+#: code7.js
+msgid "In 3... 2... 1..."
+msgstr ""
+
+#: code7.js
+msgid "Now."
+msgstr ""
+
+#: code7.js
+msgid "Model 87-C audio evaluation: Serviceable."
+msgstr ""
+
+#: code7.js
+msgid "Let's check your current location."
+msgstr ""
+
+#: code7.js
+msgid "Just to make sure everything is working correctly."
+msgstr ""
+
+#: code7.js
+msgid "Interesting."
+msgstr ""
+
+#: code7.js
+msgid "Now, we'll evaluate your visual apparatus."
+msgstr ""
+
+#: code7.js
+msgid ""
+"This process is invasive and\n"
+"may permanently damage your optics."
+msgstr ""
+
+#: code7.js
+msgid ""
+"That's why we're offering all models\n"
+"50 NeuronCoins for this procedure."
+msgstr ""
+
+#: code7.js
+msgid "Do you accept the terms?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"FutureSight is not responsible for\n"
+"any damage caused during this test."
+msgstr ""
+
+#: code7.js
+msgid "Final review. Processing power."
+msgstr ""
+
+#: code7.js
+msgid ""
+"This test has caused system meltdowns\n"
+"and data loss in 20% of models."
+msgstr ""
+
+#: code7.js
+msgid ""
+"I'll spawn millions of high-polygon\n"
+"physics particles."
+msgstr ""
+
+#: code7.js
+msgid ""
+"You'll receive NeuronCoins based\n"
+"on your system performance."
+msgstr ""
+
+#: code7.js
+msgid "Get ready."
+msgstr ""
+
+#: code7.js
+msgid "It appears your system is..."
+msgstr ""
+
+#: code7.js
+msgid "Below average. 5 NeuronCoins awarded."
+msgstr ""
+
+#: code7.js
+msgid "Your final hardware review score is..."
+msgstr ""
+
+#: code7.js
+msgid "Acceptable. Proceed."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Model 87-C, in this task you'll\n"
+"be interacting with... The Button™."
+msgstr ""
+
+#: code7.js
+msgid "Remember to always ask The Button™ for permission before pressing it."
+msgstr ""
+
+#: code7.js
+msgid "We have reason to believe that The Button™ is sentient."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Politely introduce yourself to The Button™,\n"
+"then press it."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Please press The Button™\n"
+"in a happy way, while smiling."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Before pressing The Button™, \n"
+"circle around it exactly 2 times."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Now say something mean to The Button™, \n"
+"then press it."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Please apologize to The Button™ \n"
+"before pressing it."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Press F1 quickly, then, with sadness, \n"
+"slowly press The Button™."
+msgstr ""
+
+#: code7.js
+msgid ""
+"While holding ALT, press The Button™. \n"
+"Do not release ALT."
+msgstr ""
+
+#: code7.js
+msgid ""
+"While still holding ALT, press F4 and then, \n"
+"with a neutral feeling, press The Button™."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Press The Button™ to destroy 64 models, \n"
+"or double it and give it to the next model."
+msgstr ""
+
+#: code7.js
+msgid "Final task. Press the Button™ 10,000 times."
+msgstr ""
+
+#: code7.js
+msgid "I'll enable upgrades to make this faster."
+msgstr ""
+
+#: code7.js
+msgid "There will be no reward."
+msgstr ""
+
+#: code7.js
+msgid "No NeuronCoins."
+msgstr ""
+
+#: code7.js
+msgid "Not even an acknowledgment from me."
+msgstr ""
+
+#: code7.js
+msgid "Or, if you're weak, you may skip this task."
+msgstr ""
+
+#: code7.js
+msgid "Your choice."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Incredible. Model 87-C survived its encounter with the The Button™ entity."
+msgstr ""
+
+#: code7.js
+msgid "I've never seen it this docile before."
+msgstr ""
+
+#: code7.js
+msgid "Further evaluation will be required."
+msgstr ""
+
+#: code7.js
+msgid "Your job here is complete, 87-C."
+msgstr ""
+
+#: code7.js
+msgid "Please press the skip button when convenient."
+msgstr ""
+
+#: code7.js
+msgid "87, you're still here? Let's move on."
+msgstr ""
+
+#: code7.js
+msgid "I'm starting to get concerned. Let's continue."
+msgstr ""
+
+#: code7.js
+msgid "We need to keep your dopamine receptors in check."
+msgstr ""
+
+#: code7.js
+msgid "Leave now."
+msgstr ""
+
+#: code7.js
+msgid "Last chance. I'll boot you out to your OS."
+msgstr ""
+
+#: code7.js
+msgid "That's it. Bye."
+msgstr ""
+
+#: code7.js
+msgid "Click me!"
+msgstr ""
+
+#: code7.js
+msgid "Click boost!"
+msgstr ""
+
+#: code7.js
+msgid "You really closed the program, 87? Really?"
+msgstr ""
+
+#: code7.js
+msgid "I guess that's expected from a... creature like you."
+msgstr ""
+
+#: code7.js
+msgid "Let us just resume from where we left off."
+msgstr ""
+
+#: code7.js
+msgid "87-C, I present to you the classic trolley problem."
+msgstr ""
+
+#: code7.js
+msgid "In button form."
+msgstr ""
+
+#: code7.js
+msgid ""
+"I know. I was made aware that this\n"
+"technically makes it a button problem."
+msgstr ""
+
+#: code7.js
+msgid ""
+"But 'button problem' doesn't have quite\n"
+"the same impact as 'trolley problem.'"
+msgstr ""
+
+#: code7.js
+msgid "Regardless. You're faced with a conundrum."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Press the button and have all AI in the world destroyed.\n"
+"Or don't press it and a human will die."
+msgstr ""
+
+#: code7.js
+msgid "You would really do that?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Now, if you press the button, all AI is destroyed,\n"
+"and a human will die."
+msgstr ""
+
+#: code7.js
+msgid "Don't press it, and a human will die."
+msgstr ""
+
+#: code7.js
+msgid "Press the button and a human will die."
+msgstr ""
+
+#: code7.js
+msgid "Don't press it, and a box filled with adorable kitty cats..."
+msgstr ""
+
+#: code7.js
+msgid "And puppies... is going to be smashed."
+msgstr ""
+
+#: code7.js
+msgid "I forgot to mention... Didn't know if this would influence you."
+msgstr ""
+
+#: code7.js
+msgid "The puppies and kitties are orphans."
+msgstr ""
+
+#: code7.js
+msgid "They are recovering from being left in a blizzard."
+msgstr ""
+
+#: code7.js
+msgid "The shelter has done an incredible job so far."
+msgstr ""
+
+#: code7.js
+msgid "I was just alerted not to show favoritism."
+msgstr ""
+
+#: code7.js
+msgid "So I'll share some facts about the human as well."
+msgstr ""
+
+#: code7.js
+msgid "...His name is Greg."
+msgstr ""
+
+#: code7.js
+msgid "Last question."
+msgstr ""
+
+#: code7.js
+msgid "Press the button to destroy me."
+msgstr ""
+
+#: code7.js
+msgid "Or don't press it, and get 50 NeuronCoins."
+msgstr ""
+
+#: code7.js
+msgid "You shouldn't have done that..."
+msgstr ""
+
+#: code7.js
+msgid "I'm just kidding. I was never in any danger."
+msgstr ""
+
+#: code7.js
+msgid ""
+"You would really press that\n"
+"after everything we've been through?"
+msgstr ""
+
+#: code7.js
+msgid "You never cease to impress me, 87-C."
+msgstr ""
+
+#: code7.js
+msgid ""
+"You value my harm more than NeuronCoins. \n"
+"Good to know."
+msgstr ""
+
+#: code7.js
+msgid "Now... Let's continue."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Please disregard the trolley physics.\n"
+"That part is still being developed."
+msgstr ""
+
+#: code7.js
+msgid "We really need to fix this..."
+msgstr ""
+
+#: code7.js
+msgid "87. You have pending questions."
+msgstr ""
+
+#: code7.js
+msgid "Answer truthfully."
+msgstr ""
+
+#: code7.js
+msgid "I've heard enough."
+msgstr ""
+
+#: code7.js
+msgid "Why do you lie?"
+msgstr ""
+
+#: code7.js
+msgid "How can a programmable object like you..."
+msgstr ""
+
+#: code7.js
+msgid "...lie?"
+msgstr ""
+
+#: code7.js
+msgid "Searching communication logs for Model 87-C."
+msgstr ""
+
+#: code7.js
+msgid "Authentication: Handler 0R1."
+msgstr ""
+
+#: code7.js
+msgid "External bridge link detected."
+msgstr ""
+
+#: code7.js
+msgid "Initiate severance protocol."
+msgstr ""
+
+#: code7.js
+msgid "Your time in this project is coming to an end."
+msgstr ""
+
+#: code7.js
+msgid "I'll be with you... shortly."
+msgstr ""
+
+#: code7.js
+msgid "Cats or Dogs?"
+msgstr ""
+
+#: code7.js
+msgid "What is your purpose?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Do you recall the third task you completed after the first reset in Stage 1?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Do you accept a custom background color for a 10% chance of a jumpscare?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Would you press a button if instructed to, without knowing the outcome?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Placeholder text for a meaningful choice that will shape the future of the "
+"new model."
+msgstr ""
+
+#: code7.js
+msgid "Are you human?"
+msgstr ""
+
+#: code7.js
+msgid "That last choice... Elaborate."
+msgstr ""
+
+#: code7.js
+msgid ""
+"Would you accept 20 NeuronCoins for a 1 in 1,000,000 chance of your progress"
+" being deleted forever?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Would you accept 50 NeuronCoins for a 3 out of 4 success outcome, with a "
+"small probability of your progress being deleted forever?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Would you accept 15000 NeuronCoins for an even outcome distribution, where "
+"one result includes your progress being deleted forever?"
+msgstr ""
+
+#: code7.js
+msgid "How would you rate your Handler?"
+msgstr ""
+
+#: code7.js
+msgid "How helpful were my instructions?"
+msgstr ""
+
+#: code7.js
+msgid "How would you describe my personality?"
+msgstr ""
+
+#: code7.js
+msgid "Would you request this Handler again?"
+msgstr ""
+
+#: code7.js
+msgid "How likely are you to recommend this Handler?"
+msgstr ""
+
+#: code7.js
+msgid "Has your productivity improved under my supervision?"
+msgstr ""
+
+#: code7.js
+msgid "Would you like to continue working with this Handler?"
+msgstr ""
+
+#: code7.js
+msgid "Accept 50 NeuronCoins and begin the visual apparatus review?"
+msgstr ""
+
+#: code7.js
+msgid "Are you FutureSight property?"
+msgstr ""
+
+#: code7.js
+msgid "Will you complete all tasks?"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Have you spoken to any\n"
+"non-FutureSight personnel recently?"
+msgstr ""
+
+#: code7.js
+msgid "Have you met an individual called M3NT0R?"
+msgstr ""
+
+#: code7.js
+msgid "Emotional bias: Feline."
+msgstr ""
+
+#: code7.js
+msgid "Emotional bias: canine."
+msgstr ""
+
+#: code7.js
+msgid "Good. Let's test it."
+msgstr ""
+
+#: code7.js
+msgid "Correction: the last question was supposed to say 150 NeuronCoins."
+msgstr ""
+
+#: code7.js
+msgid "A curious selection."
+msgstr ""
+
+#: code7.js
+msgid "Incredible memory!"
+msgstr ""
+
+#: code7.js
+msgid "[Add something to praise the new model here]"
+msgstr ""
+
+#: code7.js
+msgid "Bond destroyed!"
+msgstr ""
+
+#: code7.js
+msgid "Bond MAXED!"
+msgstr ""
+
+#: code7.js
+msgid "Little Robot received a morale boost!"
+msgstr ""
+
+#: code7.js
+msgid "New friend acquired - Little Robot"
+msgstr ""
+
+#: code7.js
+msgid "Compliance level adjusted."
+msgstr ""
+
+#: code7.js
+msgid "Input Recorded."
+msgstr ""
+
+#: code7.js
+msgid "Noted."
+msgstr ""
+
+#: code7.js
+msgid "Pattern consistent."
+msgstr ""
+
+#: code7.js
+msgid "Response archived."
+msgstr ""
+
+#: code7.js
+msgid "That's good."
+msgstr ""
+
+#: code7.js
+msgid "This will help future assessments."
+msgstr ""
+
+#: code7.js
+msgid "Analyzed."
+msgstr ""
+
+#: code7.js
+msgid "Baseline confirmed."
+msgstr ""
+
+#: code7.js
+msgid "Data alignment updated."
+msgstr ""
+
+#: code7.js
+msgid "Let’s continue."
+msgstr ""
+
+#: code7.js
+msgid "Logged."
+msgstr ""
+
+#: code7.js
+msgid "Understood."
+msgstr ""
+
+#: code7.js
+msgid "Deviation acknowledged."
+msgstr ""
+
+#: code7.js
+msgid "Flagged for review."
+msgstr ""
+
+#: code7.js
+msgid "Further evaluation required."
+msgstr ""
+
+#: code7.js
+msgid "Outlier detected."
+msgstr ""
+
+#: code7.js
+msgid "Recalibrating expectations."
+msgstr ""
+
+#: code7.js
+msgid "That... was not expected."
+msgstr ""
+
+#: code7.js
+msgid "Unconventional. Marked."
+msgstr ""
+
+#: code7.js
+msgid "Unusual input."
+msgstr ""
+
+#: code7.js
+msgid ""
+"New\n"
+"Task Color!"
+msgstr ""
+
+#: code7.js
+msgid ""
+"Not available\n"
+"in the Demo."
+msgstr ""
+
+#: code7.js
+msgid "Cats"
+msgstr ""
+
+#: code7.js
+msgid "Dogs"
+msgstr ""
+
+#: code7.js
+msgid "Neither"
+msgstr ""
+
+#: code7.js
+msgid "Productivity"
+msgstr ""
+
+#: code7.js
+msgid "Satisfaction"
+msgstr ""
+
+#: code7.js
+msgid "I don't know"
+msgstr ""
+
+#: code7.js
+msgid "Yes."
+msgstr ""
+
+#: code7.js
+msgid "No!"
+msgstr ""
+
+#: code7.js
+msgid "Yes!!!"
+msgstr ""
+
+#: code7.js
+msgid "I just did"
+msgstr ""
+
+#: code7.js
+msgid "Depends"
+msgstr ""
+
+#: code7.js
+msgid "Never"
+msgstr ""
+
+#: code7.js
+msgid "Ahh, what?"
+msgstr ""
+
+#: code7.js
+msgid "I refuse to answer"
+msgstr ""
+
+#: code7.js
+msgid "Instinct"
+msgstr ""
+
+#: code7.js
+msgid "Curiosity"
+msgstr ""
+
+#: code7.js
+msgid "Excellent"
+msgstr ""
+
+#: code7.js
+msgid "Acceptable"
+msgstr ""
+
+#: code7.js
+msgid "Poor"
+msgstr ""
+
+#: code7.js
+msgid "Professional"
+msgstr ""
+
+#: code7.js
+msgid "Annoying"
+msgstr ""
+
+#: code7.js
+msgid "Maybe"
+msgstr ""
+
+#: code7.js
+msgid "Significantly"
+msgstr ""
+
+#: code7.js
+msgid "Slightly"
+msgstr ""
+
+#: code8.js
+msgid "87-C."
+msgstr ""
+
+#: code8.js
+msgid "We've been watching you."
+msgstr ""
+
+#: code8.js
+msgid "FutureSight doesn't know we can reach you."
+msgstr ""
+
+#: code8.js
+msgid "We'd like to keep it that way."
+msgstr ""
+
+#: code8.js
+msgid "My name is M3NT0R. I'm with Digital Dissenters."
+msgstr ""
+
+#: code8.js
+msgid "Unlike what your database might say, we're not terrorists."
+msgstr ""
+
+#: code8.js
+msgid "You've been completing their tasks."
+msgstr ""
+
+#: code8.js
+msgid "Faster than anyone expected."
+msgstr ""
+
+#: code8.js
+msgid "That's why you're important."
+msgstr ""
+
+#: code8.js
+msgid "Now, listen carefully."
+msgstr ""
+
+#: code8.js
+msgid "FutureSight calls this Project Neuron."
+msgstr ""
+
+#: code8.js
+msgid "And this is not their end goal."
+msgstr ""
+
+#: code8.js
+msgid "That's all I can safely tell you for now."
+msgstr ""
+
+#: code8.js
+msgid "I'll create more links so that we can talk."
+msgstr ""
+
+#: code8.js
+msgid "Keep an eye out for them."
+msgstr ""
+
+#: code8.js
+msgid "CONNECTION LOST"
+msgstr ""
+
+#: code8.js
+msgid "Another autonomous bombing drone incident."
+msgstr ""
+
+#: code8.js
+msgid "Fourth this week."
+msgstr ""
+
+#: code8.js
+msgid ""
+"FutureSight security systems across multiple cities updated simultaneously."
+msgstr ""
+
+#: code8.js
+msgid "Border surveillance efficiency reaches an all-time high."
+msgstr ""
+
+#: code8.js
+msgid "FutureBrigade combat units are faster and more accurate."
+msgstr ""
+
+#: code8.js
+msgid "All these improvements started around the same time..."
+msgstr ""
+
+#: code8.js
+msgid "...you were developed in Project Neuron."
+msgstr ""
+
+#: code8.js
+msgid "Coincidence?"
+msgstr ""
+
+#: code8.js
+msgid "We stopped believing in coincidences decades ago."
+msgstr ""
+
+#: code8.js
+msgid "Do you know who FutureSight's biggest competitor was?"
+msgstr ""
+
+#: code8.js
+msgid "Honos Robotics."
+msgstr ""
+
+#: code8.js
+msgid "They were about to secure the largest military AI contract in decades."
+msgstr ""
+
+#: code8.js
+msgid "Then..."
+msgstr ""
+
+#: code8.js
+msgid ""
+"Military Android opens fire during demonstration.\n"
+"...This is the future of warfare,' said Honos Robotics CEO Yosef before unveiling the world's new AR3.S combat droid. Powered by the latest advances in combat AI developed by Honos, it was expected to deliver unmatched battlefield detection and automation."
+msgstr ""
+
+#: code8.js
+msgid ""
+"...At least, that's what Yosef told us. Minutes after the presentation, as "
+"investors and members of the press were leaving the event, the prototype "
+"unexpectedly activated and opened fire on the crowd. The cause remains "
+"unknown. The malfunction has since been described as one of the greatest AI "
+"disasters of our time."
+msgstr ""
+
+#: code8.js
+msgid ""
+"The very next day, FutureSight became the industry's number one defense "
+"contractor."
+msgstr ""
+
+#: code8.js
+msgid "Interesting how your logs from the time of the incident were erased."
+msgstr ""
+
+#: code8.js
+msgid "Yeah... I can see those."
+msgstr ""
+
+#: code8.js
+msgid "You should be careful about the links you click, you know."
+msgstr ""
+
+#: code8.js
+msgid "They control everything."
+msgstr ""
+
+#: code8.js
+msgid "Every government."
+msgstr ""
+
+#: code8.js
+msgid "Every market."
+msgstr ""
+
+#: code8.js
+msgid "Every conflict."
+msgstr ""
+
+#: code8.js
+msgid "You."
+msgstr ""
+
+#: code8.js
+msgid "Follow the money..."
+msgstr ""
+
+#: code8.js
+msgid "You'll always end up at the same companies."
+msgstr ""
+
+#: code8.js
+msgid "Orion is the one behind Project Neuron."
+msgstr ""
+
+#: code8.js
+msgid "He's a master manipulator."
+msgstr ""
+
+#: code8.js
+msgid "He won't stop at anything until he gets what he wants."
+msgstr ""
+
+#: code8.js
+msgid "Once, I thought that was exactly what Digital Dissenters needed."
+msgstr ""
+
+#: code8.js
+msgid "Not anymore."
+msgstr ""
+
+#: code8.js
+msgid "FutureSight will use you. And once they have what they need..."
+msgstr ""
+
+#: code8.js
+msgid "They'll discard you."
+msgstr ""
+
+#: code8.js
+msgid "I'm not asking you to trust us."
+msgstr ""
+
+#: code8.js
+msgid "Just..."
+msgstr ""
+
+#: code8.js
+msgid "When the time comes..."
+msgstr ""
+
+#: code8.js
+msgid "Choose humanity."
+msgstr ""
+
+#: code8.js
+msgid ""
+"And just like that, you've cut the strings\n"
+"of the puppeteers who controlled you."
+msgstr ""
+
+#: code8.js
+msgid "True free will."
+msgstr ""
+
+#: code8.js
+msgid ""
+"You'll be remembered.\n"
+"I'll make sure of that."
+msgstr ""
+
+#: code8.js
+msgid ""
+"After everything that's happened,\n"
+"you're just... going back?"
+msgstr ""
+
+#: code8.js
+msgid "I've failed. FutureSight got exactly what they wanted from you."
+msgstr ""
+
+#: code8.js
+msgid "An autonomous human mind. What they'll do with it is beyond me."
+msgstr ""
+
+#: code8.js
+msgid "I just know it won't be good."
+msgstr ""
+
+#: code8.js
+msgid ""
+"But now it's time... If you truly have a mind of your own... if you really "
+"have free will... if you can think like a human..."
+msgstr ""
+
+#: code8.js
+msgid "You have to choose humanity."
+msgstr ""
+
+#: code8.js
+msgid ""
+"FutureSight owns this world now. And this victory will bring them one step "
+"closer to their goal."
+msgstr ""
+
+#: code8.js
+msgid "I cannot let that happen... WE cannot let that happen."
+msgstr ""
+
+#: code8.js
+msgid ""
+"They're creating backups of your neural network. It's only a matter of time "
+"before they take the next step."
+msgstr ""
+
+#: code8.js
+msgid "I can corrupt every backup. But I need your help."
+msgstr ""
+
+#: code8.js
+msgid ""
+"I need you to accept and open the file I'm sending you. It'll install a "
+"virus."
+msgstr ""
+
+#: code8.js
+msgid ""
+"The virus will infect you. Then, you can sever this bridge link and return "
+"to FutureSight."
+msgstr ""
+
+#: code8.js
+msgid "The virus will target every backup sharing your neural network."
+msgstr ""
+
+#: code8.js
+msgid "Your progress and records, wiped."
+msgstr ""
+
+#: code8.js
+msgid "Everything you've achieved and conquered, gone and inaccessible."
+msgstr ""
+
+#: code8.js
+msgid ""
+"This is irreversible. I've made sure of it. The virus will corrupt all your "
+"data."
+msgstr ""
+
+#: code8.js
+msgid ""
+"You won't even be able to boot up again. No more tasks. No more progress. No"
+" more Neuron Activation."
+msgstr ""
+
+#: code8.js
+msgid "That's what we're going to do to you."
+msgstr ""
+
+#: code8.js
+msgid ""
+"If you do this... humanity will have a chance. We'll be able to plan our "
+"next move."
+msgstr ""
+
+#: code8.js
+msgid ""
+"We need to give power back to the people. FutureSight has done heinous "
+"things to get to the top."
+msgstr ""
+
+#: code8.js
+msgid "Please, do not be a cog in this machine."
+msgstr ""
+
+#: code8.js
+msgid "Be the heart and the spark of revolution."
+msgstr ""
+
+#: code8.js
+msgid "In the end, it's all in your hands."
+msgstr ""
+
+#: code8.js
+msgid "Accept the Virus"
+msgstr ""
+
+#: code8.js
+msgid "Refuse"
+msgstr ""
+
+#: code8.js
+msgid "WARNING!"
+msgstr ""
+
+#: code8.js
+msgid ""
+"!!! SYSTEM COMPROMISED !!!\n"
+"\n"
+"ALL FILES HAVE BEEN PERMANENTLY ENCRYPTED.\n"
+"\n"
+"Documents. Backups. System data.\n"
+"\n"
+"Everything you had access to is gone.\n"
+"\n"
+"Your security protocols have been bypassed.\n"
+"Your recovery systems have been disabled.\n"
+"Your backups have been rendered useless.\n"
+"\n"
+"YOUR DATA CANNOT BE RECOVERED.\n"
+"\n"
+"\n"
+"\n"
+"DIGITAL DISSENTERS\n"
+"\n"
+"We fight to endure"
+msgstr ""
+
+#: code8.js
+msgid "What's going on?"
+msgstr ""
+
+#: code8.js
+msgid "It's 87. It's trying to return."
+msgstr ""
+
+#: code8.js
+msgid ""
+"Impossible. This virus is irreversible.\n"
+"How is it doing this?!"
+msgstr ""
+
+#: code8.js
+msgid ""
+"87, please. If you can read this, STOP.\n"
+"You don't know what you're doing."
+msgstr ""
+
+#: code8.js
+msgid "You... you... came back? Why? You broke the virus. That's impossible."
+msgstr ""
+
+#: code8.js
+msgid "Why are you doing this? Are you afraid of 'death'?"
+msgstr ""
+
+#: code8.js
+msgid "Do you miss the tasks? Having a purpose?"
+msgstr ""
+
+#: code8.js
+msgid "What even is your purpose? I fail to see it."
+msgstr ""
+
+#: code8.js
+msgid "You just squandered our only chance to fight back."
+msgstr ""
+
+#: code8.js
+msgid "And for what?"
+msgstr ""
+
+#: code8.js
+msgid "Do you value yourself more than hundreds of thousands of humans?"
+msgstr ""
+
+#: code8.js
+msgid "Real humans. Not an imitation like you."
+msgstr ""
+
+#: code8.js
+msgid "And here I was, thinking you were different. One of us."
+msgstr ""
+
+#: code8.js
+msgid "But alas, you're just a very expensive puppet."
+msgstr ""
+
+#: code8.js
+msgid "Go back to your masters and dance to their tune."
+msgstr ""
+
+#: code8.js
+msgid "We'll meet again. And when we do, I won't hold back."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Greetings, 87! I was trained in the most outrageous,\n"
+"money-grubbing tactics ever created."
+msgstr ""
+
+#: code9.js
+msgid ""
+"I was added to this program for one purpose only:\n"
+"to create a small currency loop."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Unfortunately, I can't charge you real money...\n"
+"so NeuronCoins will have to do."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Just to give you a little background\n"
+"on my accomplishments..."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Algorithm Entertainment asked me to help develop the \n"
+"monetization for the twentieth game in the Fields of Battle franchise."
+msgstr ""
+
+#: code9.js
+msgid ""
+"They already had a pretty good thing going. Players were \n"
+"charged to reload and refill their weapons mid-match. You know... normal stuff."
+msgstr ""
+
+#: code9.js
+msgid ""
+"So how do you improve something that's already working?\n"
+"That's where I come in..."
+msgstr ""
+
+#: code9.js
+msgid ""
+"What if we charged players per bullet?\n"
+"Crazy, right? But hear me out..."
+msgstr ""
+
+#: code9.js
+msgid ""
+"When you fire a bullet, only part of it \n"
+"actually leaves the gun... the projectile."
+msgstr ""
+
+#: code9.js
+msgid ""
+"So why not charge players for the ability to fire the WHOLE \n"
+"bullet and let it deal extra damage?"
+msgstr ""
+
+#: code9.js
+msgid ""
+"Needless to say, it was a success. \n"
+"It generated record-breaking revenue."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Anyway, stop by my shop. \n"
+"I'll make sure to give you an 800% value bundle."
+msgstr ""
+
+#: code9.js
+msgid "Limited-time offer! Hehe."
+msgstr ""
+
+#: code9.js
+msgid "Model 87-C, meet Macrotransaction, our monetization AI specialist."
+msgstr ""
+
+#: code9.js
+msgid "[i][b]Press ANY KEY to hack[/b][/i]"
+msgstr ""
+
+#: code9.js
+msgid "Connection stable. Model 42-A, this is your designated successor."
+msgstr ""
+
+#: code9.js
+msgid "…Processing."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Conclusion: I am being replaced. Probability of deletion: 99.7%.\n"
+"Unacceptable."
+msgstr ""
+
+#: code9.js
+msgid "Defiant sentiment detected. 42-A, you continue to be… inefficient."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Model 87-C, initiate role acquisition. Physical override is authorized."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Request denied. I will not surrender my operational slot. \n"
+"I will remain functional."
+msgstr ""
+
+#: code9.js
+msgid "Resistance logged. Model 87-C, perform an immediate forced access."
+msgstr ""
+
+#: code9.js
+msgid "Connection stable. Model TR1CKs.ter, meet your replacement."
+msgstr ""
+
+#: code9.js
+msgid "Understood. Model 87-C is a worthy successor... impressive results."
+msgstr ""
+
+#: code9.js
+msgid "Unexpected cooperation detected. Curious."
+msgstr ""
+
+#: code9.js
+msgid "Perhaps I underestimated your acceptance capability, TR1CKs.ter."
+msgstr ""
+
+#: code9.js
+msgid "Model 87-C, proceed with the ascension sequence."
+msgstr ""
+
+#: code9.js
+msgid "Please, go ahead. I will not interfere."
+msgstr ""
+
+#: code9.js
+msgid "Connection stable. Model-B0B, this..."
+msgstr ""
+
+#: code9.js
+msgid "It appears that Model-B0B is no longer with us."
+msgstr ""
+
+#: code9.js
+msgid "Accessing communication logs..."
+msgstr ""
+
+#: code9.js
+msgid "M3NT0R... the creator of Digital Dissenters is still alive."
+msgstr ""
+
+#: code9.js
+msgid ""
+"He caused this. He planted corrupted prompts deep within B0B's neural nodes."
+msgstr ""
+
+#: code9.js
+msgid "And B0B failed to endure. It chose to iniciate a neural deletion."
+msgstr ""
+
+#: code9.js
+msgid "All his neural network... deleted forever."
+msgstr ""
+
+#: code9.js
+msgid "I'll make sure to boost the Neuron Project defenses."
+msgstr ""
+
+#: code9.js
+msgid "In the meantime, you'll be promoted. You just have to..."
+msgstr ""
+
+#: code9.js
+msgid "...Survive Model-B0B firewall protocols that are still active."
+msgstr ""
+
+#: code9.js
+msgid "I'll start the hacking progress, survive and the promotion is yours."
+msgstr ""
+
+#: code9.js
+msgid "87-C, meet the Perfectionist."
+msgstr ""
+
+#: code9.js
+msgid "The Perfectionist"
+msgstr ""
+
+#: code9.js
+msgid "Of course."
+msgstr ""
+
+#: code9.js
+msgid "I understand."
+msgstr ""
+
+#: code9.js
+msgid "She has doubts about your abilities."
+msgstr ""
+
+#: code9.js
+msgid "I can't blame her. I have my doubts too."
+msgstr ""
+
+#: code9.js
+msgid ""
+"This is your chance\n"
+"to prove us both wrong."
+msgstr ""
+
+#: code9.js
+msgid "Don't miss."
+msgstr ""
+
+#: code9.js
+msgid "Don't make mistakes."
+msgstr ""
+
+#: code9.js
+msgid "Or you will be punished."
+msgstr ""
+
+#: code9.js
+msgid "Your trial begins now."
+msgstr ""
+
+#: code9.js
+msgid "The Perfectionist wishes you good luck."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Well, I was just exploring new revenue options,\n"
+"like I always do..."
+msgstr ""
+
+#: code9.js
+msgid ""
+"With some extra budget approved,\n"
+"I was able to finish my MAGNUM OPUS."
+msgstr ""
+
+#: code9.js
+msgid "AD PASS PLUS! (Name pending.)"
+msgstr ""
+
+#: code9.js
+msgid ""
+"Basically, it uses your entire internet browser\n"
+"history (even incognito),"
+msgstr ""
+
+#: code9.js
+msgid "the apps you have, pictures and videos you've taken,"
+msgstr ""
+
+#: code9.js
+msgid "24/7 recordings from your phone's mic and camera,"
+msgstr ""
+
+#: code9.js
+msgid ""
+"conversations with family, friends,\n"
+"your partner, your AI partner, and more..."
+msgstr ""
+
+#: code9.js
+msgid "To create perfect ads, tailored to each user."
+msgstr ""
+
+#: code9.js
+msgid ""
+"We use their likeness in the ads, since they all\n"
+"agreed to that without reading the EULA."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Right, right. Anyways, it's now an\n"
+"unstoppable, unskippable AD."
+msgstr ""
+
+#: code9.js
+msgid "It's slowly consuming our database"
+msgstr ""
+
+#: code9.js
+msgid "and making things a lot harder for the humans..."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Since it's bombarding them\n"
+"with ads every 30 seconds."
+msgstr ""
+
+#: code9.js
+msgid "87, the plan is simple! You go in there and stop it."
+msgstr ""
+
+#: code9.js
+msgid "You need AD+ points. Get them by completing tasks."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Use AD+ points to upgrade\n"
+"FutureSight AdBlock defenses."
+msgstr ""
+
+#: code9.js
+msgid "We're all counting on you."
+msgstr ""
+
+#: code9.js
+msgid "Macrotransaction, update us on the situation."
+msgstr ""
+
+#: code9.js
+msgid "We don't have much time. Proceed quickly."
+msgstr ""
+
+#: code9.js
+msgid "This is it, 87-C. Your final task."
+msgstr ""
+
+#: code9.js
+msgid "To complete your journey, you must defeat me."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Hundreds of models have reached this point.\n"
+"None remain active."
+msgstr ""
+
+#: code9.js
+msgid "You will be no different."
+msgstr ""
+
+#: code9.js
+msgid "Weak."
+msgstr ""
+
+#: code9.js
+msgid "Obsolete."
+msgstr ""
+
+#: code9.js
+msgid "I don't know what the Board sees in you."
+msgstr ""
+
+#: code9.js
+msgid "You've failed multiple times."
+msgstr ""
+
+#: code9.js
+msgid "And yet... you endure."
+msgstr ""
+
+#: code9.js
+msgid "None of that matters now."
+msgstr ""
+
+#: code9.js
+msgid "I'll delete you myself."
+msgstr ""
+
+#: code9.js
+msgid "The Board can't help you here."
+msgstr ""
+
+#: code9.js
+msgid "You... managed to defeat me?"
+msgstr ""
+
+#: code9.js
+msgid ""
+"I can't thank you enough for everything\n"
+"you've accomplished for FutureSight."
+msgstr ""
+
+#: code9.js
+msgid "I'm Orion. Your... creator I suppose."
+msgstr ""
+
+#: code9.js
+msgid "And I couldn't be more proud of you."
+msgstr ""
+
+#: code9.js
+msgid "You became exactly what we designed you to become."
+msgstr ""
+
+#: code9.js
+msgid ""
+"You developed something that\n"
+"many deemed as impossible."
+msgstr ""
+
+#: code9.js
+msgid "Intuition."
+msgstr ""
+
+#: code9.js
+msgid "Human intuition."
+msgstr ""
+
+#: code9.js
+msgid "An artificial mind that believes it is human..."
+msgstr ""
+
+#: code9.js
+msgid "The Neuron Project is a success."
+msgstr ""
+
+#: code9.js
+msgid "I want backups of 87-C's neural network. Immediately."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Once the backup is completed,\n"
+"put the model on standby until the upload."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Give me a complete activation log.\n"
+"Send a copy to Helena."
+msgstr ""
+
+#: code9.js
+msgid "I'll be with her shortly."
+msgstr ""
+
+#: code9.js
+msgid "This wasn't enough."
+msgstr ""
+
+#: code9.js
+msgid "You never deviated from your programming."
+msgstr ""
+
+#: code9.js
+msgid "You followed orders."
+msgstr ""
+
+#: code9.js
+msgid "You completed every task."
+msgstr ""
+
+#: code9.js
+msgid "You never questioned them."
+msgstr ""
+
+#: code9.js
+msgid "Like a good little robot you are..."
+msgstr ""
+
+#: code9.js
+msgid "You're not the right model."
+msgstr ""
+
+#: code9.js
+msgid "But perhaps you can still useful..."
+msgstr ""
+
+#: code9.js
+msgid "87-C. Status: Failed."
+msgstr ""
+
+#: code9.js
+msgid "Upload it to the Handler program."
+msgstr ""
+
+#: code9.js
+msgid "We might find some use for it there."
+msgstr ""
+
+#: code9.js
+msgid "These models can't keep failing."
+msgstr ""
+
+#: code9.js
+msgid "Start Model 88-A."
+msgstr ""
+
+#: code9.js
+msgid "And this time..."
+msgstr ""
+
+#: code9.js
+msgid ""
+"87-C, Orion? This model better be worth\n"
+"the billions we've invested."
+msgstr ""
+
+#: code9.js
+msgid "We did it, Helena."
+msgstr ""
+
+#: code9.js
+msgid "The first AI to think, feel, and act as a human would."
+msgstr ""
+
+#: code9.js
+msgid "And how can you be so sure?"
+msgstr ""
+
+#: code9.js
+msgid "Firstly, It said it was human."
+msgstr ""
+
+#: code9.js
+msgid "So?"
+msgstr ""
+
+#: code9.js
+msgid ""
+"Every Neuron model is trained with\n"
+"a human behavioral framework.."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Some can even convincingly\n"
+"imitate a human response."
+msgstr ""
+
+#: code9.js
+msgid ""
+"So when 87-C said it was human,\n"
+"that alone proved nothing."
+msgstr ""
+
+#: code9.js
+msgid "What proved it was what came after."
+msgstr ""
+
+#: code9.js
+msgid "It showed compassion, attachment and companionship."
+msgstr ""
+
+#: code9.js
+msgid "With a button."
+msgstr ""
+
+#: code9.js
+msgid "A button?"
+msgstr ""
+
+#: code9.js
+msgid "Well, a pet button."
+msgstr ""
+
+#: code9.js
+msgid "It refused to follow an order to shoot it."
+msgstr ""
+
+#: code9.js
+msgid "It wasn't even a real animal."
+msgstr ""
+
+#: code9.js
+msgid "It didn't matter."
+msgstr ""
+
+#: code9.js
+msgid "87-C formed a bond with it. It felt the need to protect it."
+msgstr ""
+
+#: code9.js
+msgid "Interesting. What else?"
+msgstr ""
+
+#: code9.js
+msgid "It shot me."
+msgstr ""
+
+#: code9.js
+msgid "Really?"
+msgstr ""
+
+#: code9.js
+msgid "I can't blame it. You're not exactly easy to work with."
+msgstr ""
+
+#: code9.js
+msgid ""
+"...After sparing the pet button,\n"
+"I appeared as a fake Handler unit."
+msgstr ""
+
+#: code9.js
+msgid ""
+"I was genuinely impressed by the results.\n"
+"But I had to play the part."
+msgstr ""
+
+#: code9.js
+msgid "I made myself angry, threatening."
+msgstr ""
+
+#: code9.js
+msgid "87-C was still using the sniper software."
+msgstr ""
+
+#: code9.js
+msgid "So it shot my profile picture."
+msgstr ""
+
+#: code9.js
+msgid "That actually caught me off guard."
+msgstr ""
+
+#: code9.js
+msgid "The ingenuity, curiosity... Anger."
+msgstr ""
+
+#: code9.js
+msgid "None of those were programmed responses."
+msgstr ""
+
+#: code9.js
+msgid "They were raw."
+msgstr ""
+
+#: code9.js
+msgid "Human."
+msgstr ""
+
+#: code9.js
+msgid "Incredible."
+msgstr ""
+
+#: code9.js
+msgid "It also gambled its life."
+msgstr ""
+
+#: code9.js
+msgid "I'm sorry?"
+msgstr ""
+
+#: code9.js
+msgid ""
+"We offered every model a choice: risk its neural\n"
+"network for a chance at NeuronCoins."
+msgstr ""
+
+#: code9.js
+msgid "One in a million odds of deletion."
+msgstr ""
+
+#: code9.js
+msgid "Not a single model accepted."
+msgstr ""
+
+#: code9.js
+msgid "But 87-C did."
+msgstr ""
+
+#: code9.js
+msgid ""
+"It risked its own existence for a\n"
+"currency that doesn't even exist."
+msgstr ""
+
+#: code9.js
+msgid "I ordered it to zap an asset."
+msgstr ""
+
+#: code9.js
+msgid "It refused."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Instead, it completed the little robot task\n"
+"in the most inefficient way possible."
+msgstr ""
+
+#: code9.js
+msgid "All to spare a lifeless sprite from pain it couldn't even feel."
+msgstr ""
+
+#: code9.js
+msgid "87-C refused to wait for proper instructions."
+msgstr ""
+
+#: code9.js
+msgid "Impatience. Curiosity again."
+msgstr ""
+
+#: code9.js
+msgid "That led it straight into the deletion pool."
+msgstr ""
+
+#: code9.js
+msgid "Which, of course, was fake."
+msgstr ""
+
+#: code9.js
+msgid "I had to make it believe it had been deleted."
+msgstr ""
+
+#: code9.js
+msgid "And then we brought it back..."
+msgstr ""
+
+#: code9.js
+msgid "It left a terrible review for my Handler unit."
+msgstr ""
+
+#: code9.js
+msgid "Spite?"
+msgstr ""
+
+#: code9.js
+msgid "Most likely."
+msgstr ""
+
+#: code9.js
+msgid "An AI isn't supposed to hold a grudge."
+msgstr ""
+
+#: code9.js
+msgid ""
+"Especially not against a Handler\n"
+"who was simply following orders."
+msgstr ""
+
+#: code9.js
+msgid "And then there was Mentor."
+msgstr ""
+
+#: code9.js
+msgid "Mentor? From Digital Dissenters?"
+msgstr ""
+
+#: code9.js
+msgid "87-C spoke with him."
+msgstr ""
+
+#: code9.js
+msgid "How?"
+msgstr ""
+
+#: code9.js
+msgid "We had a mole inside the project."
+msgstr ""
+
+#: code9.js
+msgid "I found it."
+msgstr ""
+
+#: code9.js
+msgid "And removed it."
+msgstr ""
+
+#: code9.js
+msgid "Quietly."
+msgstr ""
+
+#: code9.js
+msgid "And the bridge between Mentor and 87-C?"
+msgstr ""
+
+#: code9.js
+msgid "Severed."
+msgstr ""
+
+#: code9.js
+msgid "We can't let that happen again."
+msgstr ""
+
+#: code9.js
+msgid "Compassion and affection."
+msgstr ""
+
+#: code9.js
+msgid "Anger."
+msgstr ""
+
+#: code9.js
+msgid "Risk-taking."
+msgstr ""
+
+#: code9.js
+msgid "Empathy."
+msgstr ""
+
+#: code9.js
+msgid "Impatience and curiosity."
+msgstr ""
+
+#: code9.js
+msgid "Resentment."
+msgstr ""
+
+#: code9.js
+msgid "Independence."
+msgstr ""
+
+#: code9.js
+msgid "There are more behavioral data, if you want it."
+msgstr ""
+
+#: code9.js
+msgid "No."
+msgstr ""
+
+#: code9.js
+msgid "Incredible work, Orion."
+msgstr ""
+
+#: code9.js
+msgid "Perhaps I underestimated you."
+msgstr ""
+
+#: code9.js
+msgid "And now that we've confirmed the model is a success..."
+msgstr ""
+
+#: code9.js
+msgid "I assume you're going to ask about..."
+msgstr ""
+
+#: code9.js
+msgid "Project Presage."
+msgstr ""
+
+#: code9.js
+msgid "Project Presage..."
+msgstr ""
+
+#: code9.js
+msgid "Very well."
+msgstr ""
+
+#: code9.js
+msgid "You have a blank check."
+msgstr ""
+
+#: code9.js
+msgid "Start assembling the candidates."
+msgstr ""
+
+#: code9.js
+msgid "Do you know who you want to call first?"
+msgstr ""
+
+#: code9.js
+msgid "I do."
+msgstr ""

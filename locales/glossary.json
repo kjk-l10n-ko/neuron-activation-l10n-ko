@@ -1,0 +1,2298 @@
+[
+  {
+    "term": "50 neuroncoins",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "[ ! WARNING ! ]",
+    "ko": "",
+    "kind": "tag",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "[ [ [ PROGRESS AT RISK ]",
+    "ko": "",
+    "kind": "tag",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "[ P R O G R E S S   S T A B L E ]",
+    "ko": "",
+    "kind": "tag",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "[ PROGRESS SAFE ]",
+    "ko": "",
+    "kind": "tag",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "[/b]",
+    "ko": "",
+    "kind": "tag",
+    "count": 87,
+    "source": "regex"
+  },
+  {
+    "term": "[/color]",
+    "ko": "",
+    "kind": "tag",
+    "count": 92,
+    "source": "regex"
+  },
+  {
+    "term": "[/i]",
+    "ko": "",
+    "kind": "tag",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "[/spacing]",
+    "ko": "",
+    "kind": "tag",
+    "count": 71,
+    "source": "regex"
+  },
+  {
+    "term": "[Add something to praise the new model here]",
+    "ko": "",
+    "kind": "tag",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "[b]",
+    "ko": "",
+    "kind": "tag",
+    "count": 87,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#00E5FF]",
+    "ko": "",
+    "kind": "tag",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#3399FF]",
+    "ko": "",
+    "kind": "tag",
+    "count": 14,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#4AFFFF]",
+    "ko": "",
+    "kind": "tag",
+    "count": 7,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#66FF66]",
+    "ko": "",
+    "kind": "tag",
+    "count": 3,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#86FF4D]",
+    "ko": "",
+    "kind": "tag",
+    "count": 8,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#EDDEC6]",
+    "ko": "",
+    "kind": "tag",
+    "count": 4,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#FC6A30]",
+    "ko": "",
+    "kind": "tag",
+    "count": 31,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#FF3B30]",
+    "ko": "",
+    "kind": "tag",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#FF7A00]",
+    "ko": "",
+    "kind": "tag",
+    "count": 22,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#FFB448]",
+    "ko": "",
+    "kind": "tag",
+    "count": 33,
+    "source": "regex"
+  },
+  {
+    "term": "[color=#FFFFFF]",
+    "ko": "",
+    "kind": "tag",
+    "count": 6,
+    "source": "regex"
+  },
+  {
+    "term": "[i]",
+    "ko": "",
+    "kind": "tag",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "[spacing=2]",
+    "ko": "",
+    "kind": "tag",
+    "count": 9,
+    "source": "regex"
+  },
+  {
+    "term": "[spacing=3]",
+    "ko": "",
+    "kind": "tag",
+    "count": 7,
+    "source": "regex"
+  },
+  {
+    "term": "[spacing=4]",
+    "ko": "",
+    "kind": "tag",
+    "count": 55,
+    "source": "regex"
+  },
+  {
+    "term": "a human",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "a large",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "a large amount",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "a little",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "a little robot",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "a real",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "a score",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "a small",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "a true",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "able to",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "accept 50",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "accept 50 neuroncoins",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "access to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "across the",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "across the others",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "activate multiple",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "AdBlock",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "after the",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Algorithm Entertainment",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "all tasks",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "all tasks with",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "already holding",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "already holding your",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "amount of",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "an eye",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "and hold",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "and hold on",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "any key",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "any key to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "are you doing",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "at least",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "b u",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "b u t",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "back to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "be able",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "be able to",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "being deleted",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Best Score",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Board Reset",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Bond M",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Bonus Task",
+    "ko": "",
+    "kind": "term",
+    "count": 8,
+    "source": "regex"
+  },
+  {
+    "term": "button on",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "button on the",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "can quickly",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "can quickly activate",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "cannot let",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "cannot let that",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "chance of",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "click it",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Cold Precision",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "completed the",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "cursor across",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "cursor across the",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "cursor from",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "cursor from another",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Digital Dissenters",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "drag your",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "drag your cursor",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Every Neuron",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "exactly what",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Exceptionally Highly Valued Customer",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Explosive Pin",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "Flawless Reset",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "flick your",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "flick your cursor",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "from another",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "From Digital Dissenters",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "future of",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "FutureBrigade",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "FutureSight",
+    "ko": "",
+    "kind": "term",
+    "count": 13,
+    "source": "regex"
+  },
+  {
+    "term": "gain a",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "gain a large",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Gambler Pin",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "give you",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Highly Esteemed Customer",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "hold a",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "hold on",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "hold on a",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "holding your",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "holding your cursor",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Honos Robotics",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Honos Robotics C",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "hover over",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "hover over the",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "i always",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "I C",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "i need",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "i thought",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "interact with",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Interactive Badge",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "is pretty",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "it shot",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "keep an",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "keep an eye",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "keep it",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "key to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "know who",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "L O A D",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "large amount",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "large amount of",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "let that",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Little Robot",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "little robot to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "ll be remembered.\nI",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "ll meet again. And when we do, I won",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "m sending you. It",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "MacroAI",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Main Menu",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "make it",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "make sure",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Military Android",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Mini Spin",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "Mini Spins",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "model is",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "more neuron",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "n bond",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "need to",
+    "ko": "",
+    "kind": "term",
+    "count": 5,
+    "source": "tfidf"
+  },
+  {
+    "term": "Neural Surge",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "regex"
+  },
+  {
+    "term": "Neuron Activation",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "Neuron Activations",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "Neuron Coin",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Neuron Coins",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "NeuronCoins",
+    "ko": "",
+    "kind": "term",
+    "count": 9,
+    "source": "regex"
+  },
+  {
+    "term": "neuroncoins for",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "neuroncoins for a",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "New\nBackground",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "New\nCursor",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "New\nInteractive Badge",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "New\nPlayer Title",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "New\nTask Color",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "New Best Score",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "New Color",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "New Pattern",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "new task",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "New Task Color",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "New Unlock",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Next Stage",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "no need",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "no need to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Noncompliance Tag",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "not required",
+    "ko": "",
+    "kind": "term",
+    "count": 8,
+    "source": "tfidf"
+  },
+  {
+    "term": "not required to",
+    "ko": "",
+    "kind": "term",
+    "count": 8,
+    "source": "tfidf"
+  },
+  {
+    "term": "nothing to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Now Playing",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "now that",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "o n",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "o n bond",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "o r",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "o r t",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "of your progress",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "or more neuron",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "others to",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "others to activate",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Our Most Extremely Valued",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Oversized Button",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "p o",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "p o r",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "p p",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "p p o",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "P R O G R E S S   S T A B L E",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Perfect Loop",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "Perhaps I",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Pet Eliminator Pin",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "play the",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Play Zen Mode",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Player Card",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Player Title",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Plus Monthly Subscription Plan",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Pool Pin",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Power Press",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Precision Streak",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Press A",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "press and",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "press and hold",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "press the",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "press the button",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "progress being",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "progress being deleted",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "progress will",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "progress will be",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Project Neuron",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "regex"
+  },
+  {
+    "term": "Project Presage",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "pull the",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Quick",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "quickly activate",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "quickly activate multiple",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "r t",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "r t b",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "really have",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Rebelious Pin",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Rebellious Pin",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "refused to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "required to",
+    "ko": "",
+    "kind": "term",
+    "count": 8,
+    "source": "tfidf"
+  },
+  {
+    "term": "required to reset",
+    "ko": "",
+    "kind": "term",
+    "count": 8,
+    "source": "tfidf"
+  },
+  {
+    "term": "reset the",
+    "ko": "",
+    "kind": "term",
+    "count": 9,
+    "source": "tfidf"
+  },
+  {
+    "term": "robot to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "s 87. It",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "s already working?\nThat",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "S H O O T",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "s s",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "S U",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "s u p",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "S U P P O R T  B U T T O N\nBond",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "S U P P O R T  B U T T O N\nBond Level Up",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "S U P P O R T  B U T T O N\nBond Overload",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "said it",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "said it was",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "shut down",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "shut down the",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "simply hover",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "simply hover over",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Speed Chain",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Speed Demon",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "sure of",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "sure you",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "sure you want",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Surge Master",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Surprise Mechanic",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "t b",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "t b u",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "t be reset.[/color]\n[color=#EDDEC6]You",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "t blame it. You",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "t o",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "t o n",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "T T",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "t t o",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "take your",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Task Completion",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "tasks at",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "tasks at the",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "tasks to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "tasks to activate",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "tasks with",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "thank you",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "thank you for",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "that one",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the board",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the button",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "the button on",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the first",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the future",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the future of",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the game",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the mini",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "The Most Important Valued Customer Of All Times",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "the new",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "the next",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "the others",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "the others to",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "the stage",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the time",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "the virus",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "the virus will",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "then drag",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "then drag your",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "things to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "this task",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to activate",
+    "ko": "",
+    "kind": "term",
+    "count": 6,
+    "source": "tfidf"
+  },
+  {
+    "term": "to complete",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "to create",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to gain",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to gain a",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to give",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "to give you",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to keep",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to play",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to play the",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to reset",
+    "ko": "",
+    "kind": "term",
+    "count": 8,
+    "source": "tfidf"
+  },
+  {
+    "term": "to reset the",
+    "ko": "",
+    "kind": "term",
+    "count": 8,
+    "source": "tfidf"
+  },
+  {
+    "term": "to shut",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "to shut down",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "trying to",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "u p",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "u p p",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "u t",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "u t t",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "Ultra Reset",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "Use A",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "using the",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Valued Customer",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "virus will",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "wait for",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "want to shut",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "what they",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "working on",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "would you accept",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "xXGuillerm0PhillXx",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  },
+  {
+    "term": "you accept",
+    "ko": "",
+    "kind": "term",
+    "count": 4,
+    "source": "tfidf"
+  },
+  {
+    "term": "you can quickly",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "you doing",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "you know who",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "you sure",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "you sure you",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "your cursor",
+    "ko": "",
+    "kind": "term",
+    "count": 8,
+    "source": "tfidf"
+  },
+  {
+    "term": "your cursor across",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "your cursor from",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "your neural",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "your progress",
+    "ko": "",
+    "kind": "term",
+    "count": 6,
+    "source": "tfidf"
+  },
+  {
+    "term": "your progress being",
+    "ko": "",
+    "kind": "term",
+    "count": 3,
+    "source": "tfidf"
+  },
+  {
+    "term": "yours is",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "tfidf"
+  },
+  {
+    "term": "Zapper Pin",
+    "ko": "",
+    "kind": "term",
+    "count": 2,
+    "source": "regex"
+  },
+  {
+    "term": "Zen Mode",
+    "ko": "",
+    "kind": "term",
+    "count": 1,
+    "source": "regex"
+  }
+]

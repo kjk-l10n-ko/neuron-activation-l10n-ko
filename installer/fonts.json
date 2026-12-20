@@ -1,0 +1,9 @@
+[
+  {
+    "id": "구글",
+    "name": "Noto Sans KR",
+    "author": "Google",
+    "license_file": "assets/fonts/OFL.txt",
+    "note": "Montserrat/Roboto 교체용 한글 서브셋 (본래 폰트 파일명 유지)"
+  }
+]

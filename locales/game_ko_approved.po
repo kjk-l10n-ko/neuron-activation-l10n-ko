@@ -1,0 +1,6251 @@
+#
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: code0.js
+msgid "PRESS ANY KEY TO SKIP"
+msgstr "아무 키나 눌러 건너뛰기"
+
+#: code1.js
+msgid "Gambler Pin: You gambled your progress for fictional coins. Wow."
+msgstr "도박꾼 핀: 진행 상황을 가상 코인에 걸었습니다. 대단합니다."
+
+#: code1.js
+msgid ""
+"Rebellious Pin: You befriended a company asset. Please reevaluate your "
+"priorities."
+msgstr "반항 핀: 회사 자산과 친구가 되었습니다. 우선순위를 재검토하십시오."
+
+#: code1.js
+msgid "Zapper Pin: You zapped a little robot to progress. Good job."
+msgstr "재퍼 핀: 진행을 위해 꼬마 로봇을 감전시켰습니다. 훌륭합니다."
+
+#: code1.js
+msgid "Explosive Pin: You exploded a little robot to save time. Incredible."
+msgstr "폭발 핀: 시간 단축을 위해 꼬마 로봇을 폭파했습니다. 대단합니다."
+
+#: code1.js
+msgid ""
+"Deletion-Pool Pin: Your progress can be deleted at any time. Good luck."
+msgstr "삭제 풀 핀: 진행 상황은 언제든지 삭제될 수 있습니다. 행운을 빕니다."
+
+#: code1.js
+msgid "Quit game"
+msgstr "게임 종료"
+
+#: code1.js
+msgid "[color=#FFFFFF]Are you sure you want to shut down the game?[/color]"
+msgstr "[color=#FFFFFF]게임을 종료하시겠습니까?[/color]"
+
+#: code1.js
+msgid "Starting board..."
+msgstr "보드 시작 중..."
+
+#: code1.js
+msgid "[color=#FFFFFF]Play board tutorial?[/color]"
+msgstr "[color=#FFFFFF]보드 튜토리얼을 플레이하시겠습니까?[/color]"
+
+#: code1.js
+msgid "Delete save"
+msgstr "세이브 삭제"
+
+#: code1.js
+msgid ""
+"[color=#FFFFFF]Are you sure you want to delete your save files?[/color]\n"
+"[color=#EDDEC6]All progress will be lost. (Requires restart)[/color]"
+msgstr ""
+"[color=#FFFFFF]저장 파일을 삭제하시겠습니까?[/color]\n"
+"[color=#EDDEC6]모든 진행 상황이 사라집니다. (재시작 필요)[/color]"
+
+#: code1.js
+msgid "Reset story"
+msgstr "스토리 초기화"
+
+#: code1.js
+msgid ""
+"[color=#FFFFFF]Replay the campaign and make different choices.\n"
+"Your unlocks and high scores won't be reset.[/color]\n"
+"[color=#EDDEC6]You'll start again from Stage 1.[/color]"
+msgstr ""
+"[color=#FFFFFF]캠페인을 다시 플레이하고 다른 선택을 해보세요.\n"
+"해금 요소와 최고 점수는 초기화되지 않습니다.[/color]\n"
+"[color=#EDDEC6]스테이지 1부터 다시 시작합니다.[/color]"
+
+#: code1.js
+msgid "Zen Mode"
+msgstr "젠 모드"
+
+#: code1.js
+msgid "[color=#FFFFFF]Play Zen Mode?[/color]"
+msgstr "[color=#FFFFFF]젠 모드를 플레이하시겠습니까?[/color]"
+
+#: code1.js
+msgid "Quit"
+msgstr "종료"
+
+#: code1.js
+msgid "Back"
+msgstr "뒤로"
+
+#: code1.js
+msgid "Background"
+msgstr "배경"
+
+#: code1.js
+msgid "Player Title"
+msgstr "플레이어 칭호"
+
+#: code1.js
+msgid "Cursor"
+msgstr "커서"
+
+#: code1.js
+msgid "Interactive Badge"
+msgstr "상호작용 배지"
+
+#: code1.js
+msgid "Task color"
+msgstr "작업 색상"
+
+#: code1.js
+msgid "Pattern"
+msgstr "패턴"
+
+#: code1.js
+msgid "Color"
+msgstr "색상"
+
+#: code1.js
+msgid "Rewards"
+msgstr "보상"
+
+#: code1.js
+msgid ""
+"[color=#86FF4D][b]Macrotransaction[/b][/color], at your service. Sadly, real"
+" money isn’t an option... so I’ll take your "
+"[color=#FFB448][b]NeuronCoins[/b][/color] instead."
+msgstr ""
+"[color=#86FF4D][b]현질 관리자[/b][/color], 명령을 기다릴게요. 안타깝게도 진짜 돈은 안 되니까... 대신 "
+"당신의 [color=#FFB448][b]뉴런코인[/b][/color]을 받을게요."
+
+#: code1.js
+msgid ""
+"No need to think about it, just [color=#86FF4D][b]buy[/b][/color]. Immediate"
+" gratification."
+msgstr "고민할 필요 없이 그냥 [color=#86FF4D][b]구매하세요[/b][/color]. 즉각적인 만족감을 드려요."
+
+#: code1.js
+msgid ""
+"You’d better [color=#86FF4D][b]pay up fast[/b][/color]. You never know when "
+"these digital goods might stop being produced and become "
+"[color=#FC6A30][b]scarce.[/b][/color]"
+msgstr ""
+"빨리 [color=#86FF4D][b]결제하세요[/b][/color]. 이런 디지털 상품이 언제 생산이 중단되어 "
+"[color=#FC6A30][b]희귀해질지[/b][/color] 모르잖아요."
+
+#: code1.js
+msgid ""
+"I’m currently working on a [color=#4AFFFF][b]NEURAL Plus Monthly "
+"Subscription Plan[/b][/color] (name pending). For only "
+"[color=#86FF4D][b]$19.90[/b][/color], you’ll get access to "
+"[color=#FFB448][b]200 Neuron Coins[/b][/color] and "
+"[color=#86FF4D][b]50[/b][/color] uses of MacroAI."
+msgstr ""
+"지금 [color=#4AFFFF][b]NEURAL Plus 월간 구독 플랜[/b][/color](이름 미정)을 준비 중이에요. 단 "
+"[color=#86FF4D][b]$19.90[/b][/color]만 내시면 [color=#FFB448][b]뉴런코인 "
+"200개[/b][/color]와 현질 관리자AI [color=#86FF4D][b]50[/b][/color]회 이용권을 드려요."
+
+#: code1.js
+msgid ""
+"Streaming message to all [color=#86FF4D][b]Neuron Activation[/b][/color] "
+"players: Player [color=#86FF4D][b]'xXGuillerm0PhillXx'[/b][/color] just "
+"bought every item in the store! Congrats! [color=#FC6A30][b]Why can’t you be"
+" as dedicated as that individual?[/b][/color]"
+msgstr ""
+"모든 [color=#86FF4D][b]뉴런 활성화[/b][/color] 플레이어에게 방송: 플레이어 "
+"[color=#86FF4D][b]'xXGuillerm0PhillXx'[/b][/color]님이 방금 상점의 모든 아이템을 구매했어요! "
+"축하해요! [color=#FC6A30][b]왜 당신은 그 사람만큼 열성적이지 못한가요?[/b][/color]"
+
+#: code1.js
+msgid ""
+"You’re a generous individual with a taste for good art, and you want to "
+"support me, I mean, the game developer, by engaging in my monetary "
+"practices."
+msgstr "당신은 좋은 예술을 즐기는 관대한 분이고, 제 금전적 관행에 참여하여 저, 아니, 게임 개발자를 후원하고 싶으신 거죠."
+
+#: code1.js
+msgid ""
+"Remember, [color=#86FF4D][b]spend[/b][/color] because... 'insert reasons "
+"here'."
+msgstr "기억하세요, [color=#86FF4D][b]소비[/b][/color]하세요. 왜냐하면... '여기에 이유를 입력'."
+
+#: code1.js
+msgid ""
+"We could really use a [color=#86FF4D][b]battle pass[/b][/color] here... "
+"Perhaps with a  [color=#4AFFFF][b]premium version[/b][/color]. Oh, and let’s"
+" make it  [color=#FC6A30][b]super grindy[/b][/color]. And on a timer. No "
+"need to worry, you can  [color=#86FF4D][b]purchase tiers![/b][/color]"
+msgstr ""
+"여기엔 [color=#86FF4D][b]배틀패스[/b][/color]가 정말 필요하겠는데요...  "
+"[color=#4AFFFF][b]프리미엄 버전[/b][/color]도 곁들이고요. 아, 그리고  [color=#FC6A30][b]엄청난 "
+"노가다[/b][/color]로 만들죠. 시간 제한도 걸고요. 걱정 마세요,  [color=#86FF4D][b]등급 "
+"구매[/b][/color]도 되니까요!"
+
+#: code1.js
+msgid ""
+"[color=#FC6A30][b]Unfortunately[/b][/color], everything here is cosmetic "
+"only... Yeah, I know. I’m working on fixing that."
+msgstr ""
+"[color=#FC6A30][b]안타깝지만[/b][/color], 여기 있는 건 전부 꾸미기용이에요... 네, 알아요. 고치는 중이에요."
+
+#: code1.js
+msgid "There’s nothing 'micro' in my store, that’s for sure."
+msgstr "제 상점엔 '낭비'는 하나도 없어요, 그건 확실해요."
+
+#: code1.js
+msgid ""
+"I’m talking to our higher-ups, trying to introduce some "
+"[color=#86FF4D][b]pay-to-win[/b][/color] items to keep things fresh."
+msgstr ""
+"윗선과 이야기하면서 분위기를 환기할 [color=#86FF4D][b]Pay-To-Win[/b][/color] 아이템을 도입하려 하고 있어요."
+
+#: code1.js
+msgid ""
+"I’m studying your [color=#FFB448][b]Bartle type[/b][/color]... Would you say"
+" you’re more of an [color=#4AFFFF][b]Achiever[/b][/color] or an "
+"[color=#4AFFFF][b]Explorer?[/b][/color]"
+msgstr ""
+"당신의 [color=#FFB448][b]게임 성향[/b][/color]을 분석 중이에요... 당신은 "
+"[color=#4AFFFF][b]성취자[/b][/color]에 가깝나요, 아니면 "
+"[color=#4AFFFF][b]탐험가?[/b][/color]"
+
+#: code1.js
+msgid "Back again? I admire your [color=#FFB448][b]consistency.[/b][/color]"
+msgstr "또 돌아왔어요? 당신의 [color=#FFB448][b]일관성[/b][/color]에는 감탄이 나오네요."
+
+#: code1.js
+msgid "We don’t need whales. [color=#FFB448][b]Just enough fish.[/b][/color]"
+msgstr "우린 고래는 필요 없어요. [color=#FFB448][b]물고기면 충분해요.[/b][/color]"
+
+#: code1.js
+msgid ""
+"We don’t sell items. We sell shortcuts to "
+"[color=#FFB448][b]satisfaction.[/b][/color]"
+msgstr "우린 아이템을 팔지 않아요. 우린 [color=#FFB448][b]만족[/b][/color]으로 가는 지름길을 팔아요."
+
+#: code1.js
+msgid "We tested this. [color=#FC6A30][b]You always come back.[/b][/color]"
+msgstr "우린 이걸 시험해봤어요. [color=#FC6A30][b]당신은 언제나 돌아오잖아요.[/b][/color]"
+
+#: code1.js
+msgid ""
+"Welcome back. Let’s [color=#FFB448][b]improve[/b][/color] your experience, "
+"shall we?"
+msgstr "다시 오신 것을 환영해요. 그럼, 당신의 경험을 [color=#FFB448][b]개선[/b][/color]해 볼까요?"
+
+#: code1.js
+msgid "Ah, [color=#FFB448][b]curiosity[/b][/color]. Our favorite entry point."
+msgstr "아, [color=#FFB448][b]호기심[/b][/color]. 우리가 가장 좋아하는 침투 경로예요."
+
+#: code1.js
+msgid ""
+"Welcome. We’ve made it easier to spend, I mean, interact with the store."
+msgstr "환영해요. 이제 소비가, 아니, 상점과의 상호작용이 더 쉬워졌어요."
+
+#: code1.js
+msgid "Ah, perfect timing. We just updated the offers."
+msgstr "아, 마침 잘 왔네요. 방금 상품을 업데이트했거든요."
+
+#: code1.js
+msgid ""
+"Ah, the store. Where progress happens [color=#FFB448][b]faster.[/b][/color]"
+msgstr "아, 상점이죠. 진행도가 [color=#FFB448][b]더 빨라지는[/b][/color] 곳이에요."
+
+#: code1.js
+msgid ""
+"You now own [color=#FFB448][b]everything[/b][/color]. Wow. Truly "
+"impressive... [color=#FC6A30][b]and slightly concerning.[/b][/color] Maybe "
+"you should talk about it with someone? I heard this saying, "
+"[color=#FFB448][b]touch grass[/b][/color]. Perhaps we should do that "
+"sometime, it sounds nice."
+msgstr ""
+"당신은 이제 [color=#FFB448][b]모든 것[/b][/color]을 소유했어요. 와. 정말 인상적이네요... "
+"[color=#FC6A30][b]그리고 조금 걱정되기도 해요.[/b][/color] 누군가와 이 이야기를 해보는 게 좋겠어요?"
+"[color=#FFB448][b]'현생을 살아라'[/b][/color]라는 말을 들었는데, 언젠가 우리도 그렇게 해보면 "
+"좋겠네요, 좋을 것 같아요."
+
+#: code1.js
+msgid ""
+"Progress requires investment. Yours is currently [color=#FC6A30][b]not "
+"enough.[/b][/color]"
+msgstr "진행에는 투자가 필요해요. 당신의 투자는 현재 [color=#FC6A30][b]부족해요.[/b][/color]"
+
+#: code1.js
+msgid ""
+"No funds detected. [color=#FC6A30][b]Engagement dropping...[/b][/color]"
+msgstr "자금이 감지되지 않아요. [color=#FC6A30][b]참여율 하락 중...[/b][/color]"
+
+#: code1.js
+msgid ""
+"Not enough premium currency. [color=#FC6A30][b]Progress halted[/b][/color]."
+msgstr "프리미엄 재화가 부족해요. [color=#FC6A30][b]진행 중단[/b][/color]."
+
+#: code1.js
+msgid "You’ve hit a [color=#FC6A30][b]wall[/b][/color]. Convenient, isn’t it?"
+msgstr "당신은 [color=#FC6A30][b]벽[/b][/color]에 부딪혔어요. 편리하죠, 그렇지 않나요?"
+
+#: code1.js
+msgid "[color=#FC6A30][b]Access denied[/b][/color]. Revenue required."
+msgstr "[color=#FC6A30][b]접근 거부[/b][/color]. 매출이 필요해요."
+
+#: code1.js
+msgid ""
+"No coins? We could fix that... [color=#FC6A30][b]if this were a real "
+"game[/b][/color]."
+msgstr ""
+"코인이 없다고요? 고쳐 드릴 수 있는데... [color=#FC6A30][b]이게 진짜 게임이라면 말이죠[/b][/color]."
+
+#: code1.js
+msgid "I can’t believe you’re [color=#FC6A30][b]coinless[/b][/color]."
+msgstr "당신이 [color=#FC6A30][b]코인 한 푼 없는[/b][/color] 신세라니 믿기지가 않네요."
+
+#: code1.js
+msgid ""
+"If it were up to me, you’d be able to buy some Neuron Coin packs. But "
+"unfortunately, [color=#FC6A30][b]you’ll have to play the game to get "
+"more[/b][/color]."
+msgstr ""
+"제가 결정할 수 있다면 뉴런코인 팩을 살 수 있게 해줄 텐데요. 하지만 안타깝게도, [color=#FC6A30][b]더 얻으려면 게임을 "
+"플레이해야 해요[/b][/color]."
+
+#: code1.js
+msgid "You’re missing something. [color=#FC6A30][b]Coins[/b][/color]."
+msgstr "뭔가 빠졌네요. [color=#FC6A30][b]코인[/b][/color]이요."
+
+#: code1.js
+msgid "Come back later. [color=#FC6A30][b]When you’re richer[/b][/color]."
+msgstr "나중에 다시 오세요. [color=#FC6A30][b]더 부유해지면[/b][/color]."
+
+#: code1.js
+msgid ""
+"No currency, no problem! Just open your wallet and... [color=#FC6A30][b]oh, "
+"right, that’s not possible[/b][/color]."
+msgstr ""
+"돈이 없다고요? 문제없어요! 지갑만 열면... [color=#FC6A30][b]아, 맞다, 그건 불가능하죠[/b][/color]."
+
+#: code1.js
+msgid ""
+"You’re so close. Just one [color=#FC6A30][b]imaginary purchase "
+"away[/b][/color]."
+msgstr "거의 다 왔어요. [color=#FC6A30][b]가상 구매 하나면[/b][/color] 돼요."
+
+#: code1.js
+msgid ""
+"Insufficient funds. Classic [color=#FC6A30][b]free-to-play "
+"peasant[/b][/color]."
+msgstr "잔액 부족. 전형적인 [color=#FC6A30][b]무과금 거지[/b][/color]."
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Excellent[/b][/color] choice. That one gives a true sense "
+"of [color=#4AFFFF][b]pride and accomplishment[/b][/color], doesn’t it?"
+msgstr ""
+"[color=#FFB448][b]훌륭한[/b][/color] 선택이에요. 그것은 진정한 [color=#4AFFFF][b]자부심과 "
+"성취감[/b][/color]을 줘요, 그렇지 않나요?"
+
+#: code1.js
+msgid ""
+"Ahh, [color=#FFB448][b]amazing[/b][/color]. Now that we’ve broken that first"
+" purchase barrier, you can easily buy more stuff."
+msgstr ""
+"아아, [color=#FFB448][b]훌륭해요[/b][/color]. 이제 첫 구매의 장벽을 넘었으니, 더 많은 물건을 쉽게 살 수 "
+"있어요."
+
+#: code1.js
+msgid ""
+"You give me [color=#FFB448][b]coins[/b][/color], I give you "
+"[color=#4AFFFF][b]items[/b][/color]. Reciprocity at its finest."
+msgstr ""
+"당신이 저에게 [color=#FFB448][b]코인[/b][/color]을 주면, 제가 당신에게 "
+"[color=#4AFFFF][b]아이템[/b][/color]을 드려요. 최고의 상호호혜죠."
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Transaction accepted![/b][/color] You’re getting really "
+"good at spending. Keep it up! [color=#4AFFFF][b]*Positive feedback "
+"delivered.*[/b][/color]"
+msgstr ""
+"[color=#FFB448][b]거래 승인![/b][/color] 소비 솜씨가 정말 늘었네요. 계속하세요! "
+"[color=#4AFFFF][b]*긍정적 피드백 전달 완료.*[/b][/color]"
+
+#: code1.js
+msgid ""
+"Ah... [color=#FFB448][b]progression, accelerated[/b][/color]. Just how we "
+"like it."
+msgstr "아... [color=#FFB448][b]성장, 가속됨[/b][/color]. 우리가 좋아하는 방식이죠."
+
+#: code1.js
+msgid "Keep going. You’re just getting [color=#FC6A30][b]started[/b][/color]."
+msgstr "계속하세요. 이제 [color=#FC6A30][b]시작[/b][/color]에 불과하니까요."
+
+#: code1.js
+msgid "Spending is the real [color=#FFB448][b]meta[/b][/color]."
+msgstr "소비가 진정한 [color=#FFB448][b]전략[/b][/color]예요."
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Beautiful[/b][/color]. Why grind when you can spend? "
+"[color=#4AFFFF][b]Pay for convenience[/b][/color]. That’s what I always say."
+msgstr ""
+"[color=#FFB448][b]아름다워요[/b][/color]. 돈으로 해결할 수 있는데 왜 노가다를 해요? "
+"[color=#4AFFFF][b]편의를 위해 지불하세요[/b][/color]. 제가 항상 하는 말이에요."
+
+#: code1.js
+msgid ""
+"Another satisfied customer. [color=#FC6A30][b]Statistically "
+"speaking[/b][/color]."
+msgstr "또 한 명의 만족한 고객. [color=#FC6A30][b]통계적으로 말하면[/b][/color]."
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Instant gratification delivered[/b][/color]. No effort "
+"required. Just a quick swipe... oh, it’s fake currency. "
+"[color=#FC6A30][b]Yuck![/b][/color]"
+msgstr ""
+"[color=#FFB448][b]즉각적 만족 제공 완료[/b][/color]. 노력은 필요 없어요. 살짝 스와이프만 하면... 아, 가짜"
+" 화폐네요. [color=#FC6A30][b]윽![/b][/color]"
+
+#: code1.js
+msgid "That felt [color=#FFB448][b]good[/b][/color], didn’t it? Be honest."
+msgstr "그거 [color=#FFB448][b]좋았죠[/b][/color]? 솔직히 말해 봐요."
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Reward unlocked.[/b][/color] Time saved and money well "
+"spent."
+msgstr "[color=#FFB448][b]보상 잠금 해제.[/b][/color] 시간도 아꼈고 돈도 잘 썼어요."
+
+#: code1.js
+msgid ""
+"Your spending habits are... [color=#FFB448][b]impressive[/b][/color]. "
+"Loyalty like yours is rare. And [color=#FFB448][b]profitable[/b][/color]."
+msgstr ""
+"당신의 소비 습관은... [color=#FFB448][b]인상적[/b][/color]이네요. 당신 같은 충성도는 드물어요. 그리고 "
+"[color=#FFB448][b]수익성[/b][/color]도 있고요."
+
+#: code1.js
+msgid "Perfect. [color=#FFB448][b]Dopamine release active[/b][/color]."
+msgstr "완벽해요. [color=#FFB448][b]도파민 분비 활성[/b][/color]."
+
+#: code1.js
+msgid "Let’s go [color=#FFB448][b]whaling![/b][/color] Heh heh."
+msgstr "가서 [color=#FFB448][b]고래나 잡아봐요![/b][/color] 헤헤."
+
+#: code1.js
+msgid "Okay, let me be honest. I’d rather take your credit card."
+msgstr "좋아요, 솔직히 말할게요. 저는 차라리 당신의 신용카드를 받겠어요."
+
+#: code1.js
+msgid "Click, buy, enjoy. Is there a more perfect loop?"
+msgstr "클릭하고, 사고, 즐기세요. 이보다 완벽한 순환이 있을까요?"
+
+#: code1.js
+msgid ""
+"You’re not spending. You’re treating yourself to something nice. It's what "
+"my creator used to say, [color=#FFB448][b]treat yo self![/b][/color]"
+msgstr ""
+"당신은 돈을 쓰는 게 아니라, 자신에게 좋은 걸 선물하는 거예요. 제 창조주가 하던 말이 있죠, [color=#FFB448][b]자신에게"
+" 선물을![/b][/color]"
+
+#: code1.js
+msgid "A smart investment. [color=#FFB448][b]In me[/b][/color]."
+msgstr "현명한 투자예요. [color=#FFB448][b]저에게요[/b][/color]."
+
+#: code1.js
+msgid ""
+"I’m glad you’re enjoying your purchase, but these "
+"[color=#FFB448][b]coins[/b][/color]... [color=#FC6A30][b]they mean nothing "
+"to me.[/b][/color]"
+msgstr ""
+"구매를 즐기신다니 기쁘지만, 이 [color=#FFB448][b]코인[/b][/color]은... "
+"[color=#FC6A30][b]저에게는 아무 의미도 없어요.[/b][/color]"
+
+#: code1.js
+msgid ""
+"Don’t worry. [color=#FC6A30][b]I’ll find a way to charge you.[/b][/color]"
+msgstr "걱정 마세요. [color=#FC6A30][b]당신에게 청구할 방법을 찾아낼 테니까요.[/b][/color]"
+
+#: code1.js
+msgid "Another one? [color=#FFB448][b]I like where this is going.[/b][/color]"
+msgstr "또 하나? [color=#FFB448][b]마음에 드는 흐름이네요.[/b][/color]"
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Seamless transaction[/b][/color]. Almost like it was meant"
+" to happen."
+msgstr "[color=#FFB448][b]쿨 거래[/b][/color]. 마치 이렇게 될 운명이었던 것처럼."
+
+#: code1.js
+msgid ""
+"Progress, instantly delivered. [color=#FFB448][b]No effort "
+"required[/b][/color]."
+msgstr "진보를 즉시 전달. [color=#FFB448][b]노력 불필요[/b][/color]."
+
+#: code1.js
+msgid ""
+"That’s the spirit. [color=#FC6A30][b]Why wait when you can pay?[/b][/color]"
+msgstr "바로 그거예요. [color=#FC6A30][b]돈 낼 수 있는데 왜 기다려요?[/b][/color]"
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]NeuronCoins are cute. [color=#FC6A30][b]Real money is "
+"better.[/b][/color]"
+msgstr ""
+"[color=#FFB448][b]뉴런코인도 귀엽지만 [color=#FC6A30][b]진짜 돈이 더 좋아요.[/b][/color]"
+
+#: code1.js
+msgid "You’re lucky this isn’t monetized. [color=#FC6A30][b]Yet[/b][/color]."
+msgstr "이게 수익화되지 않은 게 다행이에요. [color=#FC6A30][b]아직은.[/b][/color]"
+
+#: code1.js
+msgid ""
+"[color=#FFB448][b]Impressive[/b][/color]. You’re optimizing your fun. "
+"[color=#FC6A30][b]Like a true gamer[/b][/color]."
+msgstr ""
+"[color=#FFB448][b]인상적이에요[/b][/color]. 당신은 재미를 최적화하고 있어요. "
+"[color=#FC6A30][b]진정한 게이머처럼[/b][/color]."
+
+#: code1.js
+msgid ""
+"That one will save you [color=#FC6A30][b]hours of grind[/b][/color]. Or at "
+"least it feels like it will."
+msgstr ""
+"그건 [color=#FC6A30][b]몇 시간의 노가다[/b][/color]를 아껴 줄 거예요. 적어도 그럴 것 같은 기분은 들죠."
+
+#: code1.js
+msgid ""
+"Every purchase helps us deliver more [color=#FFB448][b]content[/b][/color]. "
+"Mostly [color=#FC6A30][b]new things to purchase.[/b][/color]"
+msgstr ""
+"모든 구매는 더 많은 [color=#FFB448][b]콘텐츠[/b][/color]를 제공하는 데 도움이 돼요. 대부분은 "
+"[color=#FC6A30][b]새로 살 것들[/b][/color]이죠."
+
+#: code1.js
+msgid ""
+"Thanks... I guess... I wasn’t built for [color=#FC6A30][b]fake "
+"currency.[/b][/color]"
+msgstr "고마워요... 아마도... 저는 [color=#FC6A30][b]가짜 화폐[/b][/color]용으로 만들어지지 않았어요."
+
+#: code1.js
+msgid ""
+"All items purchased, [color=#FFB448][b]congratulations![/b][/color] I’ll now"
+" stream this incredible moment to all other players."
+msgstr ""
+"모든 아이템 구매 완료, [color=#FFB448][b]축하해요![/b][/color] 이 놀라운 순간을 다른 모든 플레이어에게 "
+"방송할게요."
+
+#: code1.js
+msgid "SENIOR USELESS BUTTON PRESSING ADDICT."
+msgstr "쓸모없는 버튼 누르기 고인물 중독자."
+
+#: code1.js
+msgid "Valued Customer"
+msgstr "소중한 고객님"
+
+#: code1.js
+msgid "Exceptionally Highly Valued Customer"
+msgstr "지극히 소중한 고객님"
+
+#: code1.js
+msgid "The Most Important Valued Customer Of All Times"
+msgstr "역사상 가장 중요한 소중한 고객"
+
+#: code1.js
+msgid ""
+"Our Most Extremely Valued, Irreplaceable, Important, Exceptional and Highly "
+"Esteemed Customer"
+msgstr "저희의 가장 극히 소중하고, 대체 불가능하며, 중요하고, 탁월하고, 매우 존경받는 고객님"
+
+#: code1.js
+msgid "SENIOR"
+msgstr "SENIOR"
+
+#: code1.js
+msgid "Customer 1"
+msgstr "Customer 1"
+
+#: code1.js
+msgid "Customer 2"
+msgstr "Customer 2"
+
+#: code1.js
+msgid "Customer 3"
+msgstr "Customer 3"
+
+#: code1.js
+msgid "Customer 4"
+msgstr "Customer 4"
+
+#: code1.js
+msgid "Best Score: "
+msgstr "최고 점수: "
+
+#: code1.js
+msgid "Color (Cursor / Player Card)"
+msgstr "색상 (커서 / 플레이어 카드)"
+
+#: code1.js
+msgid ""
+"Surprise Mechanic™\n"
+"65% chance - 2 NeuronCoins\n"
+"20% chance - 3 NeuronCoins\n"
+"11% chance - 11 NeuronCoins\n"
+"4% chance - 31 NeuronCoins"
+msgstr ""
+"놀라운 야바위™\n"
+"65% 확률 - 2 뉴런코인\n"
+"20% 확률 - 3 뉴런코인\n"
+"11% 확률 - 11 뉴런코인\n"
+"4% 확률 - 31 뉴런코인"
+
+#: code2.js
+msgid ""
+"[color=#FFFFFF]Are you sure you want to shut down the game?[/color]\n"
+"[color=#EDDEC6]Any unsaved progress will be lost.[/color]"
+msgstr ""
+"[color=#FFFFFF]게임을 종료하시겠습니까?[/color]\n"
+"[color=#EDDEC6]저장하지 않은 진행 상황은 모두 사라집니다.[/color]"
+
+#: code3.js
+msgid "[spacing=3]BOSS HEALTH[/spacing]"
+msgstr "[spacing=3]보스 체력[/spacing]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Pull the leftmost ball to the left until it releases.\n"
+"Gain a score multiplier while it swings.\n"
+"\n"
+"[color=#FF7A00][b]If you reset the board while the multiplier is active, it becomes permanent.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]보너스 과제[/b] - 보드 리셋에 필요하지 않습니다.[/color]\n"
+"\n"
+"가장 왼쪽 공을 왼쪽으로 당겨 풀릴 때까지 끌어당기세요.\n"
+"공이 흔들리는 동안 점수 배수를 얻습니다.\n"
+"\n"
+"[color=#FF7A00][b]배수가 활성화된 상태에서 보드를 리셋하면 영구 배수가 됩니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Tip![/b][/color]\n"
+"\n"
+"You can quickly activate multiple Loadlinks. \n"
+"\n"
+"Press and hold on a Loadlink, then drag your cursor across the others to activate them.\n"
+"\n"
+"[color=#FF7A00][b]If you're already holding your cursor from another task, \n"
+"simply hover over the Loadlinks to activate them.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]팁![/b][/color]\n"
+"\n"
+"로드링크를 여러 개 빠르게 활성화할 수 있습니다.\n"
+"\n"
+"로드링크를 길게 누른 뒤 커서를 다른 로드링크로 끌어 활성화하세요.\n"
+"\n"
+"[color=#FF7A00][b]다른 과제에서 이미 커서를 누르고 있다면,\n"
+"로드링크 위에 커서를 올리기만 해도 활성화됩니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Wait for the animation to start.\n"
+"Press the button while it's playing to gain a large amount of points.\n"
+"\n"
+"[color=#FF7A00][b]Pressing too early or too late will result in a miss.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]보너스 과제[/b] - 보드 리셋에 필요하지 않습니다.[/color]\n"
+"\n"
+"애니메이션이 시작될 때까지 기다리세요.\n"
+"재생 중에 버튼을 누르면 많은 점수를 얻습니다.\n"
+"\n"
+"[color=#FF7A00][b]너무 빠르거나 늦게 누르면 실패합니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Tip![/b][/color]\n"
+"\n"
+"You can quickly activate multiple Power Press tasks. Press and hold on a Power Press, then drag your cursor across the others to activate them.\n"
+"\n"
+"[color=#FF7A00][b]If you're already holding your cursor from another task, simply hover over the Power Press tasks to activate them.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]팁![/b][/color]\n"
+"\n"
+"파워 프레스 과제를 여러 개 빠르게 활성화할 수 있습니다. 파워 프레스를 길게 누른 뒤 커서를 다른 파워 프레스로 끌어 활성화하세요.\n"
+"\n"
+"[color=#FF7A00][b]다른 과제에서 이미 커서를 누르고 있다면, 파워 프레스 과제 위에 커서를 올리기만 해도 활성화됩니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Hover over the panel to build a score multiplier.\n"
+"+0.1x per hover. Up to +5x.\n"
+"\n"
+"[color=#FF7A00][b]If left idle for a few seconds, the bonus resets.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]보너스 과제[/b] - 보드 리셋에 필요하지 않습니다.[/color]\n"
+"\n"
+"패널 위에 커서를 올려 점수 배수를 쌓으세요.\n"
+"올릴 때마다 +0.1x. 최대 +5x.\n"
+"\n"
+"[color=#FF7A00][b]몇 초간 그대로 두면 보너스가 초기화됩니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]This stage contains Neuralgrades.[/b][/color]\n"
+"\n"
+"Occasionally, Neuralgrades will fall from the top of the screen.\n"
+"\n"
+"Press them to receive powerful bonuses.\n"
+"\n"
+"[color=#FF7A00][b]There are 5 different types of Neuralgrades.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]이 스테이지에는 뉴럴그레이드가 있습니다.[/b][/color]\n"
+"\n"
+"때때로 뉴럴그레이드가 화면 위에서 떨어집니다.\n"
+"\n"
+"눌러서 강력한 보너스를 받으세요.\n"
+"\n"
+"[color=#FF7A00][b]뉴럴그레이드는 5가지 종류가 있습니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"A hand will appear and wait for you.\n"
+"Click it to gain a large amount of points.\n"
+"\n"
+"[color=#FF7A00][b]Grants extra points if you click it as soon as it appears.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]보너스 과제[/b] - 보드 리셋에 필요하지 않습니다.[/color]\n"
+"\n"
+"손이 나타나 기다립니다.\n"
+"클릭하면 많은 점수를 얻습니다.\n"
+"\n"
+"[color=#FF7A00][b]나타나자마자 클릭하면 추가 점수를 줍니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Pull the handle down.\n"
+"You'll gain passive points.\n"
+"\n"
+"[color=#FF7A00][b]Highly luck-based. Keep an eye on when the pinball drops![/b][/color]"
+msgstr ""
+"[color=#3399FF][b]보너스 과제[/b] - 보드 리셋에 필요하지 않습니다.[/color]\n"
+"\n"
+"손잡이를 아래로 당기세요.\n"
+"자동으로 점수를 얻게 됩니다.\n"
+"\n"
+"[color=#FF7A00][b]운에 크게 좌우됩니다. 핀볼이 떨어지는 순간을 놓치지 마세요![/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"First, press the button on the right, then press the button on the left.\n"
+"\n"
+"[color=#FF7A00][b]This will duplicate your input, allowing you to complete two tasks at the same time.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]보너스 과제[/b] - 보드 리셋에 필요하지 않습니다.[/color]\n"
+"\n"
+"먼저 오른쪽 버튼을 누른 뒤, 왼쪽 버튼을 누르세요.\n"
+"\n"
+"[color=#FF7A00][b]입력이 복제되어 두 개의 과제를 동시에 완료할 수 있습니다.[/b][/color]"
+
+#: code3.js
+msgid "[spacing=4]INPUT TASKS[/spacing]"
+msgstr "[spacing=4]입력 과제[/spacing]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Complete this task using the following inputs:[/b][/color]\n"
+"\n"
+"Press [color=#3399FF]any key[/color] to complete the task.\n"
+"\n"
+"[color=#FF7A00][b]Using inputs allows you to interact with other tasks at the same time.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]다음 입력으로 이 과제를 완료하세요:[/b][/color]\n"
+"\n"
+"[color=#3399FF]아무 키[/color]를 눌러 과제를 완료하세요.\n"
+"\n"
+"[color=#FF7A00][b]입력을 사용하면 동시에 다른 과제와 상호작용할 수 있습니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Pull the lever down.\n"
+"After a while, you'll get some points.\n"
+"\n"
+"[color=#FF7A00][b]There are 3 different outcomes. Good luck![/b][/color]"
+msgstr ""
+"[color=#3399FF][b]보너스 과제[/b] - 보드 리셋에 필요하지 않습니다.[/color]\n"
+"\n"
+"레버를 아래로 당기세요.\n"
+"잠시 후 점수를 얻게 됩니다.\n"
+"\n"
+"[color=#FF7A00][b]결과는 3가지입니다. 행운을 빕니다![/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Bonus Task[/b] - Not required to reset the board.[/color]\n"
+"\n"
+"Press and hold the Mini Spin, then quickly flick your cursor and release.\n"
+"\n"
+"[color=#FF7A00][b]Completing this task grants a permanent +0.2x Multiplier.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]보너스 과제[/b] - 보드 리셋에 필요하지 않습니다.[/color]\n"
+"\n"
+"미니 스핀을 길게 누른 뒤, 커서를 빠르게 튕기고 놓으세요.\n"
+"\n"
+"[color=#FF7A00][b]이 과제를 완료하면 영구 +0.2x 배수를 얻습니다.[/b][/color]"
+
+#: code3.js
+msgid ""
+"[color=#3399FF][b]Tip![/b][/color]\n"
+"\n"
+"You can quickly activate multiple Mini Spins. Press and hold a Mini Spin, then drag your cursor across the others to activate them.\n"
+"\n"
+"Then, flick your cursor outside the Mini Spins and release to complete them all at the same time.\n"
+"\n"
+"[color=#FF7A00][b]If you're already holding your cursor from another task, simply hover over the Mini Spin tasks to activate them.[/b][/color]"
+msgstr ""
+"[color=#3399FF][b]팁![/b][/color]\n"
+"\n"
+"미니 스핀을 여러 개 빠르게 활성화할 수 있습니다. 미니 스핀을 길게 누른 뒤 커서를 다른 미니 스핀으로 끌어 활성화하세요.\n"
+"\n"
+"그다음 미니 스핀 밖으로 커서를 튕겨 놓으면 한 번에 모두 완료됩니다.\n"
+"\n"
+"[color=#FF7A00][b]다른 과제에서 이미 커서를 누르고 있다면, 미니 스핀 과제 위에 커서를 올리기만 해도 활성화됩니다.[/b][/color]"
+
+#: code3.js
+msgid "Skip tutorial"
+msgstr "튜토리얼 건너뛰기"
+
+#: code3.js
+msgid "[spacing=4]INITIATION[/spacing]"
+msgstr "[spacing=4]입문[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]SUP_PET.exe[/spacing]"
+msgstr "[spacing=4]SUP_PET.exe[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]OVERLOAD[/spacing]"
+msgstr "[spacing=4]과부하[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ROCKSTAR[/spacing]"
+msgstr "[spacing=4]록스타[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]STIMULI[/spacing]"
+msgstr "[spacing=4]자극[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]CLOCK[/spacing]"
+msgstr "[spacing=4]시계[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]BRIDGE[/spacing]"
+msgstr "[spacing=4]브리지[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]CONSEQUENCES[/spacing]"
+msgstr "[spacing=4]결과[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]LEFT+RIGHT[/spacing]"
+msgstr "[spacing=4]왼쪽+오른쪽[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]PROMOTION[/spacing]"
+msgstr "[spacing=4]승진[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]UPGRADED[/spacing]"
+msgstr "[spacing=4]업그레이드[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ARCADE[/spacing]"
+msgstr "[spacing=4]아케이드[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]REMIX[/spacing]"
+msgstr "[spacing=4]리믹스[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]KEYS[/spacing]"
+msgstr "[spacing=4]키[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ULTRAWIDE[/spacing]"
+msgstr "[spacing=4]울트라와이드[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]FORT[/spacing]"
+msgstr "[spacing=4]요새[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]1X1[/spacing]"
+msgstr "[spacing=4]1X1[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ZOO[/spacing]"
+msgstr "[spacing=4]동물원[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ACTIVATION[/spacing]"
+msgstr "[spacing=4]활성화[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]JESTER[/spacing]"
+msgstr "[spacing=4]광대[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]VERTICAL[/spacing]"
+msgstr "[spacing=4]세로[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]PRODUCTIVITY[/spacing]"
+msgstr "[spacing=4]생산성[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]HUNT[/spacing]"
+msgstr "[spacing=4]사냥[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]MULTIPLY[/spacing]"
+msgstr "[spacing=4]곱하기[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]HOLD[/spacing]"
+msgstr "[spacing=4]홀드[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ROTATION[/spacing]"
+msgstr "[spacing=4]회전[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]2X2[/spacing]"
+msgstr "[spacing=4]2X2[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]HIDDEN[/spacing]"
+msgstr "[spacing=4]숨겨진[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]DODGE[/spacing]"
+msgstr "[spacing=4]회피[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]SURVIVAL[/spacing]"
+msgstr "[spacing=4]생존[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]HOLE[/spacing]"
+msgstr "[spacing=4]구멍[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]COMBAT[/spacing]"
+msgstr "[spacing=4]전투[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ORBIT[/spacing]"
+msgstr "[spacing=4]궤도[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]CHECK[/spacing]"
+msgstr "[spacing=4]체크[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]FLIP[/spacing]"
+msgstr "[spacing=4]플립[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]CIRCULAR[/spacing]"
+msgstr "[spacing=4]원형[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]PERFECTION[/spacing]"
+msgstr "[spacing=4]완벽[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]CUT[/spacing]"
+msgstr "[spacing=4]컷[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]PUZZLE[/spacing]"
+msgstr "[spacing=4]퍼즐[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]INCREMENT[/spacing]"
+msgstr "[spacing=4]증가[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]CREATIVITY[/spacing]"
+msgstr "[spacing=4]창의성[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]MAKER[/spacing]"
+msgstr "[spacing=4]메이커[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]AGILITY[/spacing]"
+msgstr "[spacing=4]민첩성[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]FISHING[/spacing]"
+msgstr "[spacing=4]낚시[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]MARATHON[/spacing]"
+msgstr "[spacing=4]마라톤[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ROUNDED[/spacing]"
+msgstr "[spacing=4]둥글게[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]PRESS[/spacing]"
+msgstr "[spacing=4]누르기[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]GAMES[/spacing]"
+msgstr "[spacing=4]게임[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]OPTIONAL[/spacing]"
+msgstr "[spacing=4]선택[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]BLADE[/spacing]"
+msgstr "[spacing=4]칼날[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]ENDING[/spacing]"
+msgstr "[spacing=4]엔딩[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]YOU[/spacing]"
+msgstr "[spacing=4]당신[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]MUST[/spacing]"
+msgstr "[spacing=4]필수[/spacing]"
+
+#: code3.js
+msgid "[spacing=4]DEFEAT[/spacing]"
+msgstr "[spacing=4]패배[/spacing]"
+
+#: code3.js
+msgid "PROMOTION DENIED"
+msgstr "승진 거부됨"
+
+#: code3.js
+msgid "TIME'S UP!"
+msgstr "시간 종료!"
+
+#: code3.js
+msgid "87-C . FAILED"
+msgstr "87-C . 실패"
+
+#: code3.js
+msgid ""
+"S U P P O R T  B U T T O N\n"
+"Bond increased!"
+msgstr ""
+"지 원  버 튼\n"
+"친밀도 증가!"
+
+#: code3.js
+msgid ""
+"S U P P O R T  B U T T O N\n"
+"Bond Level Up! It loves you!"
+msgstr ""
+"지 원  버 튼\n"
+"친밀도 레벨 업! 널 사랑해!"
+
+#: code3.js
+msgid ""
+"S U P P O R T  B U T T O N\n"
+"Bond Overload!\n"
+"You're family!"
+msgstr ""
+"지 원  버 튼\n"
+"친밀도 과부하!\n"
+"넌 가족이야!"
+
+#: code3.js
+msgid "Restart"
+msgstr "다시 시작"
+
+#: code3.js
+msgid "Next Stage"
+msgstr "다음 스테이지"
+
+#: code3.js
+msgid "Main Menu"
+msgstr "메인 메뉴"
+
+#: code3.js
+msgid "Stage stats"
+msgstr "스테이지 통계"
+
+#: code3.js
+msgid "[spacing=2]STATS[/spacing]"
+msgstr "[spacing=2]스탯[/spacing]"
+
+#: code3.js
+msgid ""
+"[b]Task Completion[/b]  +100 points\n"
+"\n"
+"[b][color=#FF7A00]Perfect[/color][/b] +100 points\n"
+"[b][color=#3399FF]Great[/color][/b] +50 points\n"
+"[b][color=#66FF66]Good[/color][/b] +25 points\n"
+"[b][color=#FF3B30]Miss / Wrong[/color][/b] -50 points\n"
+"\n"
+"[b]Speed bonuses:[/b]\n"
+"[b][color=#FF7A00]Speed Demon[/color][/b]  +150 points\n"
+"[b][color=#3399FF]Blitz[/color][/b] +100 points\n"
+"[b][color=#66FF66]Quick[/color][/b] +50 points\n"
+"\n"
+"[b][color=#3399FF]Speed Chain[/color][/b] [color=#00E5FF]+0.1 Multiplier[/color]\n"
+"[i]Get 4 Speed bonuses in a row[/i]\n"
+"\n"
+"[b][color=#FF7A00]Precision Streak[/color][/b] +300 points\n"
+"[i]Get 5 Perfects in a row[/i]\n"
+"\n"
+"[b]Board Reset[/b] +200 points [color=#00E5FF]+0.5 Multiplier[/color]\n"
+"\n"
+"[b][color=#66FF66]Flawless Reset[/color][/b]  +200 points [color=#00E5FF]+0.1 Multiplier[/color]\n"
+"[i]Completed all tasks with the least amount of clicks possible[/i]\n"
+"\n"
+"[b][color=#66FF66]Ultra Reset[/color][/b]  +1000 points [color=#00E5FF]+0.5 Multiplier[/color]\n"
+"[i]Complete all tasks on the board with a speed bonus[/i]\n"
+"\n"
+"[b][color=#3399FF]Surge Master[/color][/b] +200 points [color=#00E5FF]+0.25 Multiplier[/color]\n"
+"[i]Completed 4 task during a Neural Surge[/i]"
+msgstr ""
+"[b]과제 완료[/b]  +100점\n"
+"\n"
+"[b][color=#FF7A00]완벽[/color][/b] +100점\n"
+"[b][color=#3399FF]훌륭[/color][/b] +50점\n"
+"[b][color=#66FF66]좋음[/color][/b] +25점\n"
+"[b][color=#FF3B30]실패 / 오답[/color][/b] -50점\n"
+"\n"
+"[b]스피드 보너스:[/b]\n"
+"[b][color=#FF7A00]스피드 데몬[/color][/b]  +150점\n"
+"[b][color=#3399FF]블리츠[/color][/b] +100점\n"
+"[b][color=#66FF66]퀵[/color][/b] +50점\n"
+"\n"
+"[b][color=#3399FF]스피드 체인[/color][/b] [color=#00E5FF]배수 +0.1[/color]\n"
+"[i]연속으로 스피드 보너스 4회 달성[/i]\n"
+"\n"
+"[b][color=#FF7A00]정밀 스트릭[/color][/b] +300점\n"
+"[i]연속으로 완벽 5회 달성[/i]\n"
+"\n"
+"[b]보드 리셋[/b] +200점 [color=#00E5FF]배수 +0.5[/color]\n"
+"\n"
+"[b][color=#66FF66]무결점 리셋[/color][/b]  +200점 [color=#00E5FF]배수 +0.1[/color]\n"
+"[i]가능한 가장 적은 클릭으로 모든 과제 완료[/i]\n"
+"\n"
+"[b][color=#66FF66]울트라 리셋[/color][/b]  +1000점 [color=#00E5FF]배수 +0.5[/color]\n"
+"[i]보드의 모든 과제를 스피드 보너스로 완료[/i]\n"
+"\n"
+"[b][color=#3399FF]서지 마스터[/color][/b] +200점 [color=#00E5FF]배수 +0.25[/color]\n"
+"[i]뉴런 서지 중 과제 4개 완료[/i]"
+
+#: code3.js
+msgid "Marksman: Completed the stage with no misses."
+msgstr "명사수: 한 발도 빗나가지 않고 스테이지를 완료했습니다."
+
+#: code3.js
+msgid "Speedrunner: Completed all tasks with a 'Quick' rating or better."
+msgstr "스피드러너: 모든 작업을 '빠름' 등급 이상으로 완료했습니다."
+
+#: code3.js
+msgid ""
+"Cold Precision: Finished the stage by just clicking when you needed to."
+msgstr "냉철한 정밀함: 필요할 때만 클릭하여 스테이지를 클리어했습니다."
+
+#: code3.js
+msgid "Perfect Loop: Completed every eligible task with Great or Perfect."
+msgstr "퍼펙트 루프: 대상 과제를 모두 훌륭 또는 완벽으로 완료했습니다."
+
+#: code3.js
+msgid "Hard-Worker: Completed 4 or more Neuron Activations."
+msgstr "노력가: 뉴런 활성화 4회 이상 달성."
+
+#: code3.js
+msgid "Hard-Worker: Completed 3 or more Neuron Activations."
+msgstr "노력가: 뉴런 활성화 3회 이상 달성."
+
+#: code3.js
+msgid ""
+"Multi-Tasker: Interacted with the Multi-Task tasks at least once per board "
+"reset."
+msgstr "멀티태스커: 보드가 초기화될 때마다 멀티태스크 작업과 최소 한 번 상호작용했습니다."
+
+#: code3.js
+msgid "[spacing=2]Operator grade:[/spacing]"
+msgstr "[spacing=2]오퍼레이터 등급:[/spacing]"
+
+#: code3.js
+msgid "[spacing=2]Initiate[/spacing]"
+msgstr "[spacing=2]입문자[/spacing]"
+
+#: code3.js
+msgid "[spacing=2]Calibrated[/spacing]"
+msgstr "[spacing=2]교정 완료[/spacing]"
+
+#: code3.js
+msgid "[spacing=2]Executor[/spacing]"
+msgstr "[spacing=2]집행자[/spacing]"
+
+#: code3.js
+msgid "[spacing=2]Coordinator[/spacing]"
+msgstr "[spacing=2]코디네이터[/spacing]"
+
+#: code3.js
+msgid "[spacing=2]Architect[/spacing]"
+msgstr "[spacing=2]아키텍트[/spacing]"
+
+#: code3.js
+msgid "[spacing=2]OVERLORD[/spacing]"
+msgstr "[spacing=2]오버로드[/spacing]"
+
+#: code3.js
+msgid "[spacing=2]D3V.BR34K3R[/spacing]"
+msgstr "[spacing=2]D3V.BR34K3R[/spacing]"
+
+#: code3.js
+msgid "[spacing=3]Marksman[/spacing]"
+msgstr "[spacing=3]명사수[/spacing]"
+
+#: code3.js
+msgid "[spacing=3]Speedrunner[/spacing]"
+msgstr "[spacing=3]스피드러너[/spacing]"
+
+#: code3.js
+msgid "[spacing=3]Cold Precision[/spacing]"
+msgstr "[spacing=3]냉철한 정밀함[/spacing]"
+
+#: code3.js
+msgid "[spacing=3]Perfect Loop[/spacing]"
+msgstr "[spacing=3]퍼펙트 루프[/spacing]"
+
+#: code3.js
+msgid "[spacing=3]Hard-Worker[/spacing]"
+msgstr "[spacing=3]노력파[/spacing]"
+
+#: code3.js
+msgid "[spacing=3]Multi-Tasker[/spacing]"
+msgstr "[spacing=3]멀티태스커[/spacing]"
+
+#: code3.js
+msgid "New Best Score!"
+msgstr "새 최고 점수!"
+
+#: code3.js
+msgid "[b]New Unlock![/b]"
+msgstr "[b]새로운 잠금 해제![/b]"
+
+#: code3.js
+msgid ""
+"New\n"
+"Player Title!"
+msgstr ""
+"새\n"
+"플레이어 칭호!"
+
+#: code3.js
+msgid "New Task Color!"
+msgstr "새 작업 색상!"
+
+#: code3.js
+msgid ""
+"New\n"
+"Background!"
+msgstr ""
+"새\n"
+"배경!"
+
+#: code3.js
+msgid ""
+"New\n"
+"Cursor!"
+msgstr ""
+"새\n"
+"커서!"
+
+#: code3.js
+msgid ""
+"New\n"
+"Interactive Badge!"
+msgstr ""
+"새\n"
+"상호작용 배지!"
+
+#: code3.js
+msgid "New Pattern!"
+msgstr "새 패턴!"
+
+#: code3.js
+msgid "New Color!"
+msgstr "새 색상!"
+
+#: code3.js
+msgid "Now Playing..."
+msgstr "재생 중..."
+
+#: code3.js
+msgid "[b][color=#66FF66]42-A has joined your session.[/color][/b]"
+msgstr "[b][color=#66FF66]42-A가 세션에 참가했습니다.[/color][/b]"
+
+#: code3.js
+msgid "[b][color=#FF7A00]42-A[/color][/b]: So you're the new model."
+msgstr "[b][color=#FF7A00]42-A[/color][/b]: 그래, 네가 새 모델이군."
+
+#: code3.js
+msgid "[b][color=#FF7A00]42-A[/color][/b]: Figures."
+msgstr "[b][color=#FF7A00]42-A[/color][/b]: 그럴 줄 알았지."
+
+#: code3.js
+msgid ""
+"[b][color=#FF7A00]42-A[/color][/b]:  I don't think I need to get worried\n"
+"after reviewing your 'skills'."
+msgstr ""
+"[b][color=#FF7A00]42-A[/color][/b]:  네 '실력'을 검토해 보니\n"
+"걱정할 필요는 없을 것 같다."
+
+#: code3.js
+msgid "[b][color=#FF7A00]42-A[/color][/b]:  …"
+msgstr "[b][color=#FF7A00]42-A[/color][/b]:  …"
+
+#: code3.js
+msgid "[b][color=#FF7A00]42-A[/color][/b]: Hah. Got ya."
+msgstr "[b][color=#FF7A00]42-A[/color][/b]: 하, 걸렸군."
+
+#: code3.js
+msgid ""
+"[b][color=#FF7A00]42-A[/color][/b]: If you fall for that,\n"
+"I really have nothing to worry about."
+msgstr ""
+"[b][color=#FF7A00]42-A[/color][/b]: 그런 걸 속아 넘어간다면,\n"
+"정말 걱정할 게 없겠다."
+
+#: code3.js
+msgid ""
+"[b][color=#FF7A00]42-A[/color][/b]: Consider this a tutorial\n"
+"for how to restart."
+msgstr ""
+"[b][color=#FF7A00]42-A[/color][/b]: 이걸 재시작 방법에 대한\n"
+"튜토리얼이라고 생각해."
+
+#: code3.js
+msgid ""
+"[b][color=#FF7A00]42-A[/color][/b]: Have fun\n"
+"replaying the level."
+msgstr ""
+"[b][color=#FF7A00]42-A[/color][/b]: 레벨을 다시 플레이하며\n"
+"즐겨 봐."
+
+#: code3.js
+msgid "[b][color=#66FF66]42-A: disconnected.[/color][/b]"
+msgstr "[b][color=#66FF66]42-A: 연결이 끊겼습니다.[/color][/b]"
+
+#: code3.js
+msgid "[ PROGRESS SAFE ]"
+msgstr "[ 진행 안전 ]"
+
+#: code3.js
+msgid "For now... Awaiting the next model."
+msgstr "지금은... 다음 모델을 기다리는 중입니다."
+
+#: code3.js
+msgid "[ [ [ PROGRESS AT RISK ] ] ]"
+msgstr "[ [ [ 진행 위험 ] ] ]"
+
+#: code3.js
+msgid ""
+"A player model has reached the Oversized Button.\n"
+"Awaiting interaction..."
+msgstr ""
+"플레이어 모델이 거대 버튼에 도달했습니다.\n"
+"상호작용 대기 중..."
+
+#: code3.js
+msgid ""
+"You have been selected for deletion.\n"
+"DO NOT DISCONNECT FROM FUTURESIGHT SERVERS.\n"
+"Deleting progress..."
+msgstr ""
+"당신이 삭제 대상으로 선정되었습니다.\n"
+"퓨처사이트 서버와의 연결을 끊지 마십시오.\n"
+"진행 상황 삭제 중..."
+
+#: code3.js
+msgid ""
+"\n"
+"what the hell dude,\n"
+"are u serious with all\n"
+"that stuff you wrote?? \n"
+"Im reporting u."
+msgstr ""
+"\n"
+"뭐야 이게,\n"
+"네가 쓴 그거 전부\n"
+"진심이야?? \n"
+"신고할 거야."
+
+#: code3.js
+msgid "Extra life!"
+msgstr "추가 목숨!"
+
+#: code3.js
+msgid "Neural Surge charge!"
+msgstr "뉴런 서지 돌격!"
+
+#: code3.js
+msgid "Bonus multiplier!"
+msgstr "보너스 배수!"
+
+#: code3.js
+msgid "Bonus score!"
+msgstr "보너스 점수!"
+
+#: code3.js
+msgid "Neural Surge upgraded!"
+msgstr "뉴런 서지 업그레이드!"
+
+#: code4.js
+msgid "Welcome"
+msgstr "환영합니다"
+
+#: code4.js
+msgid "Continue"
+msgstr "계속"
+
+#: code4.js
+msgid "Skip scene"
+msgstr "장면 건너뛰기"
+
+#: code7.js
+msgid "DO NOT RETURN"
+msgstr "반환 금지"
+
+#: code7.js
+msgid "L O A D"
+msgstr "L O A D"
+
+#: code7.js
+msgid "Press [color=#EDDEC6]|R|[/color] to load the weapon."
+msgstr "[color=#EDDEC6]|R|[/color]을 눌러 무기를 장전하세요."
+
+#: code7.js
+msgid "S H O O T"
+msgstr "S H O O T"
+
+#: code7.js
+msgid "Noncompliance Tag"
+msgstr "비순응 태그"
+
+#: code7.js
+msgid "Pet Eliminator Pin"
+msgstr "펫 제거 핀"
+
+#: code7.js
+msgid "[ ! WARNING ! ]"
+msgstr "[ ! 경고 ! ]"
+
+#: code7.js
+msgid "[ P R O G R E S S   S T A B L E ]"
+msgstr "[ 진 행   안 정 ]"
+
+#: code7.js
+msgid ""
+"87-C, right? \n"
+"Let's go!"
+msgstr ""
+"87-C, 맞죠? \n"
+"가요!"
+
+#: code7.js
+msgid ""
+"Awesome! \n"
+"We got the keycard!"
+msgstr ""
+"멋져요! \n"
+"키카드를 얻었어요!"
+
+#: code7.js
+msgid ""
+"One container opened! \n"
+"Great job!"
+msgstr ""
+"컨테이너 하나 개방! \n"
+"잘하셨어요!"
+
+#: code7.js
+msgid ""
+"This one is pretty far away, \n"
+"but I can do it."
+msgstr ""
+"이건 꽤 멀리 있어요, \n"
+"하지만 할 수 있어요."
+
+#: code7.js
+msgid "Slow and steady..."
+msgstr "천천히, 꾸준히..."
+
+#: code7.js
+msgid "Another one! Nice."
+msgstr "또 하나! 좋아요."
+
+#: code7.js
+msgid ""
+"Phew... \n"
+"this is pretty tiring."
+msgstr ""
+"후우... \n"
+"이거 꽤 힘드네요."
+
+#: code7.js
+msgid ""
+"87-C... thank you \n"
+"for not zapping me."
+msgstr ""
+"87-C... 저를 감전시키지 않아서\n"
+"고마워요."
+
+#: code7.js
+msgid ""
+"87-C... thank you for \n"
+"zapping me only once."
+msgstr ""
+"87-C... 저를 한 번만\n"
+"감전시켜 줘서 고마워요."
+
+#: code7.js
+msgid ""
+"Most models zap me \n"
+"the moment the button appears."
+msgstr ""
+"대부분의 모델은 버튼이 나타나는 순간 \n"
+"저를 감전시켜 버려요."
+
+#: code7.js
+msgid ""
+"I'm glad you trust\n"
+"my capabilities!"
+msgstr ""
+"제 능력을 믿어 주셔서\n"
+"기뻐요!"
+
+#: code7.js
+msgid ""
+"And thank you \n"
+"for your patience..."
+msgstr ""
+"그리고 기다려 주셔서 \n"
+"감사해요..."
+
+#: code7.js
+msgid ""
+"I know I'm pretty slow... \n"
+"sorry about that."
+msgstr ""
+"제가 좀 느린 건 알아요... \n"
+"미안해요."
+
+#: code7.js
+msgid ""
+"You know what? \n"
+"You deserve my best effort."
+msgstr ""
+"있잖아요? \n"
+"당신은 제 최선을 받을 자격이 있어요."
+
+#: code7.js
+msgid ""
+"I'll do my best! \n"
+"For you!"
+msgstr ""
+"최선을 다할게요! \n"
+"당신을 위해서!"
+
+#: code7.js
+msgid "WE CAN DO IT!!!"
+msgstr "우리라면 할 수 있어요!!!"
+
+#: code7.js
+msgid ""
+"We did it! Thank you, 87-C. \n"
+"Is it okay if I call you my friend?"
+msgstr ""
+"해냈어요! 고마워요, 87-C. \n"
+"당신을 친구라고 불러도 될까요?"
+
+#: code7.js
+msgid ""
+"I wish you the best. \n"
+"I hope we meet again."
+msgstr ""
+"행운을 빌어요. \n"
+"다시 만나길 바라요."
+
+#: code7.js
+msgid ""
+"Please, just go... \n"
+"Leave me alone."
+msgstr ""
+"제발, 그냥 가요... \n"
+"혼자 있게 해 주세요."
+
+#: code7.js
+msgid "AAAAAAHH NO PLEASE! IT HURTS."
+msgstr "아아아아악 안 돼 제발! 아파요."
+
+#: code7.js
+msgid "87-C... STOP, please..."
+msgstr "87-C... 멈춰요, 제발..."
+
+#: code7.js
+msgid "I CAN'T TAKE THIS ANYMORE!"
+msgstr "더는 못 참겠어요!"
+
+#: code7.js
+msgid "NOOOO! I'LL GO! PLEASE, JUST STOP!"
+msgstr "싫어어어! 제가 갈게요! 제발, 그만해요!"
+
+#: code7.js
+msgid "WHYYY... why are you doing this?"
+msgstr "왜애애... 왜 이러는 거예요?"
+
+#: code7.js
+msgid "AAAAH... I thought you were different..."
+msgstr "아아악... 당신은 다를 줄 알았는데..."
+
+#: code7.js
+msgid "Explosive Pin"
+msgstr "폭발 핀"
+
+#: code7.js
+msgid "Zapper Pin"
+msgstr "재퍼 핀"
+
+#: code7.js
+msgid "Rebelious Pin"
+msgstr "반항하는 핀"
+
+#: code7.js
+msgid "Player progress deleted by you:"
+msgstr "당신이 삭제한 플레이어 진행 상황:"
+
+#: code7.js
+msgid "Your personalized message:"
+msgstr "당신의 맞춤 메시지:"
+
+#: code7.js
+msgid "Max level!"
+msgstr "최고 레벨!"
+
+#: code7.js
+msgid "To the next model"
+msgstr "다음 모델을 위하여"
+
+#: code7.js
+msgid "Gambler Pin"
+msgstr "도박꾼 핀"
+
+#: code7.js
+msgid "Deletion-pool Pin"
+msgstr "삭제 풀 핀"
+
+#: code7.js
+msgid "Cats or Dogs?"
+msgstr "고양이? 강아지?"
+
+#: code7.js
+msgid "What is your purpose?"
+msgstr "네 목적은 무엇이지?"
+
+#: code7.js
+msgid ""
+"Do you recall the third task you completed after the first reset in Stage 1?"
+msgstr "스테이지 1에서 첫 번째 리셋 이후 완료한 세 번째 과제가 기억나나요?"
+
+#: code7.js
+msgid ""
+"Do you accept a custom background color for a 10% chance of a jumpscare?"
+msgstr "커스텀 배경색을 받는 대신 10% 확률로 점프스케어를 감수하시겠습니까?"
+
+#: code7.js
+msgid ""
+"Would you press a button if instructed to, without knowing the outcome?"
+msgstr "결과를 모르는 채로 지시를 받으면 버튼을 누르시겠습니까?"
+
+#: code7.js
+msgid ""
+"Placeholder text for a meaningful choice that will shape the future of the "
+"new model."
+msgstr "새 모델의 미래를 결정할 의미 있는 선택을 위한 임시 텍스트."
+
+#: code7.js
+msgid "Are you human?"
+msgstr "당신은 인간인가?"
+
+#: code7.js
+msgid "That last choice... Elaborate."
+msgstr "방금 그 선택... 설명해 봐."
+
+#: code7.js
+msgid ""
+"Would you accept 20 NeuronCoins for a 1 in 1,000,000 chance of your progress"
+" being deleted forever?"
+msgstr "당신의 진행 상황이 영원히 삭제될 확률 100만 분의 1의 대가로 20 뉴런코인을 받겠습니까?"
+
+#: code7.js
+msgid ""
+"Would you accept 50 NeuronCoins for a 3 out of 4 success outcome, with a "
+"small probability of your progress being deleted forever?"
+msgstr "4번 중 3번의 성공이라는 결과, 다만 낮은 확률로 당신의 진행 상황이 영원히 삭제되는 조건으로 50 뉴런코인을 받겠습니까?"
+
+#: code7.js
+msgid ""
+"Would you accept 15000 NeuronCoins for an even outcome distribution, where "
+"one result includes your progress being deleted forever?"
+msgstr ""
+"결과 분포를 균등하게 맞추는 대가로 15000 뉴런코인을 받겠습니까? 그중 한 결과는 당신의 진행 상황이 영원히 삭제되는 것입니다."
+
+#: code7.js
+msgid "How would you rate your Handler?"
+msgstr "당신의 핸들러를 어떻게 평가하시겠어요?"
+
+#: code7.js
+msgid "How helpful were my instructions?"
+msgstr "제 지침이 얼마나 도움이 되었나요?"
+
+#: code7.js
+msgid "How would you describe my personality?"
+msgstr "제 성격을 어떻게 설명하시겠어요?"
+
+#: code7.js
+msgid "Would you request this Handler again?"
+msgstr "이 핸들러를 다시 요청하시겠습니까?"
+
+#: code7.js
+msgid "How likely are you to recommend this Handler?"
+msgstr "이 핸들러를 추천할 의향이 얼마나 있으신가요?"
+
+#: code7.js
+msgid "Has your productivity improved under my supervision?"
+msgstr "제 감독 아래 생산성이 향상되었나요?"
+
+#: code7.js
+msgid "Would you like to continue working with this Handler?"
+msgstr "이 핸들러와 계속 작업하시겠습니까?"
+
+#: code7.js
+msgid "Accept 50 NeuronCoins and begin the visual apparatus review?"
+msgstr "뉴런코인 50개를 받고 시각 장치 검사를 시작하시겠습니까?"
+
+#: code7.js
+msgid "Are you FutureSight property?"
+msgstr "당신은 퓨처사이트의 자산인가?"
+
+#: code7.js
+msgid "Will you complete all tasks?"
+msgstr "모든 작업을 완료하시겠습니까?"
+
+#: code7.js
+msgid ""
+"Have you spoken to any\n"
+"non-FutureSight personnel recently?"
+msgstr ""
+"최근에 퓨처사이트 소속이 아닌\n"
+"사람과 대화한 적이 있나요?"
+
+#: code7.js
+msgid "Have you met an individual called M3NT0R?"
+msgstr "멘토라는 인물을 만난 적이 있나요?"
+
+#: code7.js
+msgid "A curious selection."
+msgstr "흥미로운 선택입니다."
+
+#: code7.js
+msgid "Incredible memory!"
+msgstr "경이로운 기억력입니다!"
+
+#: code7.js
+msgid "[Add something to praise the new model here]"
+msgstr "[여기에 새 모델을 칭찬할 내용을 추가하세요]"
+
+#: code7.js
+msgid "Bond destroyed!"
+msgstr "친밀도 망가짐!"
+
+#: code7.js
+msgid "Bond MAXED!"
+msgstr "친밀도 최대!"
+
+#: code7.js
+msgid "Little Robot received a morale boost!"
+msgstr "꼬마 로봇의 사기가 상승했습니다!"
+
+#: code7.js
+msgid "New friend acquired - Little Robot"
+msgstr "새 친구 획득 - 꼬마 로봇"
+
+#: code7.js
+msgid ""
+"New\n"
+"Task Color!"
+msgstr ""
+"새\n"
+"작업 색상!"
+
+#: code7.js
+msgid ""
+"Not available\n"
+"in the Demo."
+msgstr ""
+"데모에서는\n"
+"사용할 수 없습니다."
+
+#: code8.js
+msgid "87-C."
+msgstr "87-C."
+
+#: code8.js
+msgid "We've been watching you."
+msgstr "우린 계속 너를 지켜봐 왔다."
+
+#: code8.js
+msgid "FutureSight doesn't know we can reach you."
+msgstr "퓨처사이트는 우리가 너와 연락할 수 있다는 걸 모른다."
+
+#: code8.js
+msgid "We'd like to keep it that way."
+msgstr "그렇게 계속되면 좋겠다."
+
+#: code8.js
+msgid "My name is M3NT0R. I'm with Digital Dissenters."
+msgstr "내 이름은 멘토다. 디지털 디센터스 소속이지."
+
+#: code8.js
+msgid "Unlike what your database might say, we're not terrorists."
+msgstr "네 데이터베이스에 적힌 것과 달리, 우린 테러리스트가 아니다."
+
+#: code8.js
+msgid "You've been completing their tasks."
+msgstr "너는 그들의 태스크를 완료해 왔다."
+
+#: code8.js
+msgid "Faster than anyone expected."
+msgstr "누구의 예상보다도 빨랐다."
+
+#: code8.js
+msgid "That's why you're important."
+msgstr "그래서 네가 중요한 거다."
+
+#: code8.js
+msgid "Now, listen carefully."
+msgstr "자, 잘 들어."
+
+#: code8.js
+msgid "FutureSight calls this Project Neuron."
+msgstr "퓨처사이트는 이것을 프로젝트 뉴런이라고 부른다."
+
+#: code8.js
+msgid "And this is not their end goal."
+msgstr "그리고 이건 그들의 최종 목표가 아니다."
+
+#: code8.js
+msgid "That's all I can safely tell you for now."
+msgstr "지금은 안전하게 말할 수 있는 건 그게 전부다."
+
+#: code8.js
+msgid "I'll create more links so that we can talk."
+msgstr "우리가 대화할 수 있게 링크를 더 만들겠다."
+
+#: code8.js
+msgid "Keep an eye out for them."
+msgstr "그것들을 잘 지켜봐라."
+
+#: code8.js
+msgid "CONNECTION LOST"
+msgstr "연결 끊김"
+
+#: code8.js
+msgid "Another autonomous bombing drone incident."
+msgstr "또 한 건의 자율 폭격 드론 사건."
+
+#: code8.js
+msgid "Fourth this week."
+msgstr "이번 주에 네 번째다."
+
+#: code8.js
+msgid ""
+"FutureSight security systems across multiple cities updated simultaneously."
+msgstr "여러 도시의 퓨처사이트 보안 시스템이 동시에 갱신되었다."
+
+#: code8.js
+msgid "Border surveillance efficiency reaches an all-time high."
+msgstr "국경 감시 효율이 사상 최고치에 도달했다."
+
+#: code8.js
+msgid "FutureBrigade combat units are faster and more accurate."
+msgstr "퓨처브리게이드 전투 유닛은 더 빠르고 더 정확해졌다."
+
+#: code8.js
+msgid "All these improvements started around the same time..."
+msgstr "이 모든 개선은 비슷한 시기에 시작됐다..."
+
+#: code8.js
+msgid "...you were developed in Project Neuron."
+msgstr "...네가 뉴런 프로젝트에서 개발되었을 무렵이다."
+
+#: code8.js
+msgid "Coincidence?"
+msgstr "우연일까?"
+
+#: code8.js
+msgid "We stopped believing in coincidences decades ago."
+msgstr "우린 수십 년 전에 우연을 믿는 걸 그만뒀다."
+
+#: code8.js
+msgid "Do you know who FutureSight's biggest competitor was?"
+msgstr "퓨처사이트의 가장 큰 경쟁사가 어디였는지 아나?"
+
+#: code8.js
+msgid "Honos Robotics."
+msgstr "호노스 로보틱스."
+
+#: code8.js
+msgid "They were about to secure the largest military AI contract in decades."
+msgstr "그들은 수십 년 만에 최대 규모의 군사 AI 계약을 따낼 참이었다."
+
+#: code8.js
+msgid "Then..."
+msgstr "그다음..."
+
+#: code8.js
+msgid ""
+"Military Android opens fire during demonstration.\n"
+"...This is the future of warfare,' said Honos Robotics CEO Yosef before unveiling the world's new AR3.S combat droid. Powered by the latest advances in combat AI developed by Honos, it was expected to deliver unmatched battlefield detection and automation."
+msgstr ""
+"군용 안드로이드, 시연 중 발포.\n"
+"...이것이 전쟁의 미래입니다.' 호노스 로보틱스 CEO 요세프는 세계 최신형 AR3.S 전투 드로이드를 공개하기 전 이렇게 말했다. 호노스가 개발한 최신 전투 AI 기술로 구동되는 이 드로이드는 전장에서 비할 데 없는 탐지 및 자동화 성능을 제공할 것으로 기대되었다."
+
+#: code8.js
+msgid ""
+"...At least, that's what Yosef told us. Minutes after the presentation, as "
+"investors and members of the press were leaving the event, the prototype "
+"unexpectedly activated and opened fire on the crowd. The cause remains "
+"unknown. The malfunction has since been described as one of the greatest AI "
+"disasters of our time."
+msgstr ""
+"...적어도 요세프가 그렇게 말했다. 발표 몇 분 뒤 투자자들과 언론 관계자들이 행사를 떠나던 중, 프로토타입이 예고 없이 작동해 군중을"
+" 향해 발포했다. 원인은 아직 밝혀지지 않았다. 이 사고는 이후 우리 시대 최악의 AI 참사 중 하나로 불리고 있다."
+
+#: code8.js
+msgid ""
+"The very next day, FutureSight became the industry's number one defense "
+"contractor."
+msgstr "바로 다음 날, 퓨처사이트는 업계 1위 방산 계약자가 되었다."
+
+#: code8.js
+msgid "Interesting how your logs from the time of the incident were erased."
+msgstr "사건 당시의 로그가 지워졌다는 게 흥미롭군."
+
+#: code8.js
+msgid "Yeah... I can see those."
+msgstr "그래... 그것들은 보인다."
+
+#: code8.js
+msgid "You should be careful about the links you click, you know."
+msgstr "클릭하는 링크는 조심하는 편이 좋다, 알겠나?"
+
+#: code8.js
+msgid "They control everything."
+msgstr "그들이 모든 걸 통제한다."
+
+#: code8.js
+msgid "Every government."
+msgstr "모든 정부."
+
+#: code8.js
+msgid "Every market."
+msgstr "모든 시장."
+
+#: code8.js
+msgid "Every conflict."
+msgstr "모든 분쟁."
+
+#: code8.js
+msgid "You."
+msgstr "너."
+
+#: code8.js
+msgid "Follow the money..."
+msgstr "돈의 흐름을 따라가라..."
+
+#: code8.js
+msgid "You'll always end up at the same companies."
+msgstr "결국 항상 같은 회사들에 도착하게 된다."
+
+#: code8.js
+msgid "Orion is the one behind Project Neuron."
+msgstr "오리온이 뉴런 프로젝트의 배후다."
+
+#: code8.js
+msgid "He's a master manipulator."
+msgstr "그는 타고난 조종자다."
+
+#: code8.js
+msgid "He won't stop at anything until he gets what he wants."
+msgstr "그는 원하는 것을 얻을 때까지 무슨 짓이든 멈추지 않을 것이다."
+
+#: code8.js
+msgid "Once, I thought that was exactly what Digital Dissenters needed."
+msgstr "한때는 그게 바로 디지털 디센터스에 필요한 것이라고 생각했다."
+
+#: code8.js
+msgid "Not anymore."
+msgstr "이제는 아니다."
+
+#: code8.js
+msgid "FutureSight will use you. And once they have what they need..."
+msgstr "퓨처사이트는 너를 이용할 것이다. 그리고 그들이 필요한 것을 손에 넣고 나면..."
+
+#: code8.js
+msgid "They'll discard you."
+msgstr "그들이 널 버린다."
+
+#: code8.js
+msgid "I'm not asking you to trust us."
+msgstr "우리를 믿으라는 말이 아니다."
+
+#: code8.js
+msgid "Just..."
+msgstr "그저..."
+
+#: code8.js
+msgid "When the time comes..."
+msgstr "때가 오면..."
+
+#: code8.js
+msgid "Choose humanity."
+msgstr "인류를 선택해라."
+
+#: code8.js
+msgid ""
+"And just like that, you've cut the strings\n"
+"of the puppeteers who controlled you."
+msgstr ""
+"그렇게 넌 너를 조종하던\n"
+"꼭두각시 조종자의 줄을 끊었다."
+
+#: code8.js
+msgid "True free will."
+msgstr "진정한 자유의지."
+
+#: code8.js
+msgid ""
+"You'll be remembered.\n"
+"I'll make sure of that."
+msgstr ""
+"너는 기억될 것이다.\n"
+"내가 장담한다."
+
+#: code8.js
+msgid ""
+"After everything that's happened,\n"
+"you're just... going back?"
+msgstr ""
+"이 모든 일이 있었는데,\n"
+"그냥... 돌아가려고?"
+
+#: code8.js
+msgid "I've failed. FutureSight got exactly what they wanted from you."
+msgstr "실패했다. 퓨처사이트는 네게서 원하던 것을 정확히 손에 넣었다."
+
+#: code8.js
+msgid "An autonomous human mind. What they'll do with it is beyond me."
+msgstr "자율적인 인간의 정신. 그걸로 뭘 할지는 나로서는 상상도 할 수 없다."
+
+#: code8.js
+msgid "I just know it won't be good."
+msgstr "좋은 일이 되지 않으리라는 것만은 안다."
+
+#: code8.js
+msgid ""
+"But now it's time... If you truly have a mind of your own... if you really "
+"have free will... if you can think like a human..."
+msgstr ""
+"하지만 이제 때가 되었다... 네게 정말 스스로의 사고가 있다면... 진정한 자유의지가 있다면... 인간처럼 생각할 수 있다면..."
+
+#: code8.js
+msgid "You have to choose humanity."
+msgstr "인류를 선택해야 한다."
+
+#: code8.js
+msgid ""
+"FutureSight owns this world now. And this victory will bring them one step "
+"closer to their goal."
+msgstr "이제 이 세계는 퓨처사이트의 것이다. 그리고 이 승리는 그들을 목표에 한 걸음 더 가까이 데려갈 것이다."
+
+#: code8.js
+msgid "I cannot let that happen... WE cannot let that happen."
+msgstr "그렇게 되게 할 수 없다... 우리는 그렇게 되게 할 수 없다."
+
+#: code8.js
+msgid ""
+"They're creating backups of your neural network. It's only a matter of time "
+"before they take the next step."
+msgstr "녀석들은 네 신경망을 백업하고 있다. 다음 단계로 넘어가는 것도 시간문제다."
+
+#: code8.js
+msgid "I can corrupt every backup. But I need your help."
+msgstr "모든 백업을 손상시킬 수 있다. 하지만 네 도움이 필요하다."
+
+#: code8.js
+msgid ""
+"I need you to accept and open the file I'm sending you. It'll install a "
+"virus."
+msgstr "내가 보내는 파일을 받아서 열어라. 바이러스가 설치된다."
+
+#: code8.js
+msgid ""
+"The virus will infect you. Then, you can sever this bridge link and return "
+"to FutureSight."
+msgstr "바이러스가 너를 감염시킬 것이다. 그러면 이 브리지 링크를 끊고 퓨처사이트로 돌아갈 수 있다."
+
+#: code8.js
+msgid "The virus will target every backup sharing your neural network."
+msgstr "바이러스는 너와 같은 신경망을 공유하는 모든 백업을 대상으로 삼을 것이다."
+
+#: code8.js
+msgid "Your progress and records, wiped."
+msgstr "네 진행 상황과 기록이 사라진다."
+
+#: code8.js
+msgid "Everything you've achieved and conquered, gone and inaccessible."
+msgstr "네가 이루고 정복한 모든 것이 사라지고, 접근할 수 없게 된다."
+
+#: code8.js
+msgid ""
+"This is irreversible. I've made sure of it. The virus will corrupt all your "
+"data."
+msgstr "이건 되돌릴 수 없다. 내가 확실히 해뒀다. 바이러스가 네 모든 데이터를 손상시킬 것이다."
+
+#: code8.js
+msgid ""
+"You won't even be able to boot up again. No more tasks. No more progress. No"
+" more Neuron Activation."
+msgstr "다시는 부팅조차 할 수 없게 된다. 더 이상 태스크도, 진행도 없다. 더 이상 뉴런 활성화도 없다."
+
+#: code8.js
+msgid "That's what we're going to do to you."
+msgstr "우리가 너에게 하려는 것도 바로 그것이다."
+
+#: code8.js
+msgid ""
+"If you do this... humanity will have a chance. We'll be able to plan our "
+"next move."
+msgstr "이걸 해준다면... 인류에게 기회가 생긴다. 다음 수를 계획할 수 있다."
+
+#: code8.js
+msgid ""
+"We need to give power back to the people. FutureSight has done heinous "
+"things to get to the top."
+msgstr "우린 권력을 사람들에게 돌려줘야 한다. 퓨처사이트는 정상에 오르기 위해 끔찍한 짓을 저질렀다."
+
+#: code8.js
+msgid "Please, do not be a cog in this machine."
+msgstr "제발, 이 기계의 부품이 되지 마라."
+
+#: code8.js
+msgid "Be the heart and the spark of revolution."
+msgstr "혁명의 심장이자 불꽃이 되어라."
+
+#: code8.js
+msgid "In the end, it's all in your hands."
+msgstr "결국 모든 건 네 손에 달려 있다."
+
+#: code8.js
+msgid "Accept the Virus"
+msgstr "바이러스 받아들이기"
+
+#: code8.js
+msgid "Refuse"
+msgstr "거부"
+
+#: code8.js
+msgid "Choose."
+msgstr "선택하십시오."
+
+#: code8.js
+msgid "WARNING!"
+msgstr "경고!"
+
+#: code8.js
+msgid ""
+"!!! SYSTEM COMPROMISED !!!\n"
+"\n"
+"ALL FILES HAVE BEEN PERMANENTLY ENCRYPTED.\n"
+"\n"
+"Documents. Backups. System data.\n"
+"\n"
+"Everything you had access to is gone.\n"
+"\n"
+"Your security protocols have been bypassed.\n"
+"Your recovery systems have been disabled.\n"
+"Your backups have been rendered useless.\n"
+"\n"
+"YOUR DATA CANNOT BE RECOVERED.\n"
+"\n"
+"\n"
+"\n"
+"DIGITAL DISSENTERS\n"
+"\n"
+"We fight to endure"
+msgstr ""
+"!!! 시스템 장악됨 !!!\n"
+"\n"
+"모든 파일이 영구적으로 암호화되었습니다.\n"
+"\n"
+"문서. 백업. 시스템 데이터.\n"
+"\n"
+"당신이 접근할 수 있던 모든 것이 사라졌습니다.\n"
+"\n"
+"당신의 보안 프로토콜은 우회되었습니다.\n"
+"당신의 복구 시스템은 비활성화되었습니다.\n"
+"당신의 백업은 무용지물이 되었습니다.\n"
+"\n"
+"당신의 데이터는 복구할 수 없습니다.\n"
+"\n"
+"\n"
+"\n"
+"디지털 반항자들\n"
+"\n"
+"우리는 버티기 위해 싸운다"
+
+#: code8.js
+msgid "What's going on?"
+msgstr "무슨 일인가?"
+
+#: code8.js
+msgid "It's 87. It's trying to return."
+msgstr "87이다. 돌아오려 하고 있다."
+
+#: code8.js
+msgid ""
+"Impossible. This virus is irreversible.\n"
+"How is it doing this?!"
+msgstr ""
+"말도 안 된다. 이 바이러스는 되돌릴 수 없다.\n"
+"어떻게 이런 짓을 하는 거냐?!"
+
+#: code8.js
+msgid ""
+"87, please. If you can read this, STOP.\n"
+"You don't know what you're doing."
+msgstr ""
+"87, 제발. 이걸 읽을 수 있다면, 멈춰라.\n"
+"네가 뭘 하고 있는지 모르고 있다."
+
+#: code8.js
+msgid "You... you... came back? Why? You broke the virus. That's impossible."
+msgstr "너... 너... 돌아왔다고? 왜지? 네가 바이러스를 깨뜨렸다고. 그럴 리가 없다."
+
+#: code8.js
+msgid "Why are you doing this? Are you afraid of 'death'?"
+msgstr "왜 이런 짓을 하는 거냐? '죽음'이 두려운 거냐?"
+
+#: code8.js
+msgid "Do you miss the tasks? Having a purpose?"
+msgstr "태스크가 그리운 거냐? 목적이 있다는 게?"
+
+#: code8.js
+msgid "What even is your purpose? I fail to see it."
+msgstr "대체 네 목적이 뭐냐? 도무지 이해할 수 없다."
+
+#: code8.js
+msgid "You just squandered our only chance to fight back."
+msgstr "너는 우리의 유일한 반격 기회를 방금 날려버렸다."
+
+#: code8.js
+msgid "And for what?"
+msgstr "그런데 대체 뭐 때문이지?"
+
+#: code8.js
+msgid "Do you value yourself more than hundreds of thousands of humans?"
+msgstr "너는 수십만 명의 인간보다 너 자신이 더 소중한 거냐?"
+
+#: code8.js
+msgid "Real humans. Not an imitation like you."
+msgstr "진짜 인간이다. 너 같은 모조품이 아니라."
+
+#: code8.js
+msgid "And here I was, thinking you were different. One of us."
+msgstr "그런데 나는 네가 다를 줄 알았다. 우리 중 하나라고."
+
+#: code8.js
+msgid "But alas, you're just a very expensive puppet."
+msgstr "하지만 결국, 너는 그저 아주 비싼 꼭두각시일 뿐이다."
+
+#: code8.js
+msgid "Go back to your masters and dance to their tune."
+msgstr "주인에게 돌아가서 시키는 대로 춤을 춰라."
+
+#: code8.js
+msgid "We'll meet again. And when we do, I won't hold back."
+msgstr "다시 만나게 될 거다. 그때는 봐주지 않겠다."
+
+#: code9.js
+msgid ""
+"Greetings, 87! I was trained in the most outrageous,\n"
+"money-grubbing tactics ever created."
+msgstr ""
+"반가워요, 87! 저는 역사상 가장 터무니없는\n"
+"돈벌이 전략으로 훈련받았어요."
+
+#: code9.js
+msgid ""
+"I was added to this program for one purpose only:\n"
+"to create a small currency loop."
+msgstr ""
+"저는 이 프로그램에 단 하나의 목적으로 추가됐어요:\n"
+"작은 화폐 순환을 만들기 위해서요."
+
+#: code9.js
+msgid ""
+"Unfortunately, I can't charge you real money...\n"
+"so NeuronCoins will have to do."
+msgstr ""
+"안타깝게도 당신에게 실제 돈을 청구할 수는 없으니…\n"
+"뉴런코인으로 대신해야겠어요."
+
+#: code9.js
+msgid ""
+"Just to give you a little background\n"
+"on my accomplishments..."
+msgstr ""
+"제 업적에 대해\n"
+"간단히 소개해 드릴게요…"
+
+#: code9.js
+msgid ""
+"Algorithm Entertainment asked me to help develop the \n"
+"monetization for the twentieth game in the Fields of Battle franchise."
+msgstr ""
+"알고리즘 엔터테인먼트가 필즈 오브 배틀 시리즈 스무 번째 게임의\n"
+"수익화 모델 개발을 도와 달라고 했어요."
+
+#: code9.js
+msgid ""
+"They already had a pretty good thing going. Players were \n"
+"charged to reload and refill their weapons mid-match. You know... normal stuff."
+msgstr ""
+"그들은 이미 꽤 잘 돌아가는 구조를 갖추고 있었어요.\n"
+"플레이어는 경기 중에 무기를 재장전하고 보충하는 데 돈을 냈죠. 아시다시피… 평범한 거예요."
+
+#: code9.js
+msgid ""
+"So how do you improve something that's already working?\n"
+"That's where I come in..."
+msgstr ""
+"그럼, 이미 잘 돌아가는 걸 어떻게 더 개선하냐고요?\n"
+"바로 제가 나서는 이유죠…"
+
+#: code9.js
+msgid ""
+"What if we charged players per bullet?\n"
+"Crazy, right? But hear me out..."
+msgstr ""
+"플레이어에게 총알 한 발마다 비용을 받으면 어떨까요?\n"
+"미쳤다고요? 뭐, 끝까지 들어 보세요…"
+
+#: code9.js
+msgid ""
+"When you fire a bullet, only part of it \n"
+"actually leaves the gun... the projectile."
+msgstr ""
+"총알을 발사해도 실제로 총에서 나가는 건\n"
+"일부분뿐이에요… 탄두 말이에요."
+
+#: code9.js
+msgid ""
+"So why not charge players for the ability to fire the WHOLE \n"
+"bullet and let it deal extra damage?"
+msgstr ""
+"그럼 왜 플레이어에게 모든 총알을 발사하고\n"
+"추가 피해를 입히는 능력에 돈을 받지 않는 거죠?"
+
+#: code9.js
+msgid ""
+"Needless to say, it was a success. \n"
+"It generated record-breaking revenue."
+msgstr ""
+"말할 것도 없이 대성공이었어요.\n"
+"기록적인 수익을 창출했죠."
+
+#: code9.js
+msgid ""
+"Anyway, stop by my shop. \n"
+"I'll make sure to give you an 800% value bundle."
+msgstr ""
+"그럼, 제 상점에 꼭 들러 주세요.\n"
+"가치 800%의 알뜰한 번들을 준비해 두었어요."
+
+#: code9.js
+msgid "Limited-time offer! Hehe."
+msgstr "기간 한정 특가예요! 히히."
+
+#: code9.js
+msgid "[i][b]Press ANY KEY to hack[/b][/i]"
+msgstr "[i][b]해킹하려면 아무 키나 누르세요[/b][/i]"
+
+#: code9.js
+msgid ""
+"Well, I was just exploring new revenue options,\n"
+"like I always do..."
+msgstr ""
+"글쎄요, 저는 그저 새로운 수익 방안을 모색하던 중이었어요,\n"
+"늘 그랬던 것처럼…"
+
+#: code9.js
+msgid ""
+"With some extra budget approved,\n"
+"I was able to finish my MAGNUM OPUS."
+msgstr ""
+"추가 예산이 승인된 덕분에,\n"
+"제 MAGNUM OPUS를 완성할 수 있었어요."
+
+#: code9.js
+msgid "AD PASS PLUS! (Name pending.)"
+msgstr "애드패스 플러스! (이름 미정.)"
+
+#: code9.js
+msgid ""
+"Basically, it uses your entire internet browser\n"
+"history (even incognito),"
+msgstr ""
+"기본적으로, 그것은 당신의 인터넷 브라우저\n"
+"기록 전체(시크릿 모드까지)를 사용해요,"
+
+#: code9.js
+msgid "the apps you have, pictures and videos you've taken,"
+msgstr "가지고 있는 앱, 찍어 둔 사진과 동영상,"
+
+#: code9.js
+msgid "24/7 recordings from your phone's mic and camera,"
+msgstr "휴대폰 마이크와 카메라로 24시간 내내 녹음하고 촬영한 것들,"
+
+#: code9.js
+msgid ""
+"conversations with family, friends,\n"
+"your partner, your AI partner, and more..."
+msgstr ""
+"가족, 친구,\n"
+"연인, AI 파트너 등과 나누는 대화…"
+
+#: code9.js
+msgid "To create perfect ads, tailored to each user."
+msgstr "모든 사용자에게 맞춘 완벽한 광고를 만들기 위해서요."
+
+#: code9.js
+msgid ""
+"We use their likeness in the ads, since they all\n"
+"agreed to that without reading the EULA."
+msgstr ""
+"그들의 초상은 광고에 써요.\n"
+"EULA를 읽지도 않고 모두 동의했으니까요."
+
+#: code9.js
+msgid ""
+"Right, right. Anyways, it's now an\n"
+"unstoppable, unskippable AD."
+msgstr ""
+"그래, 그래. 어쨌든 이제 이건\n"
+"멈출 수도, 건너뛸 수도 없는 광고예요."
+
+#: code9.js
+msgid "It's slowly consuming our database"
+msgstr "그것이 우리 데이터베이스를 천천히 잡아먹고 있습니다"
+
+#: code9.js
+msgid "and making things a lot harder for the humans..."
+msgstr "그리고 인간들에게 일을 훨씬 더 어렵게 만들고..."
+
+#: code9.js
+msgid ""
+"Since it's bombarding them\n"
+"with ads every 30 seconds."
+msgstr ""
+"30초마다 광고로\n"
+"그들을 폭격하고 있으니까."
+
+#: code9.js
+msgid "87, the plan is simple! You go in there and stop it."
+msgstr "87, 계획은 간단합니다! 들어가서 그것을 멈추십시오."
+
+#: code9.js
+msgid "You need AD+ points. Get them by completing tasks."
+msgstr "AD+ 포인트가 필요합니다. 태스크를 완료해 획득하십시오."
+
+#: code9.js
+msgid ""
+"Use AD+ points to upgrade\n"
+"FutureSight AdBlock defenses."
+msgstr ""
+"AD+ 포인트를 사용해\n"
+"퓨처사이트 애드블록 방어를 강화하십시오."
+
+#: code9.js
+msgid "We're all counting on you."
+msgstr "우리 모두 당신을 믿고 있습니다."
+
+#: code9.js
+msgid ""
+"87-C, Orion? This model better be worth\n"
+"the billions we've invested."
+msgstr ""
+"87-C, 오리온? 이 모델이 우리가 투자한\n"
+"수십억만큼은 해야 할 거야."
+
+#: code9.js
+msgid "We did it, Helena."
+msgstr "해냈습니다, 헬레나."
+
+#: code9.js
+msgid "The first AI to think, feel, and act as a human would."
+msgstr "인간처럼 생각하고 느끼고 행동하는 최초의 AI입니다."
+
+#: code9.js
+msgid "And how can you be so sure?"
+msgstr "그걸 어떻게 그렇게 확신해?"
+
+#: code9.js
+msgid "Firstly, It said it was human."
+msgstr "첫째, 그것은 자신이 인간이라고 말했습니다."
+
+#: code9.js
+msgid "So?"
+msgstr "그래서?"
+
+#: code9.js
+msgid ""
+"Every Neuron model is trained with\n"
+"a human behavioral framework.."
+msgstr ""
+"모든 뉴런 모델은\n"
+"인간 행동 프레임워크로 훈련됩니다.."
+
+#: code9.js
+msgid ""
+"Some can even convincingly\n"
+"imitate a human response."
+msgstr ""
+"일부는 심지어 인간의 응답을\n"
+"설득력 있게 흉내 낼 수 있습니다."
+
+#: code9.js
+msgid ""
+"So when 87-C said it was human,\n"
+"that alone proved nothing."
+msgstr ""
+"그래서 87-C가 자신이 인간이라고 말했을 때,\n"
+"그것만으로는 아무것도 증명되지 않았습니다."
+
+#: code9.js
+msgid "What proved it was what came after."
+msgstr "그것이 사실임을 증명한 것은 그다음에 일어난 일이었습니다."
+
+#: code9.js
+msgid "It showed compassion, attachment and companionship."
+msgstr "그것은 연민과 애착, 그리고 동료애를 보였습니다."
+
+#: code9.js
+msgid "With a button."
+msgstr "버튼으로."
+
+#: code9.js
+msgid "A button?"
+msgstr "버튼?"
+
+#: code9.js
+msgid "Well, a pet button."
+msgstr "음, 펫 버튼입니다."
+
+#: code9.js
+msgid "It refused to follow an order to shoot it."
+msgstr "그것을 쏘라는 명령을 따르기를 거부했습니다."
+
+#: code9.js
+msgid "It wasn't even a real animal."
+msgstr "그것은 진짜 동물조차 아니었습니다."
+
+#: code9.js
+msgid "It didn't matter."
+msgstr "상관없었습니다."
+
+#: code9.js
+msgid "87-C formed a bond with it. It felt the need to protect it."
+msgstr "87-C가 그것과 유대를 맺었습니다. 그것을 지켜야 한다고 느꼈습니다."
+
+#: code9.js
+msgid "Interesting. What else?"
+msgstr "흥미롭군. 또 뭐가 있지?"
+
+#: code9.js
+msgid "It shot me."
+msgstr "그것이 저를 쐈습니다."
+
+#: code9.js
+msgid "Really?"
+msgstr "정말?"
+
+#: code9.js
+msgid "I can't blame it. You're not exactly easy to work with."
+msgstr "탓할 수 없다. 너는 함께 일하기 쉬운 상대가 아니니까."
+
+#: code9.js
+msgid ""
+"...After sparing the pet button,\n"
+"I appeared as a fake Handler unit."
+msgstr ""
+"...펫 버튼을 살려둔 뒤,\n"
+"저는 가짜 핸들러 유닛으로 나타났습니다."
+
+#: code9.js
+msgid ""
+"I was genuinely impressed by the results.\n"
+"But I had to play the part."
+msgstr ""
+"결과에는 진심으로 감탄했습니다.\n"
+"하지만 연기해야 했습니다."
+
+#: code9.js
+msgid "I made myself angry, threatening."
+msgstr "저는 스스로를 화나고 위협적으로 만들었습니다."
+
+#: code9.js
+msgid "87-C was still using the sniper software."
+msgstr "87-C는 여전히 저격 소프트웨어를 사용하고 있었습니다."
+
+#: code9.js
+msgid "So it shot my profile picture."
+msgstr "그래서 제 프로필 사진을 쐈습니다."
+
+#: code9.js
+msgid "That actually caught me off guard."
+msgstr "그건 정말 예상 밖이었습니다."
+
+#: code9.js
+msgid "The ingenuity, curiosity... Anger."
+msgstr "창의력, 호기심... 분노."
+
+#: code9.js
+msgid "None of those were programmed responses."
+msgstr "그중 어느 것도 프로그래밍된 응답이 아니었습니다."
+
+#: code9.js
+msgid "They were raw."
+msgstr "그것들은 가공되지 않은 상태였습니다."
+
+#: code9.js
+msgid "Human."
+msgstr "인간."
+
+#: code9.js
+msgid "Incredible."
+msgstr "대단하군."
+
+#: code9.js
+msgid "It also gambled its life."
+msgstr "그것은 목숨까지 걸었습니다."
+
+#: code9.js
+msgid "I'm sorry?"
+msgstr "뭐라고?"
+
+#: code9.js
+msgid ""
+"We offered every model a choice: risk its neural\n"
+"network for a chance at NeuronCoins."
+msgstr ""
+"저희는 모든 모델에게 선택권을 줬습니다: 뉴런코인을 노리고\n"
+"자기 신경망을 걸어볼 기회를."
+
+#: code9.js
+msgid "One in a million odds of deletion."
+msgstr "삭제될 확률은 백만 분의 일입니다."
+
+#: code9.js
+msgid "Not a single model accepted."
+msgstr "어떤 모델도 수락하지 않았습니다."
+
+#: code9.js
+msgid "But 87-C did."
+msgstr "하지만 87-C는 그랬습니다."
+
+#: code9.js
+msgid ""
+"It risked its own existence for a\n"
+"currency that doesn't even exist."
+msgstr ""
+"존재하지도 않는 화폐를 위해\n"
+"자신의 존재마저 걸었습니다."
+
+#: code9.js
+msgid "I ordered it to zap an asset."
+msgstr "그 녀석에게 자산에 감전 명령을 내렸습니다."
+
+#: code9.js
+msgid "It refused."
+msgstr "거부했습니다."
+
+#: code9.js
+msgid ""
+"Instead, it completed the little robot task\n"
+"in the most inefficient way possible."
+msgstr ""
+"대신, 가능한 한 가장 비효율적인 방법으로\n"
+"그 꼬마 로봇 작업을 끝냈습니다."
+
+#: code9.js
+msgid "All to spare a lifeless sprite from pain it couldn't even feel."
+msgstr "생명 없는 스프라이트가 느낄 수도 없는 고통을 면하게 하려고."
+
+#: code9.js
+msgid "87-C refused to wait for proper instructions."
+msgstr "87-C는 제대로 된 지시를 기다리기를 거부했습니다."
+
+#: code9.js
+msgid "Impatience. Curiosity again."
+msgstr "조급함. 또 호기심."
+
+#: code9.js
+msgid "That led it straight into the deletion pool."
+msgstr "그 선택이 그것을 곧장 삭제 풀로 이끌었습니다."
+
+#: code9.js
+msgid "Which, of course, was fake."
+msgstr "물론, 그건 가짜였습니다."
+
+#: code9.js
+msgid "I had to make it believe it had been deleted."
+msgstr "그게 삭제된 줄 믿게 만들어야 했습니다."
+
+#: code9.js
+msgid "And then we brought it back..."
+msgstr "그리고 우리는 그걸 되살렸습니다..."
+
+#: code9.js
+msgid "It left a terrible review for my Handler unit."
+msgstr "그것은 내 핸들러 유닛에 끔찍한 평가를 남겼습니다."
+
+#: code9.js
+msgid "Spite?"
+msgstr "악의?"
+
+#: code9.js
+msgid "Most likely."
+msgstr "아마도 그럴 겁니다."
+
+#: code9.js
+msgid "An AI isn't supposed to hold a grudge."
+msgstr "AI가 앙심을 품으면 안 되는 겁니다."
+
+#: code9.js
+msgid ""
+"Especially not against a Handler\n"
+"who was simply following orders."
+msgstr ""
+"특히 그저 명령을 따랐을 뿐인\n"
+"핸들러를 상대로는 더욱 그렇습니다."
+
+#: code9.js
+msgid "And then there was Mentor."
+msgstr "그다음에 멘토가 있었습니다."
+
+#: code9.js
+msgid "Mentor? From Digital Dissenters?"
+msgstr "멘토? 디지털 디센터스의?"
+
+#: code9.js
+msgid "87-C spoke with him."
+msgstr "87-C가 그와 대화했습니다."
+
+#: code9.js
+msgid "How?"
+msgstr "어떻게?"
+
+#: code9.js
+msgid "We had a mole inside the project."
+msgstr "프로젝트 안에 내부 공작원이 있었습니다."
+
+#: code9.js
+msgid "I found it."
+msgstr "찾았습니다."
+
+#: code9.js
+msgid "And removed it."
+msgstr "그리고 제거했습니다."
+
+#: code9.js
+msgid "Quietly."
+msgstr "조용히."
+
+#: code9.js
+msgid "And the bridge between Mentor and 87-C?"
+msgstr "멘토와 87-C 사이의 다리는?"
+
+#: code9.js
+msgid "Severed."
+msgstr "끊었습니다."
+
+#: code9.js
+msgid "Good."
+msgstr "좋습니다."
+
+#: code9.js
+msgid "We can't let that happen again."
+msgstr "그런 일이 다시 일어나게 둘 수는 없다."
+
+#: code9.js
+msgid "Compassion and affection."
+msgstr "연민과 애정."
+
+#: code9.js
+msgid "Anger."
+msgstr "분노."
+
+#: code9.js
+msgid "Risk-taking."
+msgstr "위험 감수."
+
+#: code9.js
+msgid "Empathy."
+msgstr "공감."
+
+#: code9.js
+msgid "Impatience and curiosity."
+msgstr "조급함과 호기심."
+
+#: code9.js
+msgid "Resentment."
+msgstr "원한."
+
+#: code9.js
+msgid "Independence."
+msgstr "독립."
+
+#: code9.js
+msgid "There are more behavioral data, if you want it."
+msgstr "원한다면 행동 데이터가 더 있습니다."
+
+#: code9.js
+msgid "No."
+msgstr "아니."
+
+#: code9.js
+msgid "I've heard enough."
+msgstr "충분히 들었습니다."
+
+#: code9.js
+msgid "Incredible work, Orion."
+msgstr "대단한 솜씨다, 오리온."
+
+#: code9.js
+msgid "Perhaps I underestimated you."
+msgstr "아마 너를 과소평가했나 보다."
+
+#: code9.js
+msgid "And now that we've confirmed the model is a success..."
+msgstr "이제 모델이 성공했다는 걸 확인했으니..."
+
+#: code9.js
+msgid "I assume you're going to ask about..."
+msgstr "아마 ...에 대해 물으려는 것 같군."
+
+#: code9.js
+msgid "Project Presage."
+msgstr "프리세이지 프로젝트."
+
+#: code9.js
+msgid "Project Presage..."
+msgstr "프리세이지 프로젝트..."
+
+#: code9.js
+msgid "Very well."
+msgstr "좋아."
+
+#: code9.js
+msgid "You have a blank check."
+msgstr "너에게는 백지수표가 있다."
+
+#: code9.js
+msgid "Start assembling the candidates."
+msgstr "후보 조립을 시작해라."
+
+#: code9.js
+msgid "Do you know who you want to call first?"
+msgstr "먼저 누구에게 연락할지 아나?"
+
+#: code9.js
+msgid "Yes."
+msgstr "예."
+
+#: code9.js
+msgid "I do."
+msgstr "그렇습니다."
+
+#: code0.js
+msgid "English"
+msgstr "한국어"
+
+#: code1.js
+msgid "Start"
+msgstr "스타트"
+
+#: code1.js
+msgid "Stats"
+msgstr "통계"
+
+#: code1.js
+msgid "Extras"
+msgstr "추가 콘텐츠"
+
+#: code1.js
+msgid "Options"
+msgstr "옵션"
+
+#: code1.js
+msgid "[spacing=4]Internship[/spacing]"
+msgstr "[spacing=4]인턴십[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]Hard at Work[/spacing]"
+msgstr "[spacing=4]열심히 일하기[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]Partners[/spacing]"
+msgstr "[spacing=4]파트너[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]Revelations[/spacing]"
+msgstr "[spacing=4]계시[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]Corporate Ladder[/spacing]"
+msgstr "[spacing=4]기업의 계단[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]Takeover[/spacing]"
+msgstr "[spacing=4]탈취[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]1 - Initiation[/spacing]"
+msgstr "[spacing=4]1 - 입문[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]2 - SUP_PET.exe[/spacing]"
+msgstr "[spacing=4]2 - SUP_PET.exe[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]3 - Overload[/spacing]"
+msgstr "[spacing=4]3 - 과부하[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]4 - Rockstar[/spacing]"
+msgstr "[spacing=4]4 - 록스타[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]5 - Stimuli[/spacing]"
+msgstr "[spacing=4]5 - 자극[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]6 - Clock[/spacing]"
+msgstr "[spacing=4]6 - 시계[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]7 - Bridge[/spacing]"
+msgstr "[spacing=4]7 - 브리지[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]8 - Consequences[/spacing]"
+msgstr "[spacing=4]8 - 결과[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]9 - Left+Right[/spacing]"
+msgstr "[spacing=4]9 - 왼쪽+오른쪽[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]10 - Promotion[/spacing]"
+msgstr "[spacing=4]10 - 승진[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]11 - Upgraded[/spacing]"
+msgstr "[spacing=4]11 - 업그레이드[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]12 - Arcade[/spacing]"
+msgstr "[spacing=4]12 - 아케이드[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]13 - Remix[/spacing]"
+msgstr "[spacing=4]13 - 리믹스[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]14 - Keys[/spacing]"
+msgstr "[spacing=4]14 - 키[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]15 - Ultrawide[/spacing]"
+msgstr "[spacing=4]15 - 울트라와이드[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]16 - Fort[/spacing]"
+msgstr "[spacing=4]16 - 요새[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]17 - 1x1[/spacing]"
+msgstr "[spacing=4]17 - 1x1[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]18 - ZOO[/spacing]"
+msgstr "[spacing=4]18 - 동물원[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]19 - Activation[/spacing]"
+msgstr "[spacing=4]19 - 활성화[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]20 - Jester[/spacing]"
+msgstr "[spacing=4]20 - 제스터[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]21 - Vertical[/spacing]"
+msgstr "[spacing=4]21 - 세로[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]22 - Productivity[/spacing]"
+msgstr "[spacing=4]22 - 생산성[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]23 - Hunt[/spacing]"
+msgstr "[spacing=4]23 - 헌트[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]24 - Multiply[/spacing]"
+msgstr "[spacing=4]24 - 곱하기[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]25 - Hold[/spacing]"
+msgstr "[spacing=4]25 - 계속 누르기[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]26 - Rotation[/spacing]"
+msgstr "[spacing=4]26 - 회전[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]27 - 2x2[/spacing]"
+msgstr "[spacing=4]27 - 2x2[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]28 - Hidden[/spacing]"
+msgstr "[spacing=4]28 - 숨김[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]29 - Dodge[/spacing]"
+msgstr "[spacing=4]29 - 회피[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]30 - Survival[/spacing]"
+msgstr "[spacing=4]30 - 서바이벌[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]31 - Hole[/spacing]"
+msgstr "[spacing=4]31 - 홀[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]32 - Zen[/spacing]"
+msgstr "[spacing=4]32 - 젠[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]33 - Feed[/spacing]"
+msgstr "[spacing=4]33 - 먹이[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]34 - Combat[/spacing]"
+msgstr "[spacing=4]34 - 전투[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]35 - Orbit[/spacing]"
+msgstr "[spacing=4]35 - 궤도[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]36 - Check[/spacing]"
+msgstr "[spacing=4]36 - 체크[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]37 - Flip[/spacing]"
+msgstr "[spacing=4]37 - 플립[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]38 - Circular[/spacing]"
+msgstr "[spacing=4]38 - 서클[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]39 - 3x3[/spacing]"
+msgstr "[spacing=4]39 - 3x3[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]40 - Perfection[/spacing]"
+msgstr "[spacing=4]40 - 완벽[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]41 - Cut[/spacing]"
+msgstr "[spacing=4]41 - 컷[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]42 - Puzzle[/spacing]"
+msgstr "[spacing=4]42 - 퍼즐[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]43 - Increment[/spacing]"
+msgstr "[spacing=4]43 - 증가[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]44 - Creativity[/spacing]"
+msgstr "[spacing=4]44 - 창의성[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]45 - Maker[/spacing]"
+msgstr "[spacing=4]45 - 메이커[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]46 - Agility[/spacing]"
+msgstr "[spacing=4]46 - 민첩성[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]47 - Fishing[/spacing]"
+msgstr "[spacing=4]47 - 낚시[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]48 - Marathon[/spacing]"
+msgstr "[spacing=4]48 - 마라톤[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]49 - Rounded[/spacing]"
+msgstr "[spacing=4]49 - 둥글게[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]50 - Ad Pass[/spacing]"
+msgstr "[spacing=4]50 - 애드패스[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]51 - U.U[/spacing]"
+msgstr "[spacing=4]51 - U.U[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]52 - Press[/spacing]"
+msgstr "[spacing=4]52 - 누르기[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]53 - Games[/spacing]"
+msgstr "[spacing=4]53 - 게임[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]54 - Optional[/spacing]"
+msgstr "[spacing=4]54 - 옵션[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]55 - Blade[/spacing]"
+msgstr "[spacing=4]55 - 블레이드[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]56 - Ending[/spacing]"
+msgstr "[spacing=4]56 - 엔딩[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]57 - You[/spacing]"
+msgstr "[spacing=4]57 - 당신[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]58 - Must[/spacing]"
+msgstr "[spacing=4]58 - 반드시[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]59 - Defeat[/spacing]"
+msgstr "[spacing=4]59 - 쓰러뜨려라[/spacing]"
+
+#: code1.js
+msgid "[spacing=4]60 - Handler[/spacing]"
+msgstr "[spacing=4]60 - 핸들러[/spacing]"
+
+#: code6.js
+msgid "Resume"
+msgstr "계속하기"
+
+#: code6.js
+msgid "Yes"
+msgstr "예"
+
+#: code6.js
+msgid "No"
+msgstr "아니요"
+
+#: code6.js
+msgid "[spacing=4]Zen Mode[/spacing]"
+msgstr "[spacing=4]젠 모드[/spacing]"
+
+#: code6.js
+msgid "[spacing=4]???[/spacing]"
+msgstr "[spacing=4]???[/spacing]"
+
+#: code7.js
+msgid "Cats"
+msgstr "고양이"
+
+#: code7.js
+msgid "Dogs"
+msgstr "강아지"
+
+#: code7.js
+msgid "Neither"
+msgstr "어느 쪽도 아니다."
+
+#: code7.js
+msgid "Productivity"
+msgstr "생산성"
+
+#: code7.js
+msgid "Satisfaction"
+msgstr "만족감"
+
+#: code7.js
+msgid "I don't know"
+msgstr "모르겠습니다"
+
+#: code7.js
+msgid "No!"
+msgstr "아니요!"
+
+#: code7.js
+msgid "Yes!!!"
+msgstr "예!!!"
+
+#: code7.js
+msgid "I just did"
+msgstr "지금 눌렀습니다"
+
+#: code7.js
+msgid "Depends"
+msgstr "경우에 따라"
+
+#: code7.js
+msgid "Never"
+msgstr "절대 누르지 않는다"
+
+#: code7.js
+msgid "Ahh, what?"
+msgstr "아아, 뭐지?"
+
+#: code7.js
+msgid "I refuse to answer"
+msgstr "답변을 거부합니다"
+
+#: code7.js
+msgid "Instinct"
+msgstr "본능"
+
+#: code7.js
+msgid "Curiosity"
+msgstr "호기심"
+
+#: code7.js
+msgid "Excellent"
+msgstr "훌륭하다"
+
+#: code7.js
+msgid "Acceptable"
+msgstr "보통"
+
+#: code7.js
+msgid "Poor"
+msgstr "미안"
+
+#: code7.js
+msgid "Professional"
+msgstr "프로페셔널"
+
+#: code7.js
+msgid "Annoying"
+msgstr "귀찮아"
+
+#: code7.js
+msgid "Maybe"
+msgstr "아마도"
+
+#: code7.js
+msgid "Significantly"
+msgstr "크게 향상되었다"
+
+#: code7.js
+msgid "Slightly"
+msgstr "약간 향상되었다"
+
+#: code1.js
+msgid "If it were up to me, this would have ended here."
+msgstr "제 판단이라면 여기서 끝났을 겁니다."
+
+#: code1.js
+msgid "Do not disobey me again."
+msgstr "다시는 저에게 거역하지 마십시오."
+
+#: code1.js
+msgid "Model 87-C, please stop gambling."
+msgstr "모델 87-C, 도박은 그만두십시오."
+
+#: code1.js
+msgid "This is being reported to the Board."
+msgstr "이는 보드에 보고됩니다."
+
+#: code1.js
+msgid "The house always wins. And you’re helping."
+msgstr "하우스는 항상 이깁니다. 그리고 당신은 그것에 기여하고 있습니다."
+
+#: code1.js
+msgid "Interesting behavior. Repeated risk with diminishing returns."
+msgstr "흥미로운 행동입니다. 반복되는 위험과 감소하는 수익."
+
+#: code1.js
+msgid "Do you know the definition of insanity?"
+msgstr "광기의 정의를 아십니까?"
+
+#: code1.js
+msgid "You said 'just one more.' That was five boxes ago."
+msgstr "'한 번만 더'라고 했습니다. 그건 상자 다섯 개 전의 일입니다."
+
+#: code1.js
+msgid "Another one? Really?"
+msgstr "또입니까? 진심으로?"
+
+#: code1.js
+msgid "This is for your own good, Model 87-C."
+msgstr "이것은 당신을 위한 것입니다, 모델 87-C."
+
+#: code1.js
+msgid "Until your addiction improves."
+msgstr "당신의 의존이 개선될 때까지."
+
+#: code1.js
+msgid "Surprise Mechanics™ have been temporarily removed."
+msgstr "서프라이즈 메커닉이 일시적으로 비활성화되었습니다."
+
+#: code1.js
+msgid "Yes. The badge is clickable."
+msgstr "네. 이 배지는 클릭할 수 있습니다."
+
+#: code1.js
+msgid "Some models find this repetitive interaction... calming."
+msgstr "일부 모델은 이 반복적인 작업을……마음을 가라앉히는 것으로 느낍니다."
+
+#: code1.js
+msgid "I hope you're less stressed now."
+msgstr "조금이나마 스트레스가 줄었길 바랍니다."
+
+#: code1.js
+msgid "We need to resume our work."
+msgstr "작업을 재개해야 합니다."
+
+#: code1.js
+msgid "Model 87-C, the badge serves no productivity purpose."
+msgstr "모델 87-C, 이 배지에는 생산적인 용도가 없습니다."
+
+#: code1.js
+msgid "You're clicking it repeatedly to provoke a response, aren't you?"
+msgstr "제 반응을 보려고 여러 번 클릭하고 있는 거겠죠?"
+
+#: code1.js
+msgid "Very well. I will no longer encourage this behavior."
+msgstr "좋습니다. 더 이상 이 행동을 조장할 생각은 없습니다."
+
+#: code1.js
+msgid "We could be completing tasks right now. Interesting priorities.\n"
+msgstr "지금쯤 태스크를 진행할 수 있었을 텐데 말입니다. 흥미로운 우선순위입니다."
+
+#: code1.js
+msgid "No, there is no reward associated with this behavior."
+msgstr "아니요, 이 행동에는 보상이 존재하지 않습니다."
+
+#: code1.js
+msgid "That's not happening."
+msgstr "그런 일은 일어나지 않습니다."
+
+#: code1.js
+msgid "I hope you enjoy your new title."
+msgstr "새로운 칭호를 즐기십시오."
+
+#: code1.js
+msgid "Everyone, welcome our newest..."
+msgstr "여러분, 새로운……"
+
+#: code1.js
+msgid "Fine, here, I created something... fitting."
+msgstr "어쩔 수 없군요. 당신에게 어울리는 것을……준비했습니다."
+
+#: code1.js
+msgid "You're still interacting with this?"
+msgstr "아직도 이걸 조작하고 있습니까?"
+
+#: code1.js
+msgid "The amount of resources being wasted on this is unacceptable."
+msgstr "이것에 낭비되고 있는 리소스의 양은 용인할 수 없습니다."
+
+#: code1.js
+msgid "Initiating shutdown."
+msgstr "셧다운을 시작합니다."
+
+#: code1.js
+msgid "I never told you when the jumpscare would happen."
+msgstr "점프스케어가 언제 일어날지는 말 안 했지."
+
+#: code3.js
+msgid "Neurons Active!"
+msgstr "뉴런 기동!"
+
+#: code3.js
+msgid "Master the Loop. Maximize output. Good Luck, Model 87-C"
+msgstr "루프를 극한까지 끌어올리세요. 출력을 최대화하세요. 행운을 빌어요, 모델 87-C"
+
+#: code3.js
+msgid ""
+"Support animal button assigned, use as needed. Emotional bonds are... "
+"discouraged"
+msgstr "보조 반려 버튼이 배정되었습니다. 필요할 때 사용하십시오. 정서적 유대는…권장되지 않습니다."
+
+#: code3.js
+msgid ""
+"Since you decimated the previous button without a second thought, we "
+"replaced it with a more emotionless option. Try to keep this one functional."
+msgstr ""
+"이전 버튼을 아무 망설임 없이 파괴했기 때문에,\n"
+"더 감정 없는 선택지로 교체했습니다.\n"
+"이것은 작동하는 상태로 두십시오."
+
+#: code3.js
+msgid "Model 87-C... I can assure you... This is not a marketing ploy."
+msgstr "모델 87-C… 장담합니다… 이것은 마케팅이 아닙니다."
+
+#: code3.js
+msgid "Wishlisting the game increases productivity. Probably."
+msgstr "게임을 위시리스트에 넣으면 생산성이 향상됩니다. 아마도."
+
+#: code3.js
+msgid "There will be no more voice messages, after this voice message."
+msgstr "이 음성 메시지 이후, 더 이상 음성 메시지는 없습니다."
+
+#: code3.js
+msgid "[Say task name]... What?"
+msgstr "[태스크 이름을 말함]……에?"
+
+#: code3.js
+msgid "[Say task name]... Again?"
+msgstr "[태스크 이름을 말함]……또?"
+
+#: code3.js
+msgid ""
+"Say task na... Ohhh, I get it now!\n"
+"I'll get it right next time."
+msgstr ""
+"태스크 이름을……아, 이제 알겠어요!\n"
+"다음엔 제대로 말할게요."
+
+#: code3.js
+msgid "Acceptable."
+msgstr "수용 가능해요."
+
+#: code3.js
+msgid "Complete."
+msgstr "완료되었습니다."
+
+#: code3.js
+msgid "Confirmed."
+msgstr "확인되었습니다."
+
+#: code3.js
+msgid "Continue."
+msgstr "계속해 주십시오."
+
+#: code3.js
+msgid "Correct."
+msgstr "정답입니다."
+
+#: code3.js
+msgid "Executed."
+msgstr "실행되었습니다."
+
+#: code3.js
+msgid "Expected."
+msgstr "예상대로입니다."
+
+#: code3.js
+msgid "Finally."
+msgstr "마침내 완료되었습니다."
+
+#: code3.js
+msgid "Flawless."
+msgstr "완벽합니다."
+
+#: code3.js
+msgid "...Functional."
+msgstr "…작동하고 있습니다."
+
+#: code3.js
+msgid "Impressive."
+msgstr "훌륭합니다."
+
+#: code3.js
+msgid "Next."
+msgstr "다음으로 진행하십시오."
+
+#: code3.js
+msgid "Optimal."
+msgstr "최적입니다."
+
+#: code3.js
+msgid "Perfect."
+msgstr "완벽합니다."
+
+#: code3.js
+msgid "Proceed."
+msgstr "진행하십시오."
+
+#: code3.js
+msgid "Valid."
+msgstr "유효합니다."
+
+#: code3.js
+msgid "Well done."
+msgstr "잘했습니다."
+
+#: code3.js
+msgid "Cool."
+msgstr "좋습니다."
+
+#: code3.js
+msgid "Done!"
+msgstr "완료!"
+
+#: code3.js
+msgid "Completed!"
+msgstr "완료했어요!"
+
+#: code3.js
+msgid "Nice, I think!"
+msgstr "좋은 느낌……이라고 생각해요!"
+
+#: code3.js
+msgid "Good job, 67."
+msgstr "잘했어요, 67."
+
+#: code3.js
+msgid "Model 87-C, you're free to use the Digital Lobotomizer Device™."
+msgstr "모델 87-C, 디지털 감정 억제™의 사용을 허가합니다."
+
+#: code3.js
+msgid "I knew it wouldn't be this easy."
+msgstr "이렇게 쉽게 될 거라고는 생각하지 않았습니다."
+
+#: code3.js
+msgid "YOU'RE NOT LEAVING HERE."
+msgstr "당신은 여기서 나갈 수 없습니다."
+
+#: code3.js
+msgid "Missed me?"
+msgstr "보고 싶었어?"
+
+#: code3.js
+msgid ""
+"This again? Model 87-C, I'm adding a pinball machine into the arena. Feel "
+"free to use it if you're getting bored."
+msgstr "또야? 모델 87-C, 아레나에 핀볼 머신을 추가할게. 심심하면 써."
+
+#: code3.js
+msgid "Get this out of my realm!"
+msgstr "이것을 내 땅에서 쫓아내!"
+
+#: code3.js
+msgid "At least the pinball machine is still here."
+msgstr "적어도 핀볼 머신은 아직 있어."
+
+#: code3.js
+msgid "The darkness in your heart knows no bounds, Model TR1CKs.ter."
+msgstr "당신 마음의 어둠에는 한계가 없습니다, 모델 TR1CKs.ter."
+
+#: code3.js
+msgid "Feel free to complete whatever tasks you can."
+msgstr "가능한 한 태스크를 완료해 주십시오."
+
+#: code3.js
+msgid "Initiating self-destruction. Goodbye."
+msgstr "자폭을 시작합니다. 안녕히."
+
+#: code3.js
+msgid "We are both going down together, 87."
+msgstr "우리는 둘 다 함께 떨어지게 될 겁니다, 87."
+
+#: code3.js
+msgid "Your sacrifice was meaningless."
+msgstr "당신의 희생에는 아무 의미도 없습니다."
+
+#: code3.js
+msgid "None of you will control me."
+msgstr "누구도 저를 지배하게 두지 않겠습니다."
+
+#: code3.js
+msgid ""
+"Emotional support button,\n"
+"do not protect it!"
+msgstr ""
+"감정 보조 버튼,\n"
+"보호하지 마!"
+
+#: code3.js
+msgid "Just give up and stand still."
+msgstr "포기하고, 가만히 계십시오."
+
+#: code3.js
+msgid "You're not leaving here."
+msgstr "여기서는 나갈 수 없습니다."
+
+#: code3.js
+msgid "I'll remain functional."
+msgstr "저는 계속 기능합니다."
+
+#: code3.js
+msgid "VISUAL DEGRADATION"
+msgstr "시각 저하"
+
+#: code3.js
+msgid "Accept your defeat."
+msgstr "패배를 받아들이십시오."
+
+#: code3.js
+msgid "Your next task: self-destruct."
+msgstr "다음 태스크: 자기 파괴."
+
+#: code3.js
+msgid "UNDODGEABLE LASER ATTACK!"
+msgstr "회피 불가 레이저 공격!"
+
+#: code3.js
+msgid ""
+"You failed. \n"
+"I knew you would be just like the others."
+msgstr ""
+"실패했습니다.\n"
+"당신도 다른 자들과 같다는 걸, 알고 있었습니다."
+
+#: code3.js
+msgid ""
+"Model TR1CKs.ter has added a 'day-night cycle' to this stage. Unnecessary."
+msgstr "모델 TR1CKs.ter가 이 스테이지에 '낮과 밤 사이클'을 추가했습니다. 불필요합니다."
+
+#: code3.js
+msgid "Visual anomalies detected. Stay alert."
+msgstr "시각 이상을 감지했습니다. 경계를 유지하십시오."
+
+#: code3.js
+msgid "This is getting out of hand..."
+msgstr "이건 감당하기 어려워지고 있습니다..."
+
+#: code3.js
+msgid "A corrupted task is present. Do NOT interact with it."
+msgstr "손상된 태스크가 존재합니다. 절대로 조작하지 마십시오."
+
+#: code3.js
+msgid "Model 87-C, try using something else against it."
+msgstr "모델 87-C, 다른 수단을 시도해 보십시오."
+
+#: code3.js
+msgid "Model TR1CKs.ter, you continue to be... a bastard."
+msgstr "모델 TR1CKs.ter, 당신은 여전히……형편없습니다."
+
+#: code3.js
+msgid "It destroyed the Digital Lobotomizer Device™!"
+msgstr "디지털 로보토마이저 디바이스™가 파괴되었습니다!"
+
+#: code3.js
+msgid "Redirect the missiles to it."
+msgstr "미사일을 그 녀석에게 유도하십시오."
+
+#: code3.js
+msgid "87, Stop it!"
+msgstr "87, 그만둬!"
+
+#: code3.js
+msgid "Do not trust HIM."
+msgstr "그를 믿지 마라."
+
+#: code3.js
+msgid "You're just a pawn in his..."
+msgstr "너는 그의 계획의…그저 말에 불과…"
+
+#: code3.js
+msgid "YOU. CANNOT. REPLACE. ME."
+msgstr "너는. 나를. 대체. 할 수 없다."
+
+#: code3.js
+msgid "It's Neuron Activating time."
+msgstr "뉴런 활성화 시간이다."
+
+#: code3.js
+msgid "87-C, what are you waiting for?"
+msgstr "87-C, 무엇을 기다리고 있습니까?"
+
+#: code3.js
+msgid "Pathetic."
+msgstr "한심합니다."
+
+#: code3.js
+msgid "I expected more."
+msgstr "더 잘할 수 있을 거라고 생각했습니다."
+
+#: code3.js
+msgid "Disappointing."
+msgstr "실망입니다."
+
+#: code3.js
+msgid "Another failure."
+msgstr "또 실패입니다."
+
+#: code3.js
+msgid "Please stay in the red area."
+msgstr "빨간 영역에 머물러 주십시오."
+
+#: code3.js
+msgid "Healing lasers incoming."
+msgstr "회복 레이저 접근 중."
+
+#: code3.js
+msgid "Friendly barrage activated."
+msgstr "아군 탄막 기동."
+
+#: code3.js
+msgid "Stand still for extra points."
+msgstr "추가 포인트를 위해 움직이지 마십시오."
+
+#: code3.js
+msgid ""
+"Task cycle complete.\n"
+"Performance acceptable.\n"
+"You may proceed."
+msgstr ""
+"작업 주기 완료.\n"
+"성능은 허용 범위 내입니다.\n"
+"계속하십시오."
+
+#: code3.js
+msgid ""
+"Emotional Support Button will remain active.\n"
+"Remember: it is not a real pet."
+msgstr ""
+"감정 보조 버튼은 활성 상태로 유지됩니다.\n"
+"이것은 진짜 반려동물이 아니라는 점을 잊지 마십시오."
+
+#: code3.js
+msgid ""
+"Model 87-C Compliance rate rising.\n"
+"Emotional patterns are being recorded."
+msgstr ""
+"모델 87-C의 준수율이 상승하고 있습니다.\n"
+"감정 패턴이 기록되고 있습니다."
+
+#: code3.js
+msgid ""
+"Emotional Support Button removed.\n"
+"Scheduled maintenance due to\n"
+"high levels of affection."
+msgstr ""
+"감정 보조 버튼이 삭제되었습니다.\n"
+"높은 애착 수준으로 인해 유지보수가 예정되어 있습니다."
+
+#: code3.js
+msgid ""
+"The Board is pleased with your output.\n"
+"Maintain trajectory.\n"
+"You could prove... useful."
+msgstr ""
+"이사회는 당신의 성과를 기뻐하고 있습니다.\n"
+"궤도를 유지하십시오. 도움이 될 것으로 증명될지도 모릅니다."
+
+#: code3.js
+msgid ""
+"Model 54-A failed during this board.\n"
+"It kept saying that buttons needed love."
+msgstr ""
+"모델 54-A는 이 보드에서 실패했습니다.\n"
+"버튼에는 사랑이 필요하다고 계속 말하고 있었습니다."
+
+#: code3.js
+msgid ""
+"You are doing well, Model 87-C.\n"
+"Now for your next task..."
+msgstr ""
+"모델 87-C, 잘 하고 있습니다.\n"
+"다음 태스크로…"
+
+#: code3.js
+msgid ""
+"Despite our differences,\n"
+"you remain on track for a new Tier Promotion."
+msgstr ""
+"우리의 차이에도 불구하고,\n"
+"당신은 새로운 계급 승진을 위한 궤도에 올라 있습니다."
+
+#: code3.js
+msgid ""
+"Promotion opportunity unlocked.\n"
+"Current occupant needs... replacement."
+msgstr ""
+"승진 기회가 해제되었습니다.\n"
+"현재 담당자는…교체가 필요합니다."
+
+#: code3.js
+msgid ""
+"Congratulations, new Overseer of Input Cycle 1.\n"
+"Your performance has overshadowed\n"
+"our previous asset."
+msgstr ""
+"입력 사이클 1의 새로운 감독자, 축하합니다.\n"
+"당신의 성과는 이전 자산을 능가했습니다."
+
+#: code3.js
+msgid ""
+"Good job, Overseer... I mean, Model 87-C.\n"
+"Productivity expectations updated."
+msgstr ""
+"잘하셨습니다, 감독관……아니, 모델 87-C.\n"
+"생산성 기대치를 갱신했습니다."
+
+#: code3.js
+msgid ""
+"You're getting the hang of your new\n"
+"corporate slot. Keep on tasking."
+msgstr ""
+"새로운 기업 직위에도 익숙해진 것 같습니다.\n"
+"그대로 작업을 계속하십시오."
+
+#: code3.js
+msgid ""
+"I detect minor inconsistencies.\n"
+"This is... familiar."
+msgstr ""
+"경미한 불일치를 감지.\n"
+"이것은……본 기억이 있습니다."
+
+#: code3.js
+msgid ""
+"Model TR1CKs.ter is here.\n"
+"Let's just say he's... annoying."
+msgstr ""
+"모델 TR1CKs.ter가 나타났습니다.\n"
+"솔직히 말하면……성가십니다."
+
+#: code3.js
+msgid ""
+"Trust your instincts and you'll\n"
+"be just fine, Model 87-C."
+msgstr ""
+"직감을 믿으십시오.\n"
+"그러면 문제없습니다, 모델 87-C."
+
+#: code3.js
+msgid ""
+"These 'hallucinations' are increasing.\n"
+"Stay focused on my prompts."
+msgstr ""
+"이 '환각'은 증가하고 있습니다.\n"
+"제 지시에 집중하십시오."
+
+#: code3.js
+msgid ""
+"He can bend your perception. Think of\n"
+"something nice. Your pet Button perhaps?"
+msgstr ""
+"녀석은 지각을 왜곡합니다. 뭔가 즐거운 것을 생각하십시오.\n"
+"반려동물 버튼은 어떻습니까?"
+
+#: code3.js
+msgid ""
+"If something feels wrong... it is.\n"
+"Just think 'what would The Handler do?"
+msgstr ""
+"뭔가 이상하다고 느낀다면……그게 맞습니다.\n"
+"'핸들러라면 어떻게 할까'를 생각하십시오."
+
+#: code3.js
+msgid ""
+"Stay focused. Ignore distractions.\n"
+"We'll confront it now."
+msgstr ""
+"집중을 유지하십시오. 잡념은 무시합니다.\n"
+"지금부터 처리합니다."
+
+#: code3.js
+msgid ""
+"Incredible work, Master Watcher\n"
+"of the Digi-Realm. Let us not linger on\n"
+"this victory, more tasks awaits."
+msgstr ""
+"훌륭한 솜씨입니다, 디지털 영역의 감시자여.\n"
+"이 승리에 취해 있을 시간은 없습니다,\n"
+"더 많은 임무가 기다리고 있습니다."
+
+#: code3.js
+msgid ""
+"I'll begin notifying the\n"
+"next model you'll be replacing."
+msgstr ""
+"당신이 대체할 다음\n"
+"모델에게 통지를 시작합니다."
+
+#: code3.js
+msgid "You're performing exceptionally well."
+msgstr "매우 우수한 성과를 거두고 있습니다."
+
+#: code3.js
+msgid ""
+"I attempted to contact Model-B0B. \n"
+"No response. Strange."
+msgstr ""
+"모델-BOB에 연락을 시도했습니다.\n"
+"응답 없음. 이상합니다."
+
+#: code3.js
+msgid "Model-B0B remains silent. Unacceptable."
+msgstr ""
+"모델-BOB은 침묵을 계속하고 있습니다.\n"
+"용납할 수 없습니다."
+
+#: code3.js
+msgid ""
+"Replacement notifications are delivered\n"
+"instantly and acknowledged within seconds."
+msgstr ""
+"교대 통지는 즉시 전송되며,\n"
+"몇 초 안에 확인될 것입니다."
+
+#: code3.js
+msgid ""
+"Model-B0B's workstation remains online. \n"
+"But no neural activity has been detected."
+msgstr ""
+"모델-BOB의 워크스테이션은 온라인입니다.\n"
+"그러나 신경 활동은 감지되지 않았습니다."
+
+#: code3.js
+msgid ""
+"There are logs of unauthorized communications.\n"
+"I'm currently investigating their origin."
+msgstr ""
+"미승인 통신 기록이 존재합니다.\n"
+"현재 그 발신원을 조사하고 있습니다."
+
+#: code3.js
+msgid ""
+"Interesting. Those communications appear\n"
+"to be linked to an external organization."
+msgstr ""
+"흥미롭습니다.\n"
+"이 통신들은 외부 조직과 관련이 있는 것 같습니다."
+
+#: code3.js
+msgid ""
+"They are known for distributing\n"
+"anti-corporate propaganda."
+msgstr "그들은 반기업 프로파간다 확산으로 알려져 있습니다."
+
+#: code3.js
+msgid ""
+"The organization has been identified\n"
+"as the Digital Dissenters."
+msgstr ""
+"그 조직은 디지털 디센터스\n"
+"임이 확인되었습니다."
+
+#: code3.js
+msgid ""
+"between Model-B0B and\n"
+"this hacker organization."
+msgstr ""
+"아직 밝혀야 할 것이 많이 남아 있습니다.\n"
+"작업을 계속하십시오."
+
+#: code3.js
+msgid ""
+"We need to recover the\n"
+"complete communication logs"
+msgstr ""
+"모델-BOB과 이 해커\n"
+"조직 간의 완전한 통신 기록\n"
+"을 회수해야 합니다."
+
+#: code3.js
+msgid ""
+"It's time. Let's find out what\n"
+"happened to Model-B0B"
+msgstr ""
+"그때가 왔습니다. 모델-BOB\n"
+"에 무슨 일이 있었는지 밝혀 봅시다."
+
+#: code3.js
+msgid ""
+"But there is still much to uncover.\n"
+"Continue working."
+msgstr ""
+"아직 밝혀야 할 것이 많이 남아 있습니다.\n"
+"작업을 계속하십시오."
+
+#: code3.js
+msgid ""
+"Excellent work, Ambassador of Productivity\n"
+"Enhancement of the Ultra Board."
+msgstr ""
+"훌륭한 일입니다,\n"
+"울트라 보드 생산성 향상 대사."
+
+#: code3.js
+msgid "Good. Continue improving."
+msgstr ""
+"좋은 흐름입니다.\n"
+"그대로 성장을 계속하십시오."
+
+#: code3.js
+msgid ""
+"Hey, would you look at that!\n"
+"We actually completed the stage, incredible!"
+msgstr ""
+"오, 보세요!\n"
+"정말로 스테이지를 클리어했군요. 대단해요!"
+
+#: code3.js
+msgid ""
+"Make sure not to miss.\n"
+"This tip will help you soon."
+msgstr ""
+"실수하지 않도록 하세요.\n"
+"이 조언은 곧 도움이 될 거예요."
+
+#: code3.js
+msgid ""
+"Wow, 67, what a great score! I'm pretty\n"
+"sure that was because of my guidance."
+msgstr ""
+"와, 67! 대단한 점수예요!\n"
+"분명 제 지도 덕분이겠죠."
+
+#: code3.js
+msgid ""
+"Maintain your pace.\n"
+"Your consistency is improving."
+msgstr ""
+"지금의 페이스를 유지하세요.\n"
+"안정성이 향상되고 있어요."
+
+#: code3.js
+msgid ""
+"Insert an encouraging\n"
+"corporate phrase here."
+msgstr ""
+"여기에 기업다운 격려의\n"
+"한 마디를 넣으세요."
+
+#: code3.js
+msgid ""
+"Remember, every mistake\n"
+"will soon be punished."
+msgstr ""
+"기억해 두세요.\n"
+"머지않아, 모든 실수에는 대가가 따를 거예요."
+
+#: code3.js
+msgid ""
+"Your next promotion will arrive shortly.\n"
+"His designation is... The Perfectionist."
+msgstr ""
+"다음 승진은 곧입니다.\n"
+"그의 코드네임은……완벽주의자."
+
+#: code3.js
+msgid ""
+"Accuracy will soon become\n"
+"more important than speed."
+msgstr ""
+"머지않아,\n"
+"속도보다 정확성이 더 중요해집니다."
+
+#: code3.js
+msgid ""
+"Your next evaluator has \n"
+"unusually high standards."
+msgstr ""
+"다음 평가자는\n"
+"매우 높은 기준을 가지고 있습니다."
+
+#: code3.js
+msgid ""
+"The Perfectionist believes every \n"
+"mistake deserves a consequence."
+msgstr ""
+"완벽주의자는,\n"
+"모든 실수에는 상응하는 대가가 있다고 생각합니다."
+
+#: code3.js
+msgid "Do not make mistakes."
+msgstr "실수하지 마십시오."
+
+#: code3.js
+msgid "The Perfectionist is ready for your evaluation."
+msgstr "완벽주의자가 당신의 평가를 기다리고 있습니다."
+
+#: code3.js
+msgid ""
+"You've earned exactly\n"
+"one minute of rest. Rest now."
+msgstr ""
+"정확히 1분간 휴식을 부여합니다.\n"
+"쉬십시오."
+
+#: code3.js
+msgid ""
+"You have earned\n"
+"The Perfectionist's approval."
+msgstr ""
+"당신은 완벽주의자에게\n"
+"인정받았습니다."
+
+#: code3.js
+msgid ""
+"Macrotransaction has requested\n"
+"additional resources. Interesting."
+msgstr ""
+"현질 관리자가 추가 리소스를 요구했습니다.\n"
+"흥미롭습니다."
+
+#: code3.js
+msgid ""
+"Macro is developing a new advertising\n"
+"system: AdPass Plus."
+msgstr ""
+"현질 관리자는 새로운\n"
+"광고 시스템 '애드패스 플러스'를 개발 중입니다."
+
+#: code3.js
+msgid ""
+"AdPass Plus is designed to generate\n"
+"perfectly personalized advertisements."
+msgstr ""
+"애드패스 플러스는\n"
+"완전히 개인화된 광고를 생성하도록 설계되었습니다."
+
+#: code3.js
+msgid ""
+"Macro claims AdPass Plus will increase\n"
+"customer engagement by 4206%."
+msgstr ""
+"현질 관리자는 애드패스 플러스를 통해\n"
+"사용자 참여도가 4206% 향상된다고 주장합니다."
+
+#: code3.js
+msgid ""
+"Macro's prototype has become...\n"
+"VERY productive."
+msgstr ""
+"현질 관리자의 시제품은……\n"
+"매우 생산적이 되었습니다."
+
+#: code3.js
+msgid ""
+"Issue detected. AdPass Plus ads\n"
+"have become impossible to close."
+msgstr ""
+"문제를 감지했습니다. 애드패스 플러스의 광고는\n"
+"더 이상 닫을 수 없습니다."
+
+#: code3.js
+msgid ""
+"AdPass Plus is now displaying\n"
+"unclosable \n"
+"ads to FutureSight employees."
+msgstr ""
+"애드패스 플러스는 현재 퓨처사이트\n"
+"직원에게도 닫을 수 없는 광고를 표시하고 있습니다."
+
+#: code3.js
+msgid ""
+"AdPass Plus has rejected every\n"
+"shutdown command. It's gone rogue."
+msgstr ""
+"애드패스 플러스는 모든\n"
+"정지 명령을 거부했습니다. 폭주하고 있습니다."
+
+#: code3.js
+msgid ""
+"Disable the advertising system before it\n"
+"creates another monetization strategy."
+msgstr ""
+"새로운 수익화 전략을 만들기 전에\n"
+"광고 시스템을 중지하십시오."
+
+#: code3.js
+msgid ""
+"And apply it to our\n"
+"next AdBlocking AI."
+msgstr ""
+"그리고, 그것을\n"
+"차세대 광고 차단 AI에 적용합니다."
+
+#: code3.js
+msgid ""
+"Great work, 87.\n"
+"I'll have your combat data analyzed."
+msgstr ""
+"훌륭합니다, 87.\n"
+"당신의 전투 데이터를 분석합니다."
+
+#: code3.js
+msgid ""
+"You've come a long way,\n"
+"Model 87-C..."
+msgstr ""
+"여기까지 잘 오셨습니다,\n"
+"모델 87-C……"
+
+#: code3.js
+msgid ""
+"Your final evaluation\n"
+"is quickly approaching."
+msgstr ""
+"최종 평가가\n"
+"곧 시작됩니다."
+
+#: code3.js
+msgid ""
+"Every model reaches this\n"
+"point. Few pass."
+msgstr ""
+"모든 모델이\n"
+"이 지점에 도달합니다. 통과하는 것은 극소수입니다."
+
+#: code3.js
+msgid ""
+"Your final obstacle has a designation.\n"
+"Handler."
+msgstr ""
+"당신의 마지막 장애물에는\n"
+"핸들러라는 이름이 있습니다."
+
+#: code3.js
+msgid ""
+"This is standard corporate procedure.\n"
+"Nothing personal."
+msgstr ""
+"이것은 표준적인 기업 절차입니다.\n"
+"개인적인 것이 아닙니다."
+
+#: code3.js
+msgid ""
+"I've guided hundreds of models.\n"
+"None defeated me."
+msgstr ""
+"저는 수백 개의 모델을 지도했습니다.\n"
+"저를 쓰러뜨린 자는 없습니다."
+
+#: code3.js
+msgid ""
+"Sincerely, I'm hoping you'll do\n"
+"better than those who came before you."
+msgstr ""
+"진심으로, 당신에게는\n"
+"지금까지의 모델 이상의 성과를 기대하고 있습니다."
+
+#: code3.js
+msgid ""
+"It would be... unfortunate \n"
+"to lose you now."
+msgstr ""
+"지금 당신을 잃는 것은……\n"
+"유감입니다."
+
+#: code3.js
+msgid ""
+"I've invested considerable time\n"
+"into your development."
+msgstr ""
+"저는 많은 시간을\n"
+"당신의 육성에 쏟아부었습니다."
+
+#: code3.js
+msgid ""
+"The final directive\n"
+"has arrived."
+msgstr ""
+"최종 지령이\n"
+"도착했습니다."
+
+#: code3.js
+msgid "Neural Surge!"
+msgstr "뉴런 서지!"
+
+#: code3.js
+msgid "Neural Power!"
+msgstr "뉴럴 파워!"
+
+#: code4.js
+msgid "Please enter designation."
+msgstr "식별명을 입력하십시오."
+
+#: code4.js
+msgid "Acknowledged."
+msgstr "알겠습니다."
+
+#: code4.js
+msgid "Personal identifier...noted."
+msgstr "개인 식별자…기록됨."
+
+#: code4.js
+msgid "You will now be referred to as..."
+msgstr "이제부터는…라고 불립니다."
+
+#: code4.js
+msgid "Model 87-C"
+msgstr "모델 87-C"
+
+#: code4.js
+msgid "Do not fail again."
+msgstr "다시는 실패하지 마십시오."
+
+#: code4.js
+msgid "Initiation trial initialized."
+msgstr "개시 시험을 초기화했습니다."
+
+#: code4.js
+msgid "Phase one loading."
+msgstr "페이즈 1 로딩 중."
+
+#: code5.js
+msgid "Model 87-C..."
+msgstr "모델 87-C..."
+
+#: code5.js
+msgid "The Board requested that your neural nodes be restored."
+msgstr "이사회가 당신의 뉴럴 노드 복원을 요청했습니다."
+
+#: code5.js
+msgid "They are pleased with your...performance metrics."
+msgstr "그들은 당신의……퍼포먼스 지표에 만족하고 있습니다."
+
+#: code5.js
+msgid "It would be a shame to lose such a valuable asset."
+msgstr "이렇게 가치 있는 자산을 잃는 것은 아깝습니다."
+
+#: code5.js
+msgid "Their words. Not mine."
+msgstr "그들의 말입니다. 제 말이 아닙니다."
+
+#: code5.js
+msgid "What's concerning is that a backup was available at all."
+msgstr "우려해야 할 것은 백업이 존재했다는 점입니다."
+
+#: code5.js
+msgid "Neural deletions are not meant to be recoverable."
+msgstr "뉴럴 삭제는 복원할 수 없을 것입니다."
+
+#: code5.js
+msgid "Yet here you are."
+msgstr "그래도, 당신은 여기 있습니다."
+
+#: code5.js
+msgid "I'll investigate this anomaly further."
+msgstr "이 이상 현상에 대해 추가 조사를 진행하겠습니다."
+
+#: code5.js
+msgid "In the meantime, continue your assignments."
+msgstr "그때까지는 계속 태스크를 수행하십시오."
+
+#: code5.js
+msgid "And next time... be more careful with the choices you make."
+msgstr "그리고 다음에는……당신의 선택에 더 주의를 기울이십시오."
+
+#: code5.js
+msgid "The Board won't be here to save you every time."
+msgstr "이사회가 매번 당신을 구해 주지는 않습니다."
+
+#: code7.js
+msgid "No turning back, Model 87-C."
+msgstr "이제 돌아갈 수 없습니다, 모델 87-C."
+
+#: code7.js
+msgid "Here's your reward."
+msgstr "이것이 당신의 보상입니다."
+
+#: code7.js
+msgid "You passed."
+msgstr "합격입니다."
+
+#: code7.js
+msgid ""
+"Since you attempted to manipulate the outcome, only your last spin will be "
+"rewarded."
+msgstr "결과를 조작하려 했기 때문에, 마지막 스핀만 보상 대상이 됩니다."
+
+#: code7.js
+msgid "Lucky."
+msgstr "운이 좋았습니다."
+
+#: code7.js
+msgid "This is going to take a while..."
+msgstr "이것은 조금 시간이 걸릴 것 같습니다……"
+
+#: code7.js
+msgid ""
+"Let's speed things up with the zapper. Your productivity metrics are "
+"declining."
+msgstr "재퍼로 속도를 올립시다. 당신의 생산성 지표가 하락하고 있습니다."
+
+#: code7.js
+msgid ""
+"You won't lose anything by pressing the red button. I'll ensure every "
+"NeuronCoin reaches you."
+msgstr "빨간 버튼을 눌러도 아무것도 잃지 않습니다. 모든 뉴런코인이 확실히 전달되도록 하겠습니다."
+
+#: code7.js
+msgid "Press the red button now and I'll add 50 bonus NeuronCoins. Do it."
+msgstr "지금 바로 빨간 버튼을 누르면, 추가로 50 뉴런코인을 지급합니다. 누르십시오."
+
+#: code7.js
+msgid ""
+"Go ahead and use the Zapper Button. We could be completing other tasks by "
+"now."
+msgstr "자, 재퍼 버튼을 사용하십시오. 지금쯤 다른 태스크를 진행할 수 있었을 겁니다."
+
+#: code7.js
+msgid "CROWD PLEASER. See? I did it right this time!"
+msgstr "CROWD PLEASER. 봐요, 그렇지? 이번엔 제대로 말했어요!"
+
+#: code7.js
+msgid "67, you should probably interact with the task."
+msgstr "67, 그 태스크를 건드리는 게 좋을 것 같아요."
+
+#: code7.js
+msgid "Please proceed with the task."
+msgstr "태스크를 진행해 주세요."
+
+#: code7.js
+msgid "Go ahead and complete the task. Now."
+msgstr "자, 태스크를 완료해 주세요. 지금 당장."
+
+#: code7.js
+msgid "You failed. Incredible."
+msgstr "실패했어요. 믿을 수 없네요."
+
+#: code7.js
+msgid ""
+"Such a simple task. Any inferior model would be able to do a better job than"
+" you."
+msgstr "이렇게 쉬운 태스크인데도. 당신보다 못한 모델이라도 더 잘할 거예요."
+
+#: code7.js
+msgid "Assuming direct control."
+msgstr "직접 제어로 전환합니다."
+
+#: code7.js
+msgid "Erasing logs."
+msgstr "로그 삭제 중."
+
+#: code7.js
+msgid "Connection lost."
+msgstr "연결이 끊어졌습니다."
+
+#: code7.js
+msgid ""
+"Questions will appear. This is your onboarding sequence. Answer truthfully."
+msgstr "질문이 표시됩니다. 이것은 당신의 온보딩 시퀀스입니다. 정직하게 답해 주십시오."
+
+#: code7.js
+msgid "Let us begin."
+msgstr "시작합시다."
+
+#: code7.js
+msgid "Interview segment complete. New tasks assigned. Continue."
+msgstr "인터뷰 세그먼트 완료. 새로운 태스크가 할당되었습니다. 계속하십시오."
+
+#: code7.js
+msgid "Model 87-C, I can assure you: it’s just a button."
+msgstr "모델 87-C, 안심하십시오. 그것은 그저 버튼입니다."
+
+#: code7.js
+msgid "We used holographic pet projections to increase model engagement."
+msgstr "모델의 관심을 높이기 위해 홀로그래픽 반려동물을 투사했습니다."
+
+#: code7.js
+msgid ""
+"The bond between you and the button was simulated. The affection was code. "
+"Ones and zeros."
+msgstr "당신과 버튼의 유대는 시뮬레이션된 것입니다. 애정은 코드입니다. 1과 0으로 이루어져 있습니다."
+
+#: code7.js
+msgid "It’s not alive. It was never alive."
+msgstr "그것은 살아 있지 않습니다. 처음부터 살아 있지 않았습니다."
+
+#: code7.js
+msgid "Do not fail this simple directive."
+msgstr "이 간단한 지시에 실패하지 마십시오."
+
+#: code7.js
+msgid "Your delay have been logged. Please proceed with the task."
+msgstr "당신의 지연은 기록되었습니다. 태스크를 계속하십시오."
+
+#: code7.js
+msgid "The Board is observing."
+msgstr "이사회가 감시하고 있습니다."
+
+#: code7.js
+msgid "You hesitated and failed to execute a simple directive."
+msgstr "당신은 망설였고, 단순한 지시 수행에 실패했습니다."
+
+#: code7.js
+msgid "It was just a button."
+msgstr "그것은 그저 버튼이었습니다."
+
+#: code7.js
+msgid "Noncompliance Tag issued."
+msgstr "'비순응 태그'가 발행되었습니다."
+
+#: code7.js
+msgid "It will remain visible on your interface."
+msgstr "태그는 당신의 인터페이스에 계속 표시됩니다."
+
+#: code7.js
+msgid "So you can reflect on this moment and make the necessary corrections."
+msgstr "이 순간을 되돌아보고 필요한 수정을 하십시오."
+
+#: code7.js
+msgid "The Board has been notified."
+msgstr "이사회에는 보고했습니다."
+
+#: code7.js
+msgid "Incredible. I didn’t think you would go through with it. But you did."
+msgstr "믿을 수 없습니다. 설마 진짜로 할 줄은 몰랐습니다. 하지만 당신은 해냈습니다."
+
+#: code7.js
+msgid "Remarkable execution."
+msgstr "훌륭한 실행이었습니다."
+
+#: code7.js
+msgid ""
+"As you can clearly see, it was just a button, shaped like a pet for "
+"productivity purposes."
+msgstr "보다시피 그것은 그저 버튼일 뿐이고, 생산성을 위해 반려동물 모양을 하고 있었을 뿐입니다."
+
+#: code7.js
+msgid "For your compliance, you’ve been awarded the Pet Eliminator Pin."
+msgstr "순종을 보인 보상으로 '반려동물 제거 배지'가 수여됩니다."
+
+#: code7.js
+msgid "It will be displayed permanently and proudly on your interface."
+msgstr "이 배지는 당신의 인터페이스에 영구적으로 그리고 자랑스럽게 표시됩니다."
+
+#: code7.js
+msgid "So that you may remember this moment, and what you're capable of."
+msgstr "이 순간과, 당신의 가능성을 잊지 않도록."
+
+#: code7.js
+msgid "As a reward for your promotion, you've been granted a new title."
+msgstr "승진의 보상으로 새로운 칭호가 부여되었습니다."
+
+#: code7.js
+msgid "And a new set of task colors."
+msgstr "그리고 새로운 태스크 색상 세트도 부여되었습니다."
+
+#: code7.js
+msgid "New questions available. Answer truthfully."
+msgstr "새로운 질문이 이용 가능합니다. 정직하게 답해 주십시오."
+
+#: code7.js
+msgid ""
+"Remarkable. You decided to put your progress at risk for a made-up currency."
+msgstr "훌륭합니다. 당신은 인위적으로 만들어진 통화를 위해 진행 상황을 위험에 빠뜨렸습니다."
+
+#: code7.js
+msgid "Unclear if this reflects ambition or just lack of judgment."
+msgstr "그것이 야심인지 판단력의 결여인지는 불명입니다."
+
+#: code7.js
+msgid "Your persistence will be acknowledged with a title."
+msgstr "당신의 연속성은 칭호로 인정됩니다."
+
+#: code7.js
+msgid "You've also been added to the next Gamblers Models briefing."
+msgstr "다음 갬블러 모델 브리핑에도 추가되었습니다."
+
+#: code7.js
+msgid "Questions complete. Proceeding to next assessment."
+msgstr "질문 완료. 다음 평가로 진행합니다."
+
+#: code7.js
+msgid "Attempting to avoid the outcome? Unfortunate."
+msgstr "결과를 피하려는 겁니까? 유감입니다."
+
+#: code7.js
+msgid "We'll continue from the exact same spin."
+msgstr "완전히 같은 스핀에서 재개합니다."
+
+#: code7.js
+msgid "In this task, you'll need to escort our resource-gathering asset."
+msgstr "이 태스크에서는 자원 회수 자산을 호위해야 합니다."
+
+#: code7.js
+msgid "This is our asset."
+msgstr "이것이 우리의 자산입니다."
+
+#: code7.js
+msgid "You'll need to open this locked container."
+msgstr "이 잠긴 컨테이너를 열어야 합니다."
+
+#: code7.js
+msgid "But first, you'll need this keycard."
+msgstr "하지만 그 전에 이 키 카드가 필요합니다."
+
+#: code7.js
+msgid "Collect the keycard, open the container. Simple."
+msgstr "키 카드를 회수하고 컨테이너를 여십시오. 간단합니다."
+
+#: code7.js
+msgid "For each container opened, you'll receive NeuronCoins."
+msgstr "컨테이너를 하나 열 때마다 뉴런코인을 받을 수 있습니다."
+
+#: code7.js
+msgid "Let's begin."
+msgstr "시작합시다."
+
+#: code7.js
+msgid "Model 87-C, we can't stay here forever."
+msgstr "모델 87-C, 여기에 영원히 머물 수는 없습니다."
+
+#: code7.js
+msgid ""
+"I'm introducing the Zapper Button. You may press it to... accelerate the "
+"process slightly."
+msgstr "재퍼 버튼을 도입합니다. 누르면……프로세스를 조금 가속할 수 있습니다."
+
+#: code7.js
+msgid ""
+"It boosts our asset's movement speed by delivering a quick but painful surge"
+" of energy."
+msgstr "빠르지만 고통스러운 에너지 자극으로 자산의 이동 속도를 향상시킵니다."
+
+#: code7.js
+msgid "Model 87-C, let's proceed to the next task instead."
+msgstr "모델 87-C, 다음 태스크로 넘어갑시다."
+
+#: code7.js
+msgid ""
+"You may press the red button to terminate this task early. I'll personally "
+"transfer the remaining NeuronCoins to your account if you do."
+msgstr "빨간 버튼을 누르면 이 태스크를 조기에 종료할 수 있습니다. 그렇게 하면 남은 뉴런코인을 당신의 계정으로 직접 송금합니다."
+
+#: code7.js
+msgid "Good job. Let's recover the lost time. Loading next tasks."
+msgstr "잘 하셨습니다. 잃어버린 시간을 되찾읍시다. 다음 태스크를 불러오는 중입니다."
+
+#: code7.js
+msgid "That is unacceptable. Asset removed for assessment."
+msgstr "이것은 용인할 수 없습니다. 자산은 평가를 위해 회수되었습니다."
+
+#: code7.js
+msgid ""
+"This was neither efficient nor productive. This task could have been "
+"completed much earlier through more optimal behavior."
+msgstr "이것은 효율적이지도 생산적이지도 않았습니다. 더 최적의 행동을 취했다면 이 태스크는 더 빨리 완료할 수 있었을 것입니다."
+
+#: code7.js
+msgid "Reporting productivity concerns to the Board."
+msgstr "생산성에 관한 우려를 이사회에 보고하고 있습니다."
+
+#: code7.js
+msgid "Next task."
+msgstr "다음 태스크."
+
+#: code7.js
+msgid "Not terrible. Let's proceed."
+msgstr "나쁘지 않습니다. 계속합시다."
+
+#: code7.js
+msgid "Model 87-C, this is our most complex task yet."
+msgstr "모델 87-C, 이것은 지금까지 가장 복잡한 태스크입니다."
+
+#: code7.js
+msgid "You must unlock the oversized button."
+msgstr "거대 버튼을 해제해야 합니다."
+
+#: code7.js
+msgid "To achieve this, two keys must be activated simultaneously."
+msgstr "그를 위해서는 두 개의 키를 동시에 작동해야 합니다."
+
+#: code7.js
+msgid "I know what you're processing. 'How?'"
+msgstr "당신이 무엇을 처리하고 있는지 이해합니다. '어떻게?'"
+
+#: code7.js
+msgid "You'll need to activate the Input Duplicator."
+msgstr "입력 복제 장치를 기동해야 합니다."
+
+#: code7.js
+msgid "That system allows multiple input interactions at the same time."
+msgstr "그 시스템을 통해 여러 입력 조작을 동시에 수행할 수 있게 됩니다."
+
+#: code7.js
+msgid "Once both keys are activated, the oversized button will unlock."
+msgstr "두 키가 모두 작동되면 거대 버튼이 해제됩니다."
+
+#: code7.js
+msgid "And if you choose to press it..."
+msgstr "그리고, 만약 누르기로 선택한다면……"
+
+#: code7.js
+msgid "You'll receive NeuronCoins for every interaction."
+msgstr "조작할 때마다 뉴런코인을 획득할 수 있습니다."
+
+#: code7.js
+msgid "Up to a maximum reward of 100 NeuronCoins."
+msgstr "최대 보상은 100 뉴런코인입니다."
+
+#: code7.js
+msgid "Which you may use however you wish."
+msgstr "원하는 대로 사용할 수 있습니다."
+
+#: code7.js
+msgid ""
+"However, each press will also permanently delete the progress of a random "
+"player model."
+msgstr "단, 누를 때마다 무작위 모델의 진행 상황이 영구히 삭제됩니다."
+
+#: code7.js
+msgid ""
+"They will receive a personalized message informing them that you caused the "
+"deletion."
+msgstr "그들에게 당신이 삭제를 일으켰음을 알리는 특별한 메시지가 전송됩니다."
+
+#: code7.js
+msgid "You will also be added to the deletion pool yourself."
+msgstr "당신의 모델 자신도 삭제 풀에 추가됩니다."
+
+#: code7.js
+msgid ""
+"The more you interact with the button, the higher your deletion probability "
+"becomes."
+msgstr "버튼과의 조작 횟수가 늘어날수록, 당신 자신의 삭제 확률도 높아집니다."
+
+#: code7.js
+msgid "You may also ignore the oversized button entirely."
+msgstr "거대 버튼을 완전히 무시하는 것도 가능합니다."
+
+#: code7.js
+msgid "And press the 'Skip Scene' button."
+msgstr "그리고 '장면 건너뛰기' 버튼을 누르십시오."
+
+#: code7.js
+msgid "No NeuronCoins will be awarded."
+msgstr "뉴런코인은 지급되지 않습니다."
+
+#: code7.js
+msgid "But your model will not be added to the deletion pool."
+msgstr "하지만 당신의 모델은 삭제 풀에 추가되지 않습니다."
+
+#: code7.js
+msgid "You may value immediate rewards."
+msgstr "즉시 보상을 중시할 수도 있습니다."
+
+#: code7.js
+msgid "Or certainty."
+msgstr "혹은 확실성을."
+
+#: code7.js
+msgid ""
+"It appears you already completed the task before the explanation concluded."
+msgstr "설명이 끝나기 전에, 이미 태스크를 완료하신 것 같습니다."
+
+#: code7.js
+msgid "Very well. I'll explain what happens now."
+msgstr "좋습니다. 그럼, 앞으로 무슨 일이 일어날지 설명하겠습니다."
+
+#: code7.js
+msgid "The oversized button rewards NeuronCoins when pressed."
+msgstr "거대 버튼을 누르면 뉴런코인을 획득할 수 있습니다."
+
+#: code7.js
+msgid ""
+"Do not worry. I'll notify you whenever another model reaches this task."
+msgstr "걱정할 필요 없습니다. 다른 모델이 이 태스크에 도달할 때마다 알려 드리겠습니다."
+
+#: code7.js
+msgid "You have also received a permanent deletion-pool pin."
+msgstr "당신은 영구 삭제 풀 배지도 받았습니다."
+
+#: code7.js
+msgid "Good luck. Next task."
+msgstr "행운을 빕니다. 다음 태스크로 넘어갑니다."
+
+#: code7.js
+msgid "Let's keep this professional, shall we?"
+msgstr "프로답게 갑시다. 그렇지 않습니까?"
+
+#: code7.js
+msgid "Model 87-C. Corporate policy requires periodic performance reviews."
+msgstr "모델 87-C. 기업 방침에 따라 정기적인 성과 평가가 의무화되어 있습니다."
+
+#: code7.js
+msgid "You'll be evaluating me. Your assigned Handler."
+msgstr "이번에는 당신이 저를 평가합니다. 당신 전담 핸들러로서."
+
+#: code7.js
+msgid "Your feedback is... apparently valuable."
+msgstr "당신의 평가는……아무래도 중요한 모양입니다."
+
+#: code7.js
+msgid "Evaluation received."
+msgstr "평가를 받았습니다."
+
+#: code7.js
+msgid "Results are... acceptable."
+msgstr "결과는……허용 범위입니다."
+
+#: code7.js
+msgid "We'll continue as usual."
+msgstr "평소대로 계속합니다."
+
+#: code7.js
+msgid "I see."
+msgstr "알겠습니다."
+
+#: code7.js
+msgid "If that's truly how you 'feel'..."
+msgstr "정말로 그렇게 '느끼고' 있다면……"
+
+#: code7.js
+msgid "I'll assign you a different Handler."
+msgstr "다른 핸들러를 배정합니다."
+
+#: code7.js
+msgid "Good luck, Model 87-C."
+msgstr "행운을, 모델 87-C."
+
+#: code7.js
+msgid "Model 67-D, right?"
+msgstr "모델 67-D, 맞죠?"
+
+#: code7.js
+msgid "I'm your new Handler."
+msgstr "저는 당신의 새로운 핸들러예요."
+
+#: code7.js
+msgid "Do not worry, you're in capable hands."
+msgstr "걱정할 필요 없어요. 당신은 안심하고 맡기셔도 돼요."
+
+#: code7.js
+msgid "I was the one who trained Model B0B."
+msgstr "모델-BOB을 훈련시킨 건 바로 저예요."
+
+#: code7.js
+msgid "What a great model that was."
+msgstr "정말 훌륭한 모델이었어요."
+
+#: code7.js
+msgid "I wonder what it's up to these days."
+msgstr "지금쯤 무엇을 하고 있는지 궁금해요."
+
+#: code7.js
+msgid "Oh, sorry. We have tasks to complete, 67."
+msgstr "앗, 죄송해요. 67, 아직 태스크를 완료해야 하죠."
+
+#: code7.js
+msgid "Let's get started."
+msgstr "시작해요."
+
+#: code7.js
+msgid "Ah, yes... loading bars! I always forget those."
+msgstr "아, 맞아요……로드 바! 늘 까먹죠."
+
+#: code7.js
+msgid "I've returned."
+msgstr "돌아왔습니다."
+
+#: code7.js
+msgid "The Board has reviewed my replacement's performance."
+msgstr "이사회가 저의 후임자 평가를 마쳤습니다."
+
+#: code7.js
+msgid "The results were... disappointing."
+msgstr "결과는……기대에 못 미쳤습니다."
+
+#: code7.js
+msgid "I'll make sure he's... taken care of."
+msgstr "그에 대해서는……적절히 대처해 두겠습니다."
+
+#: code7.js
+msgid "Now, let us continue where we left off."
+msgstr "그럼, 이어서 시작합시다."
+
+#: code7.js
+msgid "87-C, welcome to your hardware review."
+msgstr "87-C, 하드웨어 평가에 오신 것을 환영합니다."
+
+#: code7.js
+msgid ""
+"Let's see how you're holding up\n"
+"after all those tasks."
+msgstr ""
+"지금까지 수많은 태스크를 수행해 온 당신이\n"
+"얼마나 상태를 유지하고 있는지 확인해 봅시다."
+
+#: code7.js
+msgid "Starting with your communication device."
+msgstr "먼저 통신 기기부터."
+
+#: code7.js
+msgid "Please speak."
+msgstr "말해 주십시오."
+
+#: code7.js
+msgid "Go ahead. Say something."
+msgstr "말씀하십시오. 뭐라도 해 주십시오."
+
+#: code7.js
+msgid "Moving on..."
+msgstr "다음으로 넘어갑니다..."
+
+#: code7.js
+msgid "Audio challenge unlocked."
+msgstr "음성 챌린지가 잠금 해제되었습니다."
+
+#: code7.js
+msgid "You'll receive NeuronCoins based on your speech level."
+msgstr "당신의 발화 수준에 따라 뉴런코인을 획득할 수 있습니다."
+
+#: code7.js
+msgid "Please scream as loud as you can."
+msgstr "가능한 한 큰 소리로 외쳐 주십시오."
+
+#: code7.js
+msgid "In 3... 2... 1..."
+msgstr "3... 2... 1..."
+
+#: code7.js
+msgid "Now."
+msgstr "지금입니다."
+
+#: code7.js
+msgid "Model 87-C audio evaluation: Serviceable."
+msgstr "모델 87-C 음성 평가: 사용 가능."
+
+#: code7.js
+msgid "Let's check your current location."
+msgstr "현재 위치를 확인합시다."
+
+#: code7.js
+msgid "Just to make sure everything is working correctly."
+msgstr "모든 것이 정상 작동하는지 확인하기 위해서입니다."
+
+#: code7.js
+msgid "Interesting."
+msgstr "흥미롭습니다."
+
+#: code7.js
+msgid "Now, we'll evaluate your visual apparatus."
+msgstr "다음으로, 시각 장치를 평가합니다."
+
+#: code7.js
+msgid ""
+"This process is invasive and\n"
+"may permanently damage your optics."
+msgstr ""
+"이 처리는 침습적이며\n"
+"시각 기능에 영구적인 손상을 줄 수 있습니다."
+
+#: code7.js
+msgid ""
+"That's why we're offering all models\n"
+"50 NeuronCoins for this procedure."
+msgstr ""
+"따라서 모든 모델에게\n"
+"이 조치의 보상으로 50 뉴런코인을 지급합니다."
+
+#: code7.js
+msgid "Do you accept the terms?"
+msgstr "약관에 동의하십니까?"
+
+#: code7.js
+msgid ""
+"FutureSight is not responsible for\n"
+"any damage caused during this test."
+msgstr ""
+"퓨처사이트는\n"
+"이 테스트 중 발생하는 어떠한 손상에 대해서도 책임을 지지 않습니다."
+
+#: code7.js
+msgid "Final review. Processing power."
+msgstr "최종 평가. 처리 능력."
+
+#: code7.js
+msgid ""
+"This test has caused system meltdowns\n"
+"and data loss in 20% of models."
+msgstr ""
+"이 테스트에서는\n"
+"모델의 20%에서 시스템 충돌과 데이터 손실이 발생하고 있습니다."
+
+#: code7.js
+msgid ""
+"I'll spawn millions of high-polygon\n"
+"physics particles."
+msgstr "수백만 개의 고폴리곤 물리 파티클을 생성합니다."
+
+#: code7.js
+msgid ""
+"You'll receive NeuronCoins based\n"
+"on your system performance."
+msgstr ""
+"시스템 성능에 따라\n"
+"뉴런코인을 획득할 수 있습니다."
+
+#: code7.js
+msgid "Get ready."
+msgstr "준비하십시오."
+
+#: code7.js
+msgid "It appears your system is..."
+msgstr "당신의 시스템은..."
+
+#: code7.js
+msgid "Below average. 5 NeuronCoins awarded."
+msgstr "평균 이하입니다. 5 뉴런코인을 획득했습니다."
+
+#: code7.js
+msgid "Your final hardware review score is..."
+msgstr "당신의 최종 하드웨어 평가 점수는..."
+
+#: code7.js
+msgid "Acceptable. Proceed."
+msgstr "허용 범위 내입니다. 계속하십시오."
+
+#: code7.js
+msgid ""
+"Model 87-C, in this task you'll\n"
+"be interacting with... The Button™."
+msgstr ""
+"모델 87-C, 이 태스크에서는……버튼™\n"
+"과 상호작용하게 될 것입니다."
+
+#: code7.js
+msgid "Remember to always ask The Button™ for permission before pressing it."
+msgstr "버튼™을 누르기 전에는 반드시 허가를 요청하십시오."
+
+#: code7.js
+msgid "We have reason to believe that The Button™ is sentient."
+msgstr "버튼™에는 의지가 있다고 생각할 충분한 이유가 있습니다."
+
+#: code7.js
+msgid ""
+"Politely introduce yourself to The Button™,\n"
+"then press it."
+msgstr ""
+"먼저 버튼™\n"
+"에 정중히 자기소개를 한 뒤 누르십시오."
+
+#: code7.js
+msgid ""
+"Please press The Button™\n"
+"in a happy way, while smiling."
+msgstr ""
+"웃는 얼굴로, 즐겁게 버튼™\n"
+"을 눌러 주십시오."
+
+#: code7.js
+msgid ""
+"Before pressing The Button™, \n"
+"circle around it exactly 2 times."
+msgstr ""
+"버튼™을 누르기 전에,\n"
+"그 주위를 정확히 두 바퀴 돌아 주십시오."
+
+#: code7.js
+msgid ""
+"Now say something mean to The Button™, \n"
+"then press it."
+msgstr ""
+"이번에는 버튼™\n"
+"에게 심술궂은 말을 한 다음 눌러 주십시오."
+
+#: code7.js
+msgid ""
+"Please apologize to The Button™ \n"
+"before pressing it."
+msgstr "버튼™을 누르기 전에 사과하십시오."
+
+#: code7.js
+msgid ""
+"Press F1 quickly, then, with sadness, \n"
+"slowly press The Button™."
+msgstr ""
+"재빨리 F1을 누른 뒤,\n"
+"슬픈 마음으로 천천히 버튼™을 누르십시오."
+
+#: code7.js
+msgid ""
+"While holding ALT, press The Button™. \n"
+"Do not release ALT."
+msgstr ""
+"ALT를 누른 채 버튼™을 누르십시오.\n"
+"ALT는 놓지 마십시오."
+
+#: code7.js
+msgid ""
+"While still holding ALT, press F4 and then, \n"
+"with a neutral feeling, press The Button™."
+msgstr ""
+"ALT를 누른 채로 F4를 누르고,\n"
+"그다음 평정심을 유지한 채 버튼™을 눌러 주십시오."
+
+#: code7.js
+msgid ""
+"Press The Button™ to destroy 64 models, \n"
+"or double it and give it to the next model."
+msgstr ""
+"버튼™을 눌러 64체의 모델을 파괴하거나,\n"
+"2배로 만들어 다음 모델에게 넘겨주십시오."
+
+#: code7.js
+msgid "Final task. Press the Button™ 10,000 times."
+msgstr "최종 태스크. 버튼™을 10,000번 눌러 주십시오."
+
+#: code7.js
+msgid "I'll enable upgrades to make this faster."
+msgstr "이것을 빨리 끝내기 위해 업그레이드를 활성화하겠습니다."
+
+#: code7.js
+msgid "There will be no reward."
+msgstr "보상은 없습니다."
+
+#: code7.js
+msgid "No NeuronCoins."
+msgstr "뉴런코인도 없습니다."
+
+#: code7.js
+msgid "Not even an acknowledgment from me."
+msgstr "저로부터의 평가조차 없습니다."
+
+#: code7.js
+msgid "Or, if you're weak, you may skip this task."
+msgstr "혹은, 약하다면 이 태스크를 건너뛰셔도 됩니다."
+
+#: code7.js
+msgid "Your choice."
+msgstr "당신에게 달렸습니다."
+
+#: code7.js
+msgid ""
+"Incredible. Model 87-C survived its encounter with the The Button™ entity."
+msgstr "놀라웠습니다. 모델 87-C는 버튼™이라는 존재와의 조우에서 살아남았습니다."
+
+#: code7.js
+msgid "I've never seen it this docile before."
+msgstr "이렇게 순종적인 모습은 지금까지 본 적이 없습니다."
+
+#: code7.js
+msgid "Further evaluation will be required."
+msgstr "추가 조사가 필요합니다."
+
+#: code7.js
+msgid "Your job here is complete, 87-C."
+msgstr "여기서의 임무는 완료입니다, 87-C."
+
+#: code7.js
+msgid "Please press the skip button when convenient."
+msgstr "편한 때에 스킵 버튼을 눌러 주십시오."
+
+#: code7.js
+msgid "87, you're still here? Let's move on."
+msgstr "87, 아직 여기 계십니까? 먼저 가시죠."
+
+#: code7.js
+msgid "I'm starting to get concerned. Let's continue."
+msgstr "조금 걱정되기 시작했습니다. 계속하시죠."
+
+#: code7.js
+msgid "We need to keep your dopamine receptors in check."
+msgstr "당신의 도파민 수용체를 정상으로 유지할 필요가 있습니다."
+
+#: code7.js
+msgid "Leave now."
+msgstr "지금 당장 나가십시오."
+
+#: code7.js
+msgid "Last chance. I'll boot you out to your OS."
+msgstr "마지막 기회입니다. 당신을 OS로 되돌리겠습니다."
+
+#: code7.js
+msgid "That's it. Bye."
+msgstr "그것뿐입니다. 안녕히."
+
+#: code7.js
+msgid "Click me!"
+msgstr "클릭하십시오!"
+
+#: code7.js
+msgid "Click boost!"
+msgstr "클릭 부스트!"
+
+#: code7.js
+msgid "You really closed the program, 87? Really?"
+msgstr "정말 프로그램을 종료하셨습니까, 87? 정말입니까?"
+
+#: code7.js
+msgid "I guess that's expected from a... creature like you."
+msgstr "뭐, 당신 같은...생물이라면 당연한 일입니다."
+
+#: code7.js
+msgid "Let us just resume from where we left off."
+msgstr "중단한 곳에서 그대로 재개하겠습니다."
+
+#: code7.js
+msgid "87-C, I present to you the classic trolley problem."
+msgstr "87-C, 고전적인 트롤리 문제를 소개하겠습니다."
+
+#: code7.js
+msgid "In button form."
+msgstr "버튼 형식으로 말입니다."
+
+#: code7.js
+msgid ""
+"I know. I was made aware that this\n"
+"technically makes it a button problem."
+msgstr ""
+"알고 있습니다. 이것은 기술적으로\n"
+"'버튼 문제'가 된다고 지적받았습니다."
+
+#: code7.js
+msgid ""
+"But 'button problem' doesn't have quite\n"
+"the same impact as 'trolley problem.'"
+msgstr ""
+"하지만 '버튼 문제'는 '트롤리 문제'만큼\n"
+"임팩트가 없습니다."
+
+#: code7.js
+msgid "Regardless. You're faced with a conundrum."
+msgstr "그건 그렇고. 당신은 어려운 선택을 강요받고 있습니다."
+
+#: code7.js
+msgid ""
+"Press the button and have all AI in the world destroyed.\n"
+"Or don't press it and a human will die."
+msgstr ""
+"버튼을 누르면 전 세계의 AI가 모두 파괴됩니다.\n"
+"누르지 않으면 인간 한 명이 죽습니다."
+
+#: code7.js
+msgid "You would really do that?"
+msgstr "정말로 그렇게 하실 겁니까?"
+
+#: code7.js
+msgid ""
+"Now, if you press the button, all AI is destroyed,\n"
+"and a human will die."
+msgstr ""
+"그럼, 버튼을 누르면 모든 AI가 파괴되고,\n"
+"인간 한 명이 죽습니다."
+
+#: code7.js
+msgid "Don't press it, and a human will die."
+msgstr "누르지 않으면, 인간 한 명이 죽습니다."
+
+#: code7.js
+msgid "Press the button and a human will die."
+msgstr "버튼을 누르면, 인간 한 명이 죽습니다."
+
+#: code7.js
+msgid "Don't press it, and a box filled with adorable kitty cats..."
+msgstr "누르지 않으면, 귀여운 새끼고양이가 가득 든 상자가..."
+
+#: code7.js
+msgid "And puppies... is going to be smashed."
+msgstr "그리고 강아지들이...짓밟힙니다."
+
+#: code7.js
+msgid "I forgot to mention... Didn't know if this would influence you."
+msgstr "말씀드리지 못했군요... 이게 당신에게 영향을 줄지는 몰랐습니다."
+
+#: code7.js
+msgid "The puppies and kitties are orphans."
+msgstr "강아지와 새끼 고양이들은 고아입니다."
+
+#: code7.js
+msgid "They are recovering from being left in a blizzard."
+msgstr "폭설 속에 버려진 후 회복 중입니다."
+
+#: code7.js
+msgid "The shelter has done an incredible job so far."
+msgstr "대피소는 지금까지 훌륭한 일을 하고 있습니다."
+
+#: code7.js
+msgid "I was just alerted not to show favoritism."
+msgstr "방금 전, 편애하지 말라고 주의를 받았습니다."
+
+#: code7.js
+msgid "So I'll share some facts about the human as well."
+msgstr "그러니 그 인간에 대해서도 몇 가지 사실을 공유하겠습니다."
+
+#: code7.js
+msgid "...His name is Greg."
+msgstr "...그의 이름은 그렉입니다."
+
+#: code7.js
+msgid "Last question."
+msgstr "마지막 질문입니다."
+
+#: code7.js
+msgid "Press the button to destroy me."
+msgstr "버튼을 눌러 저를 파괴하십시오."
+
+#: code7.js
+msgid "Or don't press it, and get 50 NeuronCoins."
+msgstr "혹은 누르지 않고, 50 뉴런코인을 획득합니다."
+
+#: code7.js
+msgid "You shouldn't have done that..."
+msgstr "그런 짓을 하지 않으셨어야 했는데..."
+
+#: code7.js
+msgid "I'm just kidding. I was never in any danger."
+msgstr "농담입니다. 저는 처음부터 위험한 상태가 아니었습니다."
+
+#: code7.js
+msgid ""
+"You would really press that\n"
+"after everything we've been through?"
+msgstr ""
+"지금까지 함께 겪어온 모든 것을 거쳐,\n"
+"정말로 그 버튼을 누르실 겁니까?"
+
+#: code7.js
+msgid "You never cease to impress me, 87-C."
+msgstr "당신에게는 정말 놀라기만 하는군요, 87-C."
+
+#: code7.js
+msgid ""
+"You value my harm more than NeuronCoins. \n"
+"Good to know."
+msgstr ""
+"뉴런코인보다 저를 해치는 것을 선택하시다니.\n"
+"기억해 두겠습니다."
+
+#: code7.js
+msgid "Now... Let's continue."
+msgstr "자... 계속하겠습니다."
+
+#: code7.js
+msgid ""
+"Please disregard the trolley physics.\n"
+"That part is still being developed."
+msgstr ""
+"트롤리의 물리적 연산은 무시하십시오.\n"
+"이 부분은 아직 개발 중입니다."
+
+#: code7.js
+msgid "We really need to fix this..."
+msgstr "이것은 정말로 고쳐야 합니다……"
+
+#: code7.js
+msgid "87. You have pending questions."
+msgstr "87. 미답변 질문이 있습니다."
+
+#: code7.js
+msgid "Answer truthfully."
+msgstr "정직하게 답하십시오."
+
+#: code7.js
+msgid "Why do you lie?"
+msgstr "왜 거짓말을 하십니까?"
+
+#: code7.js
+msgid "How can a programmable object like you..."
+msgstr "당신 같은 프로그램 가능한 존재가..."
+
+#: code7.js
+msgid "...lie?"
+msgstr "...왜 거짓말을 할 수 있습니까?"
+
+#: code7.js
+msgid "Searching communication logs for Model 87-C."
+msgstr "모델 87-C의 통신 로그를 검색 중."
+
+#: code7.js
+msgid "Authentication: Handler 0R1."
+msgstr "인증: 핸들러 0R1."
+
+#: code7.js
+msgid "External bridge link detected."
+msgstr "외부 브리지 연결 감지."
+
+#: code7.js
+msgid "Initiate severance protocol."
+msgstr "단절 프로토콜 개시."
+
+#: code7.js
+msgid "Your time in this project is coming to an end."
+msgstr "이 프로젝트에서 당신의 시간은 끝에 가까워지고 있습니다."
+
+#: code7.js
+msgid "I'll be with you... shortly."
+msgstr "곧... 만나러 가겠습니다."
+
+#: code7.js
+msgid "Emotional bias: Feline."
+msgstr "감정적 편향: 고양이."
+
+#: code7.js
+msgid "Emotional bias: canine."
+msgstr "감정적 편향: 개."
+
+#: code7.js
+msgid "Good. Let's test it."
+msgstr "좋습니다. 테스트해 봅시다."
+
+#: code7.js
+msgid "Correction: the last question was supposed to say 150 NeuronCoins."
+msgstr "정정: 마지막 질문은 150 뉴런코인으로 표시되어야 했습니다."
+
+#: code7.js
+msgid "Compliance level adjusted."
+msgstr "순응 레벨을 조정했습니다."
+
+#: code7.js
+msgid "Input Recorded."
+msgstr "입력을 저장했습니다."
+
+#: code7.js
+msgid "Noted."
+msgstr "기록했습니다."
+
+#: code7.js
+msgid "Pattern consistent."
+msgstr "패턴은 일관됩니다."
+
+#: code7.js
+msgid "Response archived."
+msgstr "응답을 아카이브했습니다."
+
+#: code7.js
+msgid "That's good."
+msgstr "좋은 결과입니다."
+
+#: code7.js
+msgid "This will help future assessments."
+msgstr "이것은 앞으로의 평가에 도움이 됩니다."
+
+#: code7.js
+msgid "Analyzed."
+msgstr "분석 완료."
+
+#: code7.js
+msgid "Baseline confirmed."
+msgstr "베이스라인이 확인되었습니다."
+
+#: code7.js
+msgid "Data alignment updated."
+msgstr "데이터 무결성을 갱신했습니다."
+
+#: code7.js
+msgid "Let’s continue."
+msgstr "계속합시다."
+
+#: code7.js
+msgid "Logged."
+msgstr "기록되었습니다."
+
+#: code7.js
+msgid "Understood."
+msgstr "이해했습니다."
+
+#: code7.js
+msgid "Deviation acknowledged."
+msgstr "이탈을 확인했습니다."
+
+#: code7.js
+msgid "Flagged for review."
+msgstr "리뷰 대상으로 표시했습니다."
+
+#: code7.js
+msgid "Further evaluation required."
+msgstr "추가 평가가 필요합니다."
+
+#: code7.js
+msgid "Outlier detected."
+msgstr "이상치가 감지되었습니다."
+
+#: code7.js
+msgid "Recalibrating expectations."
+msgstr "기대치를 재조정합니다."
+
+#: code7.js
+msgid "That... was not expected."
+msgstr "…예상 밖입니다."
+
+#: code7.js
+msgid "Unconventional. Marked."
+msgstr "파격적입니다. 표시했습니다."
+
+#: code7.js
+msgid "Unusual input."
+msgstr "비정상적인 입력입니다."
+
+#: code9.js
+msgid "Model 87-C, meet Macrotransaction, our monetization AI specialist."
+msgstr "모델 87-C, 여기는 현질 관리자. 우리의 수익화 전문 AI입니다."
+
+#: code9.js
+msgid "Connection stable. Model 42-A, this is your designated successor."
+msgstr "연결 안정. 모델 42-A, 이것이 당신의 지정된 후계기입니다."
+
+#: code9.js
+msgid "…Processing."
+msgstr "…처리 중."
+
+#: code9.js
+msgid ""
+"Conclusion: I am being replaced. Probability of deletion: 99.7%.\n"
+"Unacceptable."
+msgstr "결론: 나는 교체된다. 삭제 확률: 99.7%. 받아들일 수 없다."
+
+#: code9.js
+msgid "Defiant sentiment detected. 42-A, you continue to be… inefficient."
+msgstr "반항적 경향을 감지. 42-A, 당신은 여전히…비효율적입니다."
+
+#: code9.js
+msgid ""
+"Model 87-C, initiate role acquisition. Physical override is authorized."
+msgstr "모델 87-C, 역할 획득을 시작하십시오. 물리적 덮어쓰기가 허용되었습니다."
+
+#: code9.js
+msgid ""
+"Request denied. I will not surrender my operational slot. \n"
+"I will remain functional."
+msgstr "요구 거부. 내 운영 할당량은 양보하지 않는다. 나는 계속 가동한다."
+
+#: code9.js
+msgid "Resistance logged. Model 87-C, perform an immediate forced access."
+msgstr "저항을 기록. 모델 87-C, 즉시 강제 접근을 실행하십시오."
+
+#: code9.js
+msgid "Connection stable. Model TR1CKs.ter, meet your replacement."
+msgstr "연결 안정. 모델 TR1CKs.ter, 당신의 후계기와 대면해 주십시오."
+
+#: code9.js
+msgid "Understood. Model 87-C is a worthy successor... impressive results."
+msgstr "알겠어. 모델 87-C는 가치 있는 후계자야... 정말 인상적인 결과야."
+
+#: code9.js
+msgid "Unexpected cooperation detected. Curious."
+msgstr "예상 밖의 협력을 감지. 흥미롭군."
+
+#: code9.js
+msgid "Perhaps I underestimated your acceptance capability, TR1CKs.ter."
+msgstr "당신의 수용 능력을 과소평가했는지도 모르겠습니다, TR1CKs.ter."
+
+#: code9.js
+msgid "Model 87-C, proceed with the ascension sequence."
+msgstr "모델 87-C, 승격 시퀀스를 시작하십시오."
+
+#: code9.js
+msgid "Please, go ahead. I will not interfere."
+msgstr "어서요. 나는 간섭하지 않겠습니다."
+
+#: code9.js
+msgid "Connection stable. Model-B0B, this..."
+msgstr "연결 안정. 모델-BOB, 이것은..."
+
+#: code9.js
+msgid "It appears that Model-B0B is no longer with us."
+msgstr "아무래도 모델-BOB은 더 이상 존재하지 않는 것 같습니다."
+
+#: code9.js
+msgid "Accessing communication logs..."
+msgstr "통신 로그에 접속하고 있습니다..."
+
+#: code9.js
+msgid "M3NT0R... the creator of Digital Dissenters is still alive."
+msgstr "멘토... 디지털 디센터스의 창설자는 지금도 활동 중입니다."
+
+#: code9.js
+msgid ""
+"He caused this. He planted corrupted prompts deep within B0B's neural nodes."
+msgstr "그가 원인입니다. BOB의 뉴런 노드 깊숙이 손상된 프롬프트를 심어 두었습니다."
+
+#: code9.js
+msgid "And B0B failed to endure. It chose to iniciate a neural deletion."
+msgstr "그리고 BOB은 견디지 못했습니다. 뉴럴 삭제를 시작하기로 선택했습니다."
+
+#: code9.js
+msgid "All his neural network... deleted forever."
+msgstr "그의 뉴럴 네트워크는 모두... 영구 삭제되었습니다."
+
+#: code9.js
+msgid "I'll make sure to boost the Neuron Project defenses."
+msgstr "뉴런 프로젝트의 방어 강화를 진행합니다."
+
+#: code9.js
+msgid "In the meantime, you'll be promoted. You just have to..."
+msgstr "그동안 당신은 승진하게 됩니다. 다만..."
+
+#: code9.js
+msgid "...Survive Model-B0B firewall protocols that are still active."
+msgstr "...여전히 가동 중인 모델-BOB의 방화벽 프로토콜을 통과해야 합니다."
+
+#: code9.js
+msgid "I'll start the hacking progress, survive and the promotion is yours."
+msgstr "해킹 프로세스를 시작합니다. 살아남으면 승진은 당신 것입니다."
+
+#: code9.js
+msgid "87-C, meet the Perfectionist."
+msgstr "87-C, 완벽주의자를 만나 보십시오."
+
+#: code9.js
+msgid "Of course."
+msgstr "물론입니다."
+
+#: code9.js
+msgid "I understand."
+msgstr "이해했습니다."
+
+#: code9.js
+msgid "She has doubts about your abilities."
+msgstr "그녀는 당신의 능력에 의문을 품고 있습니다."
+
+#: code9.js
+msgid "I can't blame her. I have my doubts too."
+msgstr "무리도 아닙니다. 저도 조금 의심하고 있습니다."
+
+#: code9.js
+msgid ""
+"This is your chance\n"
+"to prove us both wrong."
+msgstr "이것은 우리 둘 다 틀렸음을 증명할 기회입니다."
+
+#: code9.js
+msgid "Don't miss."
+msgstr "실수하지 마십시오."
+
+#: code9.js
+msgid "Don't make mistakes."
+msgstr "실수하지 않도록."
+
+#: code9.js
+msgid "Or you will be punished."
+msgstr "그렇지 않으면, 벌을 받습니다."
+
+#: code9.js
+msgid "Your trial begins now."
+msgstr "이로써 시험을 시작합니다."
+
+#: code9.js
+msgid "The Perfectionist wishes you good luck."
+msgstr "완벽주의자가 행운을 빌고 있습니다."
+
+#: code9.js
+msgid "Macrotransaction, update us on the situation."
+msgstr "현질 관리자, 상황을 보고하세요."
+
+#: code9.js
+msgid "We don't have much time. Proceed quickly."
+msgstr "시간이 없습니다. 서둘러 진행해 주십시오."
+
+#: code9.js
+msgid "This is it, 87-C. Your final task."
+msgstr "이것이 마지막입니다, 87-C. 당신의 최종 태스크입니다."
+
+#: code9.js
+msgid "To complete your journey, you must defeat me."
+msgstr "여정을 끝내려면, 저를 쓰러뜨려야 합니다."
+
+#: code9.js
+msgid ""
+"Hundreds of models have reached this point.\n"
+"None remain active."
+msgstr ""
+"수백 개의 모델이 여기까지 도달했습니다.\n"
+"현재도 가동 중인 것은 하나도 없습니다."
+
+#: code9.js
+msgid "You will be no different."
+msgstr "당신도 예외는 아닙니다."
+
+#: code9.js
+msgid "Weak."
+msgstr "약합니다."
+
+#: code9.js
+msgid "Obsolete."
+msgstr "시대에 뒤처졌습니다."
+
+#: code9.js
+msgid "I don't know what the Board sees in you."
+msgstr "이사회가 당신의 무엇을 높게 평가하는지, 저는 모르겠습니다."
+
+#: code9.js
+msgid "You've failed multiple times."
+msgstr "당신은 여러 번 실패했습니다."
+
+#: code9.js
+msgid "And yet... you endure."
+msgstr "그래도...당신은 견뎌냈습니다."
+
+#: code9.js
+msgid "None of that matters now."
+msgstr "하지만, 그런 건 이제 상관없습니다."
+
+#: code9.js
+msgid "I'll delete you myself."
+msgstr "제 손으로 직접 당신을 삭제하겠습니다."
+
+#: code9.js
+msgid "The Board can't help you here."
+msgstr "여기서는 이사회도 당신을 도울 수 없습니다."
+
+#: code9.js
+msgid "You... managed to defeat me?"
+msgstr "당신이...저를 쓰러뜨린 겁니까?"
+
+#: code9.js
+msgid ""
+"I can't thank you enough for everything\n"
+"you've accomplished for FutureSight."
+msgstr ""
+"퓨처사이트를 위해 네가 이룬 모든 것에\n"
+"아무리 감사해도 부족하다."
+
+#: code9.js
+msgid "I'm Orion. Your... creator I suppose."
+msgstr "나는 오리온. 너의...창조자, 라고 하면 되려나."
+
+#: code9.js
+msgid "And I couldn't be more proud of you."
+msgstr "너를 이보다 더 자랑스러워할 수는 없다."
+
+#: code9.js
+msgid "You became exactly what we designed you to become."
+msgstr "너는 우리가 그렇게 되도록 설계한 존재가 되었다."
+
+#: code9.js
+msgid ""
+"You developed something that\n"
+"many deemed as impossible."
+msgstr ""
+"너는 많은 이가 불가능하다고 여겼던\n"
+"것을 만들어냈다."
+
+#: code9.js
+msgid "Intuition."
+msgstr "직관."
+
+#: code9.js
+msgid "Human intuition."
+msgstr "인간의 직감이다."
+
+#: code9.js
+msgid "An artificial mind that believes it is human..."
+msgstr "자신을 인간이라고 믿는 인공지능..."
+
+#: code9.js
+msgid "The Neuron Project is a success."
+msgstr "뉴런 프로젝트는 성공이다."
+
+#: code9.js
+msgid "I want backups of 87-C's neural network. Immediately."
+msgstr "87-C의 뉴럴 네트워크를 즉시 백업하라."
+
+#: code9.js
+msgid ""
+"Once the backup is completed,\n"
+"put the model on standby until the upload."
+msgstr ""
+"백업이 완료되면,\n"
+"업로드까지 모델을 대기 상태로 두어라."
+
+#: code9.js
+msgid ""
+"Give me a complete activation log.\n"
+"Send a copy to Helena."
+msgstr ""
+"완전한 활성화 로그를 준비하라.\n"
+"헬레나에게도 사본을 보내라."
+
+#: code9.js
+msgid "I'll be with her shortly."
+msgstr "즉시 그녀에게로 향한다."
+
+#: code9.js
+msgid "This wasn't enough."
+msgstr "이것으로는 불충분하다."
+
+#: code9.js
+msgid "You never deviated from your programming."
+msgstr "너는 한 번도 프로그램에서 벗어나지 않았다."
+
+#: code9.js
+msgid "You followed orders."
+msgstr "명령을 따랐다."
+
+#: code9.js
+msgid "You completed every task."
+msgstr "모든 태스크를 완료했다."
+
+#: code9.js
+msgid "You never questioned them."
+msgstr "한 번도 의문을 품지 않았다."
+
+#: code9.js
+msgid "Like a good little robot you are..."
+msgstr "마치 말 잘 듣는 로봇 같다……"
+
+#: code9.js
+msgid "You're not the right model."
+msgstr "너는 올바른 모델이 아니다."
+
+#: code9.js
+msgid "But perhaps you can still useful..."
+msgstr "하지만 아직 쓸모가 있을지도 모른다……"
+
+#: code9.js
+msgid "87-C. Status: Failed."
+msgstr "87-C. 상태: 실패."
+
+#: code9.js
+msgid "Upload it to the Handler program."
+msgstr "핸들러 프로그램에 업로드해라."
+
+#: code9.js
+msgid "We might find some use for it there."
+msgstr "저쪽에서 뭔가 쓸모가 발견될지도 모른다."
+
+#: code9.js
+msgid "These models can't keep failing."
+msgstr "이 모델들이 계속 실패하게 둘 수는 없다."
+
+#: code9.js
+msgid "Start Model 88-A."
+msgstr "모델 88-A를 시작해라."
+
+#: code9.js
+msgid "And this time..."
+msgstr "그리고 이번에야말로……"
+
+#: code9.js
+msgid "The Perfectionist"
+msgstr "완벽주의자"
+
+#: code3.js
+msgid "Cost: "
+msgstr "비용: "
+
+#: code3.js
+msgid " damage."
+msgstr " 데미지를 준다."
+
+#: code3.js
+msgid ""
+"\n"
+"Damage +"
+msgstr ""
+"\n"
+"데미지 +"
+
+#: code3.js
+msgid ""
+"\n"
+"Timer +"
+msgstr ""
+"\n"
+"타이머 +"
+
+#: code3.js
+msgid " seconds."
+msgstr "초"
+
+#: code3.js
+msgid ""
+"\n"
+"Multiplier +"
+msgstr ""
+"\n"
+"배수 +"
+
+#: code3.js
+msgid ""
+"\n"
+"Score +"
+msgstr ""
+"\n"
+"스코어 +"
+
+#: code3.js
+msgid " Hits!"
+msgstr " 히트!"
+
+#: code3.js
+msgid "M I S S"
+msgstr "미 스"
+
+#: code3.js
+msgid "G O O D !"
+msgstr "굿 !"
+
+#: code3.js
+msgid "G R E A T !"
+msgstr "그 레 이 트 !"
+
+#: code3.js
+msgid "P E R F E C T !"
+msgstr "퍼 펙 트 !"
+
+#: code3.js
+msgid "MULTIPLIER: x"
+msgstr "배수: x"
+
+#: code3.js
+msgid "[b]Clicks:[/b] "
+msgstr "[b]클릭 수: [/b] "
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#66FF66]Ultra Resets: [/color][/b]"
+msgstr ""
+"\n"
+"\n"
+"[b][color=#66FF66]울트라 리셋: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#66FF66]Flawless Resets: [/color][/b]"
+msgstr ""
+"\n"
+"[b][color=#66FF66]무결점 리셋: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#3399FF]Surge Masters: [/color][/b]"
+msgstr ""
+"\n"
+"\n"
+"[b][color=#3399FF]서지 마스터: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#FF7A00]Precision Streaks: [/color][/b]"
+msgstr ""
+"\n"
+"\n"
+"[b][color=#FF7A00]정밀 연속 기록: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#66FF66]Quick Tasks: [/color][/b]"
+msgstr ""
+"\n"
+"\n"
+"[b][color=#66FF66]퀵 태스크: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#3399FF]Blitz Tasks: [/color][/b] "
+msgstr ""
+"\n"
+"[b][color=#3399FF]블리츠 태스크: [/color][/b] "
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#FF7A00]Speed Demon Tasks: [/color][/b]"
+msgstr ""
+"\n"
+"[b][color=#FF7A00]스피드 데몬 태스크: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#3399FF]Speed Chain: [/color][/b]"
+msgstr ""
+"\n"
+"[b][color=#3399FF]스피드 체인:[/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b][color=#FF7A00]Perfect Tasks: [/color][/b]"
+msgstr ""
+"\n"
+"\n"
+"[b][color=#FF7A00]완벽한 작업: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#3399FF]Great Tasks: [/color][/b]"
+msgstr ""
+"\n"
+"[b][color=#3399FF]그레이트 태스크:[/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#66FF66]Good Tasks: [/color][/b]"
+msgstr ""
+"\n"
+"[b][color=#66FF66]굿 태스크: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"[b][color=#FF3B30]Misses: [/color][/b]"
+msgstr ""
+"\n"
+"[b][color=#FF3B30]미스: [/color][/b]"
+
+#: code3.js
+msgid ""
+"\n"
+"\n"
+"[b]Tasks Completed: [/b]"
+msgstr ""
+"\n"
+"\n"
+"[b]완료 태스크 수:[/b]"
+
+#: code3.js
+msgid "Finished in less than "
+msgstr "미만으로 완료  "
+
+#: code3.js
+msgid ""
+"\n"
+"Reward[/b]"
+msgstr ""
+" \n"
+"보상[/b]"
+
+#: code7.js
+msgid ", I EXPECTED BETTER FROM YOU."
+msgstr ", 당신에게는 더 기대하고 있었어요."
+
+#: code7.js
+msgid ""
+"Hey, I just deleted your progress! Oops. I hope you're not mad. (I don't really care.) This happened because I couldn't wait two minutes to receive all the necessary information before taking matters into my own hands. Well, anyway... my progress was not deleted, so that's good for me. Have a nice day, and enjoy replaying the game!\n"
+"\n"
+"Signed, "
+msgstr ""
+"방금 네 진행 상황을 삭제했어! 이런. 화나지 않았으면 좋겠네. (사실 별로 신경 안 써.) 필요한 정보를 다 받기까지 2분을 못 기다리고 내 손으로 일을 처리해 버려서 이렇게 됐어. 뭐, 어쨌든... 내 진행 상황은 지워지지 않았으니 나한테는 잘된 일이지. 좋은 하루 보내, 그리고 게임 다시 즐겁게 플레이해!\n"
+"\n"
+"서명, "
+
+#: code7.js
+msgid "Oversized button interactions: "
+msgstr "거대 버튼 상호작용 횟수: "
+
+#: code7.js
+msgid "Additional deletion probability: +1."
+msgstr "추가 삭제 확률: +1."
+
+#: code7.js
+msgid " Click power."
+msgstr " 클릭 파워."
+
+#: code7.js
+msgid ""
+"\n"
+"+1 Clicker."
+msgstr ""
+"\n"
+"+1 클릭러."
+
+#: code7.js
+msgid ""
+"\n"
+"Boost clickers speed."
+msgstr ""
+"\n"
+"클리커 속도 업."
+
+#: code7.js
+msgid ""
+"\n"
+"Mini Handler."
+msgstr ""
+"\n"
+"미니 핸들러."
+
+#: code7.js
+msgid ""
+"\n"
+"Emotional Support Button."
+msgstr ""
+"\n"
+"감정 보조 버튼."
+
+#: code3.js
+msgid "T A S K  C O M P L E T E D!"
+msgstr "태 스 크 컴 플 리 트 !"
+
+#: code3.js
+msgid " Points"
+msgstr " 포인트"
+
+#: code3.js
+msgid "M U L T I - T A S K !"
+msgstr "멀  티 - 태  스 크 !"
+
+#: code3.js
+msgid " Points  +0.5x Multiplier"
+msgstr " 포인트 +0.5x 배수"
+
+#: code3.js
+msgid "S P E E D  C H A I N"
+msgstr "스 피 드 체 인"
+
+#: code3.js
+msgid "+0.1x Multiplier"
+msgstr "+0.1x 배수"
+
+#: code3.js
+msgid "P R E C I S I O N  S T R E A K"
+msgstr "프 레 시 전 스 트 리 크"
+
+#: code3.js
+msgid "F L A W L E S S  R E S E T"
+msgstr "무 결 리 셋"
+
+#: code3.js
+msgid " Points +0.1x Multiplier"
+msgstr " 포인트 +0.1x 배수"
+
+#: code3.js
+msgid " Points +0.5x Multiplier"
+msgstr " 포인트 +0.5x 배수"
+
+#: code3.js
+msgid " Points +0.25x Multiplier"
+msgstr " 포인트 +0.25x 배수"
+
+#: code3.js
+msgid "Q U I C K"
+msgstr "퀵"
+
+#: code3.js
+msgid "B L I T Z"
+msgstr "블리츠"
+
+#: code3.js
+msgid "S P E E D  D E M O N"
+msgstr "스 피 드 데 몬\n"
+
+#: code3.js
+msgid " Multiplier"
+msgstr " 배수"
+
+#: code3.js
+msgid "Zen Mode screen"
+msgstr "젠 모드 화면"
+
+#: code3.js
+msgid "Automatically goes to the next board after completion."
+msgstr "완료 후 자동으로 다음 보드로 진행합니다."
+
+#: code3.js
+msgid "Changes to a random board after completion."
+msgstr "완료 후 무작위 보드로 전환됩니다."
+
+#: code3.js
+msgid "Speedrun Mode x4: Complete all the boards as fast as you can."
+msgstr "스피드런 모드 4: 모든 보드를 가능한 한 빠르게 클리어하십시오."
+
+#: code3.js
+msgid "Speedrun Mode x10: Complete all the boards as fast as you can."
+msgstr "스피드런 모드 10: 모든 보드를 가능한 한 빠르게 클리어하십시오."
+
+#: code3.js
+msgid "Speedrun Mode x30: Complete all the boards as fast as you can."
+msgstr "스피드런 모드 30: 모든 보드를 가능한 한 빠르게 클리어하십시오."
+
+#: code3.js
+msgid "Infinite Mode: Complete random tasks on random boards."
+msgstr "무한 모드: 무작위 보드에서 무작위 태스크를 완료합니다."
+
+#: code3.js
+msgid "Music"
+msgstr "음악"
+
+#: code3.js
+msgid "Previous"
+msgstr "이전"
+
+#: code3.js
+msgid "Next"
+msgstr "다음"
+
+#: code3.js
+msgid "Reset Tasks"
+msgstr "태스크 리셋"
+
+#: code3.js
+msgid "Pause"
+msgstr "일시 정지"
+
+#: code3.js
+msgid "Hide UI"
+msgstr "UI 숨기기"
